@@ -1,0 +1,1639 @@
+80 sprites. Saved from project 1699327.
+
+==== Stage (19 scripts) ====
+when @greenFlag clicked
+switch backdrop to [background4 v]
+
+when @greenFlag clicked
+set [Lives v] to [3]
+
+when @greenFlag clicked
+forever
+    if <(Lives) = [0]> then
+        broadcast [Game Over! v]
+    end
+end
+
+when @greenFlag clicked
+set [Level v] to [1]
+
+when I receive [Start game v]
+switch backdrop to [background1 v]
+
+when @greenFlag clicked
+hide variable [Level v]
+hide variable [Lives v]
+hide variable [Costume Shoop da Whoop v]
+hide variable [Boss Health v]
+
+when @greenFlag clicked
+forever
+    play sound [The Beginning v] until done
+end
+
+when I receive [Level 2 v]
+switch backdrop to [background2 v]
+
+when I receive [Level 3 v]
+switch backdrop to [background5 v]
+
+when I receive [Instructions v]
+switch backdrop to [background6 v]
+
+when I receive [Back to menu v]
+switch backdrop to [background4 v]
+
+when I receive [Level 4 v]
+switch backdrop to [background7 v]
+
+when I receive [Level5 v]
+switch backdrop to [background8 v]
+
+when I receive [Level6 v]
+switch backdrop to [background9 v]
+
+when I receive [Level7 v]
+switch backdrop to [background10 v]
+
+when I receive [Level8 v]
+switch backdrop to [background11 v]
+
+when I receive [Level9 v]
+switch backdrop to [background12 v]
+
+when I receive [Last level boss Shoop da Whoop v]
+switch backdrop to [background14 v]
+wait (2.5) seconds
+switch backdrop to [background13 v]
+
+when I receive [You Win! v]
+switch backdrop to [background15 v]
+stop [all v]
+
+==== Start button (5 scripts) ====
+when @greenFlag clicked
+show
+
+when @greenFlag clicked
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Start game v]
+
+when I receive [Instructions v]
+hide
+
+when I receive [Back to menu v]
+show
+
+==== Instructions (5 scripts) ====
+when @greenFlag clicked
+show
+
+when I receive [Start game v]
+hide
+
+when @greenFlag clicked
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Instructions v]
+
+when I receive [Back to menu v]
+show
+
+==== Back to menu (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Instructions v]
+show
+
+when @greenFlag clicked
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Back to menu v]
+
+==== Stick dude! (38 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+switch costume to [costume1 v]
+go to x: (-228) y: (-81)
+
+when @greenFlag clicked
+forever
+    if <not <touching color [#000008]?>> then
+        change y by (-3)
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <key [right arrow v] pressed?> then
+        point in direction (90)
+        change x by (2)
+    end
+    if <key [left arrow v] pressed?> then
+        point in direction (-90)
+        change x by (-2)
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <key [right arrow v] pressed?> then
+        point in direction (90)
+        change x by (3)
+    end
+    if <key [left arrow v] pressed?> then
+        point in direction (-90)
+        change x by (-3)
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <key [up arrow v] pressed?> then
+        repeat (10)
+            change y by (10)
+        end
+        wait until <touching color [#000008]?>
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <<<touching color [#ff0000]?> or <touching color [#ce0000]?>> and <(Level) = [1]>> then
+        go to x: (-228) y: (-81)
+        change [Lives v] by (-1)
+    end
+end
+
+when I receive [Game Over! v]
+hide
+
+when @greenFlag clicked
+forever
+    if <touching [Next level 1 v]?> then
+        broadcast [Level 2 v]
+        change [Level v] by (1)
+        go to x: (178) y: (153)
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Lives) = [0]> then
+        if <<touching color [#ff0000]?> or <touching color [#ce0000]?>> then
+            go to x: (-228) y: (-81)
+            change [Lives v] by ()
+        end
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <(Level) = [2]> then
+        if <<touching color [#ff0000]?> or <touching color [#ce0000]?>> then
+            go to x: (178) y: (153)
+            change [Lives v] by (-1)
+        end
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <(Lives) = [0]> then
+        if <<touching color [#ff0000]?> or <touching color [#ce0000]?>> then
+            change [Lives v] by ()
+        end
+        if <(Level) = [2]> then
+            change [Lives v] by ()
+        end
+    end
+end
+
+when I receive [Level 2 v]
+forever
+    if <touching [*3a v]?> then
+        broadcast [Level 2 diagonal v]
+    end
+end
+
+when I receive [Level 2 diagonal v]
+forever
+    if <touching [Star v]?> then
+        broadcast [Open close v]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <<touching [Next level 2 v]?> and <(Level) = [2]>> then
+        broadcast [Level 3 v]
+        change [Level v] by (1)
+    end
+end
+
+when I receive [Level 3 v]
+go to x: (218) y: (-95)
+
+when I receive [Level 3 v]
+forever
+    if <<(Level) = [3]> and <<touching color [#ff0000]?> or <touching color [#ce0000]?>>> then
+        go to x: (218) y: (-95)
+        change [Lives v] by (-1)
+    end
+end
+
+when I receive [Level 3 v]
+forever
+    if <touching [*4b v]?> then
+        broadcast [Level 4 diagonal v]
+    end
+end
+
+when I receive [Level 4 diagonal v]
+forever
+    if <<touching [Next level 3 v]?> and <(Level) = [3]>> then
+        change [Level v] by (1)
+        broadcast [Level 4 v]
+        go to x: (200) y: (-101)
+    end
+end
+
+when I receive [Level 4 v]
+forever
+    if <<(Level) = [4]> and <<touching color [#ff0000]?> or <touching color [#ce0000]?>>> then
+        go to x: (200) y: (-101)
+        change [Lives v] by (-1)
+    end
+end
+
+when I receive [Level 4 v]
+forever
+    if <touching [*5c v]?> then
+        broadcast [Level 4 jumpside v]
+    end
+end
+
+when I receive [Level 4 v]
+forever
+    if <touching [Next level 4 v]?> then
+        broadcast [Level5 v]
+        change [Level v] by (1)
+        go to x: (217) y: (-71)
+    end
+end
+
+when I receive [Level5 v]
+forever
+    if <<<touching [Stomper4 v]?> or <touching [Stomper5 v]?>> or <<touching [Stomper6 v]?> or <<> or <<touching [Stomper7 v]?> or <touching [Stomper8 v]?>>>>> then
+        go to x: (223) y: (-68)
+        change [Lives v] by (-1)
+    end
+end
+
+when I receive [Level5 v]
+forever
+    if <touching [Next level 5 v]?> then
+        broadcast [Level6 v]
+        change [Level v] by (1)
+        go to x: (223) y: (-70)
+    end
+end
+
+when I receive [Level6 v]
+forever
+    if <<touching color [#ff0000]?> or <touching color [#ce0000]?>> then
+        change [Lives v] by (-1)
+        go to x: (203) y: (-105)
+    end
+end
+
+when I receive [Level6 v]
+forever
+    if <touching [Next level 6 v]?> then
+        broadcast [Level7 v]
+        change [Level v] by (1)
+        go to x: (223) y: (-96)
+    end
+end
+
+when I receive [Level7 v]
+forever
+    if <touching [*4f v]?> then
+        broadcast [Level 7 Moving v]
+    end
+end
+
+when I receive [Level 7 Moving v]
+forever
+    if <touching [Next level 7 v]?> then
+        broadcast [Level8 v]
+        change [Level v] by (1)
+        change [Lives v] by (1)
+        go to x: (223) y: (-96)
+    end
+end
+
+when I receive [Level8 v]
+forever
+    if <<touching [Stomper11 v]?> or <touching [ v]?>> then
+        change [Lives v] by (-1)
+        go to x: (-223) y: (-96)
+    end
+end
+
+when I receive [Level8 v]
+forever
+    if <touching [*3g v]?> then
+        broadcast [*3g dead v]
+    end
+end
+
+when I receive [*3g dead v]
+forever
+    if <touching [Next level 8 v]?> then
+        broadcast [Level9 v]
+        go to x: (-213) y: (-95)
+        change [Level v] by (1)
+    end
+end
+
+when I receive [Level9 v]
+forever
+    if <touching color [#ff0000]?> then
+        go to x: (-213) y: (-107)
+        change [Lives v] by (-1)
+    end
+end
+
+when I receive [Level9 v]
+forever
+    if <touching [Next level 9 v]?> then
+        broadcast [Last level boss Shoop da Whoop v]
+        go to x: (-211) y: (-109)
+        change [Level v] by (1)
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+hide
+wait (2.5) seconds
+show
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <touching color [#0042ff]?> then
+        change [Lives v] by (-1)
+        go to x: (-218) y: (-109)
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <<(Costume Shoop da Whoop) = [0]> and <<color [#636363] is touching [#ff0000]?> or <color [#636363] is touching [#000008]?>>> then
+        change [Boss Health v] by (-1)
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <key [space v] pressed?> then
+        wait (0.1) seconds
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (0.1) seconds
+        switch costume to [costume5 v]
+        wait (0.5) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when I receive [You Win! v]
+hide
+
+==== Movement (11 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+set size to (150) %
+switch costume to [costume1 v]
+go to x: (8) y: (19)
+
+when I receive [Level 2 v]
+switch costume to [costume2 v]
+
+when I receive [Level 3 v]
+switch costume to [costume3 v]
+
+when I receive [Game Over! v]
+hide
+
+when I receive [Level 3 v]
+go to x: (-106) y: (95)
+
+when I receive [Level 4 v]
+switch costume to [costume4 v]
+go to x: (-88) y: (89)
+
+when @greenFlag clicked
+forever
+    if <(Level) = [4]> then
+        set size to (173) %
+    end
+end
+
+when I receive [Level5 v]
+hide
+
+when I receive [Last level boss Shoop da Whoop v]
+wait (2.5) seconds
+show
+switch costume to [costume5 v]
+
+when I receive [You Win! v]
+hide
+
+==== Levels (13 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Start game v]
+forever
+    if <(Level) = [1]> then
+        switch costume to [costume1 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [2]> then
+        switch costume to [costume2 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [3]> then
+        switch costume to [costume3 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [4]> then
+        switch costume to [costume4 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [5]> then
+        switch costume to [costume5 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [6]> then
+        switch costume to [costume6 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [7]> then
+        switch costume to [costume7 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [8]> then
+        switch costume to [costume8 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [9]> then
+        switch costume to [costume9 v]
+    end
+end
+
+when I receive [Start game v]
+forever
+    if <(Level) = [10]> then
+        switch costume to [costume10 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+hide
+wait (2.5) seconds
+show
+
+==== Lives (6 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+forever
+    if <(Lives) = [3]> then
+        switch costume to [costume1 v]
+    end
+end
+
+when I receive [Start game v]
+show
+forever
+    if <(Lives) = [2]> then
+        switch costume to [costume2 v]
+    end
+end
+
+when I receive [Start game v]
+show
+forever
+    if <(Lives) = [1]> then
+        switch costume to [costume3 v]
+    end
+end
+
+when I receive [Start game v]
+show
+forever
+    if <(Lives) = [0]> then
+        switch costume to [costume4 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+hide
+wait (2.5) seconds
+show
+
+==== *1 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *2 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 v]
+hide
+
+when I receive [Start game v]
+show
+
+==== *3 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== Press green flag (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Game Over! v]
+show
+switch costume to [costume1 v]
+go to [front v] layer
+
+==== *4 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *5 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *6 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+go to x: (193) y: (-54)
+forever
+    glide (2) secs to x: (193) y: (65)
+    wait (2) seconds
+    glide (2) secs to x: (193) y: (-54)
+    wait (2) seconds
+end
+
+when I receive [Level 2 v]
+hide
+
+==== *7 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *8 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *9 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *10 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== *11 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+
+when I receive [Level 2 v]
+hide
+
+==== Next level 1 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+show
+go to x: (-186) y: (78)
+switch costume to [costume1 v]
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level 2 v]
+hide
+
+==== *1a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 v]
+show
+
+when I receive [Level 3 v]
+hide
+
+==== *2a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 v]
+show
+go to x: (103) y: (94)
+forever
+    wait (2) seconds
+    glide (3.8) secs to x: (-150) y: (20)
+    wait (2) seconds
+    glide (3.8) secs to x: (103) y: (94)
+end
+
+when I receive [Level 3 v]
+hide
+
+==== *3a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 v]
+show
+
+when I receive [Level 3 v]
+hide
+
+==== *4a (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 diagonal v]
+show
+switch costume to [costume1 v]
+
+when I receive [Open close v]
+forever
+    wait (2) seconds
+    next costume
+end
+
+when I receive [Level 3 v]
+hide
+
+==== *5a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 diagonal v]
+show
+
+when I receive [Level 3 v]
+hide
+
+==== *6a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 diagonal v]
+show
+
+when I receive [Level 3 v]
+hide
+
+==== Star (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 diagonal v]
+wait (1) seconds
+show
+forever
+    wait (1) seconds
+    next costume
+end
+
+when I receive [Level 2 diagonal v]
+forever
+    if <touching [Stick dude! v]?> then
+        hide
+        broadcast [Level 2 ledge v]
+    end
+end
+
+when I receive [Level 3 v]
+hide
+
+==== *7a (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 ledge v]
+show
+
+when I receive [Level 3 v]
+hide
+
+==== Next level 2 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 2 v]
+show
+switch costume to [costume1 v]
+go to x: (-207) y: (-126)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level 3 v]
+hide
+
+==== *1b (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+hide
+
+when I receive [Level 3 v]
+show
+
+when I receive [Level 4 v]
+hide
+
+==== *2b (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+hide
+
+when I receive [Level 3 v]
+show
+
+when I receive [Level 4 v]
+hide
+
+==== *3b (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+hide
+
+when I receive [Level 3 v]
+show
+
+when I receive [Level 4 v]
+hide
+
+==== *4b (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start game v]
+hide
+
+when I receive [Level 3 v]
+show
+go to x: (-193) y: (-159)
+forever
+    wait (1) seconds
+    glide (1.5) secs to x: (-193) y: (-62)
+    wait (1) seconds
+    glide (1.5) secs to x: (-193) y: (-159)
+end
+
+when I receive [Level 4 v]
+hide
+
+==== *5b (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 diagonal v]
+show
+
+when I receive [Level 4 v]
+hide
+
+==== Stomper1 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 diagonal v]
+show
+go to x: (-22) y: (85)
+forever
+    glide (0.2) secs to x: (-22) y: (1.5)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (-22) y: (85)
+    wait (1.2) seconds
+end
+
+when I receive [Level 4 v]
+hide
+
+==== Stomper2 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 diagonal v]
+show
+go to x: (60) y: (85)
+forever
+    wait (1.2) seconds
+    glide (0.2) secs to x: (60) y: (6)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (60) y: (85)
+end
+
+when I receive [Level 4 v]
+hide
+
+==== *6b (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 diagonal v]
+show
+go to x: (151) y: (1)
+forever
+    wait (1) seconds
+    glide (2) secs to x: (150) y: (94)
+    wait (1) seconds
+    glide (2) secs to x: (151) y: (1)
+end
+
+when I receive [Level 4 v]
+hide
+
+==== Next level 3 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 3 v]
+show
+switch costume to [costume1 v]
+go to x: (174) y: (131)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level 4 v]
+hide
+
+==== *1c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+
+when I receive [Level5 v]
+hide
+
+==== *2c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+go to x: (72) y: (-156)
+forever
+    glide (2) secs to x: (72) y: (-48)
+    wait (1.3) seconds
+    glide (2) secs to x: (72) y: (-156)
+    wait (1.3) seconds
+end
+
+when I receive [Level5 v]
+hide
+
+==== *3c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+go to x: (-9) y: (-155)
+forever
+    wait (1.3) seconds
+    glide (2) secs to x: (-9) y: (-48)
+    wait (1.3) seconds
+    glide (2) secs to x: (-9) y: (-155)
+end
+
+when I receive [Level5 v]
+hide
+
+==== *4c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+go to x: (-95) y: (-156)
+forever
+    glide (2) secs to x: (-95) y: (-49)
+    wait (1.3) seconds
+    glide (2) secs to x: (-95) y: (-156)
+    wait (1.3) seconds
+end
+
+when I receive [Level5 v]
+hide
+
+==== *5c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+
+when I receive [Level5 v]
+hide
+
+==== *6c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 jumpside v]
+show
+
+when I receive [Level5 v]
+hide
+
+==== *7c (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 jumpside v]
+show
+
+when I receive [Level5 v]
+hide
+
+==== Stomper3 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 jumpside v]
+show
+go to x: (162) y: (135)
+forever
+    wait (1.2) seconds
+    glide (0.2) secs to x: (162) y: (22)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (162) y: (135)
+end
+
+when I receive [Level5 v]
+hide
+
+==== Next level 4 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 4 v]
+show
+switch costume to [costume1 v]
+go to x: (221) y: (161)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level5 v]
+hide
+
+==== *1d (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+
+when I receive [Level6 v]
+hide
+
+==== Stomper4 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+go to x: (155) y: (20)
+forever
+    wait (1.2) seconds
+    glide (0.2) secs to x: (155) y: (-104)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (155) y: (20)
+end
+
+when I receive [Level6 v]
+hide
+
+==== Stomper5 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+go to x: (79) y: (-106)
+forever
+    glide (0.2) secs to x: (79) y: (-106)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (79) y: (20)
+    wait (1.2) seconds
+end
+
+when I receive [Level6 v]
+hide
+
+==== Stomper6 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+go to x: (12) y: (20)
+forever
+    wait (1.2) seconds
+    glide (0.2) secs to x: (12) y: (-104)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (12) y: (20)
+end
+
+when I receive [Level6 v]
+hide
+
+==== Stomper7 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+go to x: (-61) y: (22)
+forever
+    glide (0.2) secs to x: (-61) y: (-106)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (-61) y: (22)
+    wait (1.2) seconds
+end
+
+when I receive [Level6 v]
+hide
+
+==== Stomper8 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+go to x: (-142) y: (24)
+forever
+    wait (1.2) seconds
+    glide (0.2) secs to x: (-142) y: (-104)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (-142) y: (24)
+end
+
+when I receive [Level6 v]
+hide
+
+==== Next level 5 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level5 v]
+show
+switch costume to [costume1 v]
+go to x: (-205) y: (-108)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level6 v]
+hide
+
+==== *1e (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+
+when I receive [Level7 v]
+hide
+
+==== *2e (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+forever
+    turn @turnRight (3) degrees::motion
+end
+
+when I receive [Level7 v]
+hide
+
+==== *3e (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+forever
+    turn @turnRight (3) degrees::motion
+end
+
+when I receive [Level7 v]
+hide
+
+==== *4e (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+go to x: (-209) y: (-152)
+forever
+    wait (1) seconds
+    glide (4) secs to x: (1) y: (38)
+    wait (1) seconds
+    glide (4) secs to x: (-209) y: (-152)
+end
+
+when I receive [Level7 v]
+hide
+
+==== *5e (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+
+when I receive [Level7 v]
+hide
+
+==== Stomper9 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+go to x: (168) y: (170)
+forever
+    wait (1.2) seconds
+    glide (0.15) secs to x: (168) y: (81)
+    wait (1.2) seconds
+    glide (1.5) secs to x: (168) y: (170)
+end
+
+when I receive [Level7 v]
+hide
+
+==== Next level 6 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level6 v]
+show
+switch costume to [costume1 v]
+go to x: (220) y: (88)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level7 v]
+hide
+
+==== *1f (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level7 v]
+show
+
+when I receive [Level8 v]
+hide
+
+==== *2f (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level7 v]
+show
+
+when I receive [Level8 v]
+hide
+
+==== *3f (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 7 Moving v]
+show
+
+when I receive [Level8 v]
+hide
+
+==== *4f (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level7 v]
+show
+
+when I receive [Level8 v]
+hide
+
+==== Stomper10 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 7 Moving v]
+show
+go to x: (-5) y: (116)
+forever
+    wait (1.2) seconds
+    glide (1.5) secs to x: (-5) y: (116)
+    wait (1.2) seconds
+    glide (0.1) secs to x: (-5) y: (22)
+end
+
+when I receive [Level8 v]
+hide
+
+==== *5f (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 7 Moving v]
+show
+
+when I receive [Level8 v]
+hide
+
+==== Next level 7 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level 7 Moving v]
+show
+switch costume to [costume1 v]
+go to x: (180) y: (150)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level8 v]
+hide
+
+==== *1g (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+
+when I receive [Level9 v]
+hide
+
+==== Stomper11 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+forever
+    if <(Level) = [8]> then
+        wait (1.5) seconds
+        go to x: (pick random (-150) to (150)) y: (9)
+        point in direction (180)
+        glide (0.5) secs to x: (pick random (-150) to (150)) y: (-135)
+    end
+end
+
+when I receive [Level9 v]
+hide
+
+==== *2g (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+go to x: (-211) y: (-114)
+forever
+    wait (1) seconds
+    glide (2) secs to x: (-211) y: (28)
+    wait (1) seconds
+    glide (2) secs to x: (-211) y: (-114)
+end
+
+when I receive [Level9 v]
+hide
+
+==== *3g (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+
+when I receive [Level9 v]
+hide
+
+==== *4g (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+go to x: (176) y: (44)
+forever
+    wait (1.5) seconds
+    glide (1) secs to x: (176) y: (117)
+    wait (1.5) seconds
+    glide (1) secs to x: (176) y: (44)
+end
+
+when I receive [Level9 v]
+hide
+
+==== Next level 8 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level8 v]
+show
+switch costume to [costume1 v]
+go to x: (180) y: (150)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Level9 v]
+hide
+
+==== *1h (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level9 v]
+show
+go to x: (-171) y: (-172)
+switch costume to [costume2 v]
+forever
+    if <key [space v] pressed?> then
+        go to x: (-118) y: (-198)
+        switch costume to [costume1 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+hide
+
+==== Next level 9 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Level9 v]
+show
+switch costume to [costume1 v]
+go to x: (219) y: (-140)
+forever
+    turn @turnLeft (15) degrees::motion
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+hide
+
+==== *1i (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Last level boss Shoop da Whoop v]
+show
+
+when I receive [You Win! v]
+hide
+
+==== Boss (4 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Last level boss Shoop da Whoop v]
+wait (2.5) seconds
+show
+go to x: (82) y: (-85)
+set volume to (45)%
+set size to (81) %
+forever
+    switch costume to [SHOOP!!! v]
+    glide (1) secs to x: (81) y: (-11)
+    glide (1) secs to x: (13) y: (-77)
+    glide (1) secs to x: (86) y: (-91)
+    glide (1) secs to x: (28) y: (-87)
+    play sound [ImaFirinMyLazer v] until done
+    change [Costume Shoop da Whoop v] by (1)
+    switch costume to [SHOOP!!! v]
+    start sound [ShoopDaWhoop v]
+    switch costume to [SHOOP!!!1 v]
+    wait (1) seconds
+    switch costume to [SHOOP!!! v]
+    change [Costume Shoop da Whoop v] by (-1)
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <touching color [#636363]?> then
+        change [Boss Health v] by (-1)
+    end
+end
+
+when I receive [You Win! v]
+hide
+
+==== Boss health (8 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Last level boss Shoop da Whoop v]
+wait (2.5) seconds
+show
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+set [Boss Health v] to [3]
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <(Boss Health) = [3]> then
+        switch costume to [costume1 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <(Boss Health) = [2]> then
+        switch costume to [costume2 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <(Boss Health) = [1]> then
+        switch costume to [costume3 v]
+    end
+end
+
+when I receive [Last level boss Shoop da Whoop v]
+forever
+    if <(Boss Health) = [0]> then
+        switch costume to [costume4 v]
+        broadcast [You Win! v]
+    end
+end
+
+when I receive [You Win! v]
+hide
+
+==== Boss health writing (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Last level boss Shoop da Whoop v]
+wait (2.5) seconds
+show
+
+when I receive [You Win! v]
+hide

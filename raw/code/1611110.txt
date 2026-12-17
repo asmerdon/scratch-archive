@@ -1,0 +1,50 @@
+4 sprites. Saved from project 1611110.
+
+==== Stage (0 scripts) ====
+
+
+==== Ball (5 scripts) ====
+when @greenFlag clicked
+go to x: (3) y: (141)
+
+when @greenFlag clicked
+forever
+    if on edge, bounce
+    move (15) steps
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Paddle v]?> then
+        point in direction ((180) - (direction))
+        start sound [Pop v]
+        change [Score v] by (1)
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [DEAD area! v]?> then
+        broadcast [GAME OVER! v]
+    end
+end
+
+when @greenFlag clicked
+set [Score v] to [0]
+
+==== Paddle (1 scripts) ====
+when @greenFlag clicked
+forever
+    set x to (mouse x)
+end
+
+==== DEAD area! (0 scripts) ====
+
+
+==== Sprite1 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [GAME OVER! v]
+show
+stop [all v]

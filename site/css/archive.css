@@ -1,0 +1,27 @@
+/* Additions to the original 2011 global.css */
+[hidden]{display:none!important}
+#userbar{color:#444}
+#player{width:482px;margin:0 auto;background:#fff}
+#controls{height:27px;background:#e8eaec;border:1px solid #999;border-bottom:0;text-align:right;padding:0 4px;border-radius:5px 5px 0 0;box-sizing:border-box}
+#controls button{background:none;border:0;cursor:pointer;height:25px;width:28px;padding:2px;vertical-align:top}
+#controls button:hover{background:#cfd6dc}#full{float:left}
+#screen{position:relative;width:480px;height:360px;border:1px solid #999}
+#stage{width:100%;height:100%}
+#cover{position:absolute;inset:0;background:rgba(255,255,255,.55) no-repeat center/100% 100%;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:5}
+#cover svg{width:90px;height:90px;filter:drop-shadow(0 0 4px #fff)}#covermsg{background:#fff;padding:0 6px;font-weight:bold}
+#player:fullscreen{width:100vw;height:100vh;display:flex;flex-direction:column}
+#player:fullscreen #screen{flex:1;width:auto;height:auto;border:0;background:#000}
+.gone{width:480px;margin:0 auto;text-align:center;border:1px solid #bbb;background:#f4f4f4;padding:20px 0}
+.gone img{max-width:240px;border:1px solid #999;display:block;margin:0 auto 10px}
+.mystuff_thumb{height:165px}.mystuff_thumb.lost img{opacity:.35}.mystuff_thumb .lostnote{color:#a00}
+.sidelist a,.sidelist span.person{word-break:break-all}.sidelist.people{max-height:420px;overflow-y:auto}.sidelist.people li{cursor:default}
+#notes p,.bio{overflow-wrap:anywhere}#notes:hover{overflow:hidden}
+.comment_1{margin-left:34px}.asof{color:#888;font-size:11px}
+.taglist span{display:inline-block;margin:0 6px 4px 0}.mystuff_content:after{content:"";display:block;clear:both}
+#code{clear:both;margin:10px 0 20px;border:1px solid #bbb;border-radius:6px;background:#fafafa;padding:6px 10px}
+#code summary{cursor:pointer;font-size:15px;font-weight:bold;color:#2a5db0;padding:4px 0}
+#code .codetabs{margin:8px 0;display:flex;flex-wrap:wrap;gap:4px}
+#code .codetabs button{border:1px solid #aaa;background:#eee;border-radius:4px;padding:3px 8px;cursor:pointer;font:inherit;font-size:12px}
+#code .codetabs button.on{background:#2a5db0;color:#fff;border-color:#2a5db0}
+#code .codeout{max-height:900px;overflow:auto;background:#fff;border:1px solid #ddd;padding:8px}
+#code .codeout>div,#code .codeout>pre{display:block;margin:0 0 14px}.codeinfo{color:#666;font-size:12px;margin:0 0 10px}

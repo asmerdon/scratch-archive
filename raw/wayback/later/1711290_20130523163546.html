@@ -1,0 +1,1345 @@
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+     
+    <meta name="google-site-verification" content="m_3TAXDreGTFyoYnEmU9mcKB4Xtw5mw6yRkuJtXRKxM" />
+    <title>iPad Mini on Scratch</title>
+    
+
+
+
+    
+        <link href="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/css/main.8e558f7b387c.css" rel="stylesheet" type="text/css" />
+   
+   <link rel="stylesheet" href="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//css/handheld.css" media="handheld, only screen and (max-device-width:480px)"/>
+
+    
+    
+        <link href="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/css/project_base.4c6b1d57a53c.css" rel="stylesheet" type="text/css" />
+    
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/themes/base/jquery-ui.css" rel="stylesheet">
+
+    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script> 
+    <script type="text/javascript" src="http://cdn.getsentry.com/lib/raven-js/raven-0.6.min.js"></script> <!-- depends on jquery -->
+    <script>
+      window.console||(window.console={log:$.noop,error:$.noop,debug:$.noop}); // ensure console fails gracefully when missing
+      // define _gaq here to log errors with GA. ga.js script gets loaded furthe down
+      var _gaq = window._gaq || [];
+      _gaq.push(['_setAccount', 'UA-30688952-1']);
+      _gaq.push(['_trackPageview']);
+      
+      if(!location.port){ // if not on a developer port
+        (function(){
+          Raven.config('https://e359fd9a45c94dc39a46744c1a76ec2b@app.getsentry.com/3893'); // configure GetSentry
+          var oldWindowOnError = window.onerror; // need this for window.onerror to work correctly in IE8.
+          window.onerror = function(msg,file,lineNum){// catch & report any errors in window.onerror supporting browsers.
+            _gaq.push(['_trackEvent', 'Error_JavaScript', msg + '  file:' + file + '  line:' + lineNum ]); // track errors with GA since
+      
+            //if we're on jiggler throw the error to the user
+            if(location.host.indexOf('jiggler') > -1) {
+              if(oldWindowOnError) oldWindowOnError(msg,file,lineNum);
+              return false;
+            }
+            console.log('WINDOW.ONERROR ','msg: ',msg,'file: ',file,'lineNum: ',lineNum); // otherwise log it
+            return true; // and capture it so code continues
+          };
+        })();
+        }
+    </script>
+  </head>
+  
+  <body class="
+white
+" >
+    <!--[if lt IE 8]>
+      <p class="upgrade-browser">Scratch 2.0 only supports IE8 and above. To use the site, <a href="http://browsehappy.com/">upgrade your browser today</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a>.</p>
+    <![endif]-->
+    <div id="pagewrapper">
+       
+      
+      <div id="topnav" >
+        <div class="container">
+          <a href="/" class="logo"><span class="scratch"></span></a>
+          <ul class="site-nav">
+            <li><a id="project-create" href="/projects/editor/?tip_bar=getStarted">Create</a></li><li><a href="/explore/?date=this_month">Explore</a></li><li><a href="/discuss/">Discuss</a></li><li class="last"><a href="/help/">Help</a></li>
+          </ul>
+            <form class="search" action="/search/projects/" method="get" class="search">
+            <span class="glass"></span>
+	    
+	    <input type="text" placeholder="Search" name="q">
+               
+              <input type="hidden" name="date" value="anytime">
+          <input type="hidden" name="sort_by" value="datetime_shared">
+          </form>
+            
+      <ul class="account-nav" >
+            <li class="join-scratch" data-control="registration"><span class=""><span>Join Scratch</span></span></li><li id="login-dropdown" class="sign-in dropdown"><span data-toggle="dropdown" class="dropdown-toggle"><span>Sign in</span></span><div class="popover bottom dropdown-menu"><div class="arrow"></div><div class="popover-content"><form method="post" id="login" action="#"><label for="username">Username</label><input type="text" id="login_dropdown_username" name="username" maxlength="30" class="wide username" /><label for="password" class="password">Password</label><input type="password" name="password" class="wide password" /><div class="ajax-loader" style="display:none; float: left;"></div><button type="submit">Sign in</button><span class="forgot-password"><a href="/accounts/password_reset/">Forgot password?</a></span><div class="error"></div></form></div></div></li><li data-control="modal-login" class="sign-in mobile"><span>Sign in</span></li>
+          </ul>
+          
+        </div>
+      </div> 
+        
+    
+        
+        <div class="container" id="content">
+	
+	
+        
+         
+	
+	
+        <div id="alert-view"></div>
+        
+
+
+
+
+
+<div class="showcase" id="project" data-project-id="1711290">
+  <div class="box">
+    <div class="box-head">
+      
+      <div class="header-text">
+        
+<h2 id="title">iPad Mini</h2>
+
+        <div id="author">
+           by
+          <a href="/users/uglypear/"><span id="owner">uglypear</span></a>
+        </div>
+      </div>
+      
+  
+
+      <div class="buttons">
+        <div id="editor-stats">
+        <div class="stat"><span class="count" id="script-count">&nbsp;</span> scripts</div>
+        <div class="stat"><span class="count" id="sprite-count">&nbsp;</span> sprites</div>
+        </div>
+        <a href="#editor">
+          <div class="button" id="see-inside">
+              <span class="see-inside icon white">See inside</span>
+          </div>
+        </a>
+    </div>
+      
+    </div>
+    <div class="box-content">
+      <div class="stage">
+        <div id="player" class="player">
+        
+        <!-- Start template projects/public.html project-swf -->
+          <!-- Start template project/includes/flash_player_object.html -->
+    <script>
+      // enables the SWF to log errors
+      function JSthrowError(e) {
+        if (window.onerror) window.onerror(e, 'swf', 0);
+        else console.error(e);
+      }
+    </script>
+
+    <script>
+      // ensure JSeditorReady exists when the SWF calls it.
+      // THIS MUST BE BEFORE THE SWF IN THE HTML FOR IE TO LOAD CACHED PROJECTS
+      // The rest of the SWF functions are defined in js/apps/projects/scratch_app.js
+      window.SWFready=$.Deferred(); // Deferred makes sure we don't call ASSetEditMode before SWF is ready.
+      function JSeditorReady() {
+        console.log('swfReady');
+        SWFready.resolve();
+        return true;
+      }
+    </script>
+
+      <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="100%" height="100%" id="scratch" style="visibility:visible">
+        <param name="movie" value="/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/Scratch.swf" />
+        <param name="allowScriptAccess" value="always" />
+        <param name="allowFullScreen" value="true" />
+        <param name="wmode" value="opaque" /> <!--should be opaque in order for IE to render its z-index correctly -->
+        <param name="menu" value="false">
+        <!--[if !IE]>-->
+        <object type="application/x-shockwave-flash" data="/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/Scratch.swf" width="100%" height="100%"  style="visibility:visible">
+          <param name="movie" value="/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/Scratch.swf" />
+          <param name="allowScriptAccess" value="always">
+          <param name="allowFullScreen" value="true">
+          <param name="wmode" value="opaque">
+          <param name="menu" value="false">
+        <!--<![endif]-->
+          <div style="text-align:center;margin:10px;">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/171/1290.png" style="height:179px;"/>
+            <p style="color:#aaa;font-size:22px;margin-top:14px;line-height:28px;">Oh Noes! Scratch project cannot display.<br/>Flash player is disabled or missing.</p>
+            <a href="http://www.adobe.com/go/getflashplayer">
+              <img src="http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" target="_blank" />
+            </a>
+          </div>      
+        <!--[if !IE]>-->
+        </object>
+        <!--<![endif]-->
+      </object>
+<!-- End template project/includes/flash_player_object.html -->
+
+        <!-- End template projects/public.html project-swf -->
+        
+        </div>
+      </div>
+      <div id="info" class="info">
+        
+        <div class="dynamic">
+          
+
+
+          
+<div class="text-block">
+    <b>Notes and Credits </b>
+  <div id="description" class="read-only instructions">
+    <div class="scrollbar"><div class="track"><div class="thumb"><div class="end"></div></div></div></div>
+    <div class="viewport">
+      <div class="overview">
+        <p><p>ADD HEAPS OF TAGS AND LOVE-IT<br />IPAD 2 UPDATE 5.0<br />NEW FEATURES<br />Home button on fruit ninga<br />New logos<br />App store<br />Bug fixes</p>
+
+<p>This is my version of the iPad 2, it has taken me weeks fixing bugs and adding features<br />I am trying to get the apps working</p>
+
+<p>Update soon.</p></p>
+      </div>
+    </div>
+  </div>
+ </div>
+
+        </div>
+        <div id="fixed" class="fixed">
+          
+          
+          
+          
+
+<div id="project-tags" class="has-tags">
+  <div class="tag-box">
+    
+      <span class="tag"><a href="">ipad</a></span>
+    
+      <span class="tag"><a href="">music</a></span>
+    
+      <span class="tag"><a href="">art</a></span>
+    
+  </div>
+</div>
+
+
+          <div class="dates">
+          
+          <span class="date-shared">
+            <a href="" class="copyright"></a>
+            
+Shared on: 8 Apr 2011
+
+          </span>
+      <span class="date-updated">Last modified: 8 Apr 2011</span>
+          
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="actions clearfix">
+        
+        <div id="stats" class="active">
+          <div class="action tooltip top first" data-control="modal-login" data-stat="favoriters" data-add="true">
+            <span class="hovertext"><span class="arrow"></span>Favorite this project</span>
+            <span class="favorite icon" data-content="fav-count">
+              53
+            </span>
+          </div>
+
+          <div class="action tooltip top" id="love-this" data-control="modal-login" data-stat="lovers" data-add="true">
+            <span class="hovertext"><span class="arrow"></span>Love this project</span>
+            <span class="love icon" data-content="love-count">
+              64</span>
+          </div>
+
+          
+
+<div class="action tooltip top" id="share-to">
+  <span class="hovertext"><span class="arrow"></span> Share project on other websites</span>
+  <span class="dropdown-toggle text black" data-control="open-share-to">Share to<span class="caret"></span></span>
+</div>
+
+
+
+
+          <div class="stats">
+            <div id="total-views" class="first action tooltip top grey">
+              <span class="hovertext"><span class="arrow"></span>Total views</span>
+              <span class="icon views">1586</span>
+            </div>
+            <div class="action last tooltip top grey">
+              <span class="hovertext"><span class="arrow"></span>View the remix tree</span>
+              <a href="/projects/1711290/remixtree/" class="remix-tree">
+                <span class="icon remix-tree">&nbsp;35</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="player-box-footer-module" id="player-box-footer">
+</div>
+
+<div id="add-to-menu"  class="player-box-footer-module hide page">
+  <div class="section first">
+  <h4>Add this project to studios you curate</h4>
+    Just check the studio you wish to add to from the list below
+  <div class="studio-list">
+    <ul>
+      <div class="next-page" data-url="/site-api/galleries/curated_by/1/"></div>
+    </ul>
+  </div>
+</div>
+  <div class="close">x</div>
+</div>
+
+<div id="share-to-menu"  class="player-box-footer-module hide page">
+  <div class="section embed first">
+    <h4>Embed</h4> 
+    <form class="form-horizontal">
+    <textarea width="98%">
+      <iframe allowtransparency="true" width="485" height="402" src="http://scratch.mit.edu/projects/embed/1711290/" frameborder="0" allowfullscreen></iframe>
+    </textarea>
+    <span class="small-text">Copy and paste the embed code above.</span>
+    </form>
+  </div>
+  <div class="section social">
+    <h4>Share to</h4>
+    <span>Coming very soon..</span>
+    
+  </div>
+<div class="section download hide" id="old-scratch-project">
+  <h4>Download 1.4 Project</h4>
+  <a class="grey button" href=""><span class="text">Download code</span></a>
+</div>
+<div class="close">x</div>
+</div>
+
+
+
+
+
+<div class="cols related">
+  <div class="col-11">
+    <div class="box">
+      <div class="box-head">
+        <h4><span class="icon-sm comment black"></span>Comments (82)</h4>
+      </div>
+      <div class="box-content">
+        
+            
+<div id="comments">
+  <div id="comment-form">
+    
+    
+        <form id="main-post-form">
+        <div class="control-group">
+            
+            <textarea name="content" placeholder="Leave a comment" data-control="modal-login"></textarea>
+            <span class="small-text">You have <span id="chars-left">500</span> characters left.</span>
+        </div>
+        <div class="control-group">
+            <div class="button small" data-control="modal-login" data-parent-thread="" data-commentee-id=""><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+            <span class="notification"></span>
+        </div>
+        </form>
+    
+  </div>
+  <div>
+    <ul class="comments" data-content="comments">
+      <li id="comments-loading" class="top-level-reply"><span>Comments loading...</span></li>
+    </ul>
+  </div>
+</div>
+
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="col-5">
+    
+    <div class="box">
+      <div class="box-head">
+        <h4><span class="icon-sm remix black"></span>Remixes (26)</h4>
+    <a href="remixes" class="right">View all</a>
+      </div>
+      <div class="box-content grey">
+        <ul class="media-col">
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2288243/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/228/8243.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2288243/">iPad 2</a></span>
+          <span class="owner">by laserparty101</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2228294/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/222/8294.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2228294/">iPad 2</a></span>
+          <span class="owner">by gerryJGCumbres</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2205972/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/220/5972.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2205972/">ipad fun game</a></span>
+          <span class="owner">by gabebassett7</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2131776/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/213/1776.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2131776/">i Phone</a></span>
+          <span class="owner">by 1234567891111</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2045819/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/204/5819.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2045819/">iPad 2 (Backlong&#39;s Version)</a></span>
+          <span class="owner">by Backlong</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2043512/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/204/3512.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2043512/">iPad 2</a></span>
+          <span class="owner">by supersweetgamer</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1937935/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/193/7935.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1937935/">iPad v 1.2 (C) Some Rights Resevered</a></span>
+          <span class="owner">by yoyoscratch1</span>
+          
+          <span class="stats">4 remixes</span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1923787/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/192/3787.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1923787/">iPad v 1.1 (C) Some Rights Resevered</a></span>
+          <span class="owner">by yoyoscratch1</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1922563/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/192/2563.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1922563/">iPad v 1.0 (C) Some Rights Resevered</a></span>
+          <span class="owner">by yoyoscratch1</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1910640/" class="image">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/191/0640.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1910640/">iPhone 4 v1.0</a></span>
+          <span class="owner">by Saca312</span>
+          
+          <span class="stats"></span>
+          
+          </a>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+    
+
+
+    
+    <div class="box galleries" id="galleries">
+      <div class="box-head">
+        <h4><span class="icon-sm studio black"></span>Studios  (7)</h4>
+    <a href="studios" class="right">View all</a>
+      </div>
+      <div class="box-content grey">
+        <ul class="media-col">
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/163363/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/163363_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/163363/">lpb wars
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/138622/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/138622_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/138622/">Awesome Stuff II
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/125771/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/125771_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/125771/">macintošh
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/122108/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/122108_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/122108/">Meus jogos favoritos de outras pessoas:
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/121969/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/121969_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/121969/">Me and my life
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/119910/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/119910_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/119910/"> Heavy (Well scripted) projects
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/119126/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/119126_170x100.png" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/119126/"> Apple
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+
+</div>
+
+
+
+<div class="modal hide" id="media-library">
+  <div class="modal-header" id="top-row">
+    	<span type="button" class="close" data-dismiss="modal">×</span>
+    	<div id="library-name" class="titlecase"></div>
+    
+  </div>
+  <div class="modal-body">
+    <div id="main">
+		<div id="left-column" class="inner">
+			<div id="filters">
+				<div id="category">
+					<h4>Category</h4>
+					<ul></ul>
+				</div>
+				<div id="theme">
+					<h4>Theme</h4>
+					<ul></ul>
+				</div>
+				<div id="type">
+					<h4>Type</h4>
+					<ul></ul>
+				</div>
+				<div id="features">
+					<h4>Features</h4>
+					<ul></ul>
+				</div>
+			</div>
+			<div id="sound"></div>
+		</div>
+		<div id="results-container" class="inner">
+			<ul id="results"></ul>
+			<div id="info-box">
+				<div id="selected-object">
+					<h4 id="object-name" class="titlecase">&nbsp</h4>
+					<div id="object-info">
+						<div id="sprite-counts">
+							<div id="scripts" class="count">&nbsp</div>
+							<div id="costumes" class="count">&nbsp</div>
+							<div id="sounds" class="count">&nbsp</div>
+						</div>
+						<div id="sprite-description">Description of the sprite</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="bottom-row">
+			<div id="cancel" class="inner"><span class="button small grey"><span>Cancel</span></span></div>
+			<div id="ok" class="inner"><span class="button small"><span>OK</span></span></div>
+		</div>
+	</div>
+  </div>
+</div>
+
+
+
+<div id="tip-bar"></div>
+
+        </div>
+    
+        
+        
+
+<div id="explore-bar">
+	<div id="explore-header" class="closed">
+		<div id="explore-header-closed">
+			<div class="header-text"><div id="open">&nbsp;&nbsp;</div><!-- <span id="new" class="foo">New!</span> -->More projects by uglypear</div>
+		</div>
+		<div id="explore-header-open" class="hidden">	
+			<div class="header-text">
+				<span id="creator-text" class="explore-by-text hidden" ></span>
+				<span id="remixes-text" class="explore-by-text hidden"></span>
+				<!-- <span id="location-text" class="explore-by-text hidden"></span> -->
+				<span id="galleries-text" class="explore-by-text hidden">Related Projects</span>
+			</div>
+			<div id="explore-buttons">
+				<span id="creator" class="explore_button button small grey"><span>Creator</span></span></a>
+			<span  id="remixes" class="explore_button button small grey"><span>Remixes</span></span></a>
+				<!--<span id="loves" class="explore_button button small grey"><span>Mutual Loves</span></span></a>-->
+				<!--<span id="location" class="explore_button button small grey"><span>Location</span></span></a> -->
+				<div id="galleries" class="explore_button dropdown button grey small">
+			    	<span class="dropdown-toggle black" data-toggle="dropdown">
+					<span class="selected">Studio</span> 
+			    		<span class="caret"></span>
+			    	</span>
+			      	<div class="dropdown-menu">
+			        	<ul id="gallery-list"></ul>
+			      	</div>
+			    </div>
+			</div>
+			<div id="close">&nbsp&nbsp</div>
+		</div>
+	</div>
+	<div id="related-projects" class="carousel">
+		<div id="inner" class="carousel-inner">
+			<ul class="list-container hidden " id="creator-list"><div class="ajax-loader"></div></ul>
+			<ul class="list-container hidden " id="remixes-list"><div class="ajax-loader"></div></ul>
+			<ul class="list-container hidden " id="galleries-list"></ul>
+			<!--<ul class="list-container hidden " id="loves-list"><div class="ajax-loader"></div></ul>-->
+			<!--<ul class="list-container hidden " id="location-list"><div class="ajax-loader"></div></ul>-->
+		</div>
+		<a class="carousel-control left arrow-left off" href="#related-projects" data-slide="prev">&lsaquo;</a>
+	  	<a class="carousel-control right arrow-right on" href="#related-projects" data-slide="next">&rsaquo;</a>
+	</div>
+</div>
+
+        
+    </div>
+    <div id="footer">
+      <div class="container">
+        <ul class="clearfix" id="footer-menu">
+          <li><a href ="/about">About</a></li>
+          <li><a href = "/educators">Educators</a></li>
+          <li><a href = "/parents">Parents</a></li>
+          <li><a href = "/community_guidelines">Community Guidelines</a></li>
+          <li><a href = "/DMCA">DMCA</a></li>
+          <li><a href = "/contact-us/">Contact Us</a></li>
+          <li>
+          <form action="/i18n/setlang/" method="post">
+            
+          <select name="language" onchange='this.form.submit()'>
+            
+            <option value="en" >English</option>
+            
+            <option value="an" >Aragonés</option>
+            
+            <option value="id" >Bahasa Indonesia</option>
+            
+            <option value="ms" >Bahasa Melayu</option>
+            
+            <option value="ca" >Català</option>
+            
+            <option value="cs" >Česky</option>
+            
+            <option value="cy" >Cymraeg</option>
+            
+            <option value="da" >Dansk</option>
+            
+            <option value="de" >Deutsch</option>
+            
+            <option value="et" >Eesti</option>
+            
+            <option value="eo" >Esperanto</option>
+            
+            <option value="es" >Español</option>
+            
+            <option value="eu" >Euskera</option>
+            
+            <option value="fa-AF" >Dari</option>
+            
+            <option value="fr" >Français</option>
+            
+            <option value="fr-CA" >Français (Canada)</option>
+            
+            <option value="ga" >Gaeilge</option>
+            
+            <option value="hr" >Hrvatski</option>
+            
+            <option value="is" >Íslenska</option>
+            
+            <option value="it" >Italiano</option>
+            
+            <option value="rw" >Kinyarwanda</option>
+            
+            <option value="ku" >Kurdî</option>
+            
+            <option value="la" >Latina</option>
+            
+            <option value="lv" >Latviešu</option>
+            
+            <option value="lt" >Lietuvių</option>
+            
+            <option value="hu" >Magyar</option>
+            
+            <option value="nl" >Nederlands</option>
+            
+            <option value="nb" >Norsk Bokmål</option>
+            
+            <option value="pl" >Polski</option>
+            
+            <option value="pt" >Português</option>
+            
+            <option value="pt-br" >Português Brasileiro</option>
+            
+            <option value="ro" >Română</option>
+            
+            <option value="sk" >Slovenčina</option>
+            
+            <option value="sl" >Slovenščina</option>
+            
+            <option value="fi" >suomi</option>
+            
+            <option value="sv" >Svenska</option>
+            
+            <option value="nai" >Tepehuan</option>
+            
+            <option value="vi" >Tiếng Việt</option>
+            
+            <option value="tr" >Türkçe</option>
+            
+            <option value="ar" >العربية</option>
+            
+            <option value="bg" >Български</option>
+            
+            <option value="el" >Ελληνικά</option>
+            
+            <option value="fa" >فارسی</option>
+            
+            <option value="he" >עִבְרִית</option>
+            
+            <option value="hi" >हिन्दी</option>
+            
+            <option value="hy" >Հայերեն</option>
+            
+            <option value="ja" >日本語</option>
+            
+            <option value="ja-hr" >にほんご</option>
+            
+            <option value="km" >សំលៀកបំពាក</option>
+            
+            <option value="ko" >한국어</option>
+            
+            <option value="mk" >Македонски</option>
+            
+            <option value="mn" >Монгол хэл</option>
+            
+            <option value="mr" >मराठी</option>
+            
+            <option value="my" >မြန်မာဘာသာ</option>
+            
+            <option value="ru" >Русский</option>
+            
+            <option value="sr" >Српски</option>
+            
+            <option value="th" >ไทย</option>
+            
+            <option value="uk" >Українська</option>
+            
+            <option value="zh-cn" >简体中文</option>
+            
+          </select>
+        </form>
+        </li>
+        </ul>
+        <p>Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab</p>
+      </div>
+    </div>
+    
+    
+    
+<!-- templates/modal-login.html block -->
+	    <div class="modal hide fade in" id="login-dialog" style="width: 450px">
+        <form method="post" action="/login/">
+          
+          <fieldset>
+            <div class="modal-header">
+              <a href="#" data-dismiss="modal" class="close">x
+              </a>
+	      <h3>Sign in</h3>
+            </div>
+            <div class="modal-body">
+            
+              <p id="join-msg" class="alert alert-info hide">Scratch 2.0 is currently in beta and only allowing logins from existing accounts. If you have a Scratch account created before <b>January 26th 2013</b>, login below. Otherwise, feel free to explore the beta, or click "Create" to try out the new project editor.</p>
+              <div class="control-group">
+		      <label class="control-label" for="username">Username
+                </label>
+                <div class="controls">
+                  <input class="username" type="text" name="username" maxlength="30" />
+                </div>
+              </div>
+              <div class="control-group">
+		      <label class="control-label" for="password">Password
+                </label>
+                <div class="controls">
+                  <input type="password" name="password" class="password" />
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <span class="error">
+              </span>
+              <div class="buttons-right">
+                <button class="button primary" type="submit">Sign in</button> 
+                
+                  <a data-control="registration">Or Join Scratch</a>
+                
+              </div>
+            </div>
+           
+          </fieldset>
+        </form>
+      </div>
+<!-- end templates/modal-login.html -->
+
+    
+    <div class="modal hide fade" data-backdrop="static" id="registration">
+    </div>
+    
+    
+    
+     
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/jquery-ui.min.js"></script>
+
+
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/js/main.969bda31d73b.js" charset="utf-8"></script>
+
+  
+  <script type="text/javascript">
+    // load gaq script
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  </script>
+  <script>
+    $(document).ready(function(){
+      $('.slider-carousel').sliderCarousel();
+    });
+  </script>
+
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/js/base.8acc987aa9d4.js" charset="utf-8"></script>
+    
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/swfobject.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/carousel.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/explore-bar.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/lib/humane.min.js"></script>
+
+<script>
+  backbone_data = {
+    project:  {
+      
+      pk: null,
+      fields: {},
+      
+    },
+  };
+
+  data = {
+   
+    user: {
+      username: '',
+      id: null
+    },
+    
+    
+    project: {
+      id: 1711290,
+      parentId: null,
+      creator: 'uglypear',
+      title: 'iPad Mini',
+      isPrivate: false,
+    }
+    
+  };
+</script>
+
+
+<script>
+  var projectUrl = '/projects/1711290/';
+</script>
+
+<script>
+    function getCloudToken() {
+        return "";
+    }
+</script>
+<script>var static_url = "http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/", static_path = "/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/";</script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/mediagallery_new.js"></script>
+<script>
+    // Notification system for the SWF
+    var notification = null;
+
+    function JSsetProjectBanner(message, hasLink) {
+
+        if (hasLink) {
+            options = {timeout : 0, clickToClose: true}
+        }
+        else {
+            options = {timeout : 4000, waitForMove: true}
+        }
+
+        if (notification) {
+            notification.remove(function() {
+                notification = humane.log(message, options);
+            });
+        }
+        else {
+            notification = humane.log(message, options);
+        }
+
+    }
+</script>
+
+    
+    
+<script type="text/template" id="template-alert-project-changed">
+    <p>Project was updated  successfully.</p>
+</script>
+
+<script type="text/template" id="template-tip-bar">
+  <div id="tip-bar-inner" class="<%= isOpen ? 'tipsopen' : 'tipsclosed' %>">
+    <div class="tip-header">
+      <span class="tip-icon toggle-control">?</span>
+      <h5>
+        <span class="close-circle-dark">x</span>
+        <span class="tip-ctrl tip-home active">Tips</span>
+      </h5>
+    </div>
+    <div class="tip-content">
+    <div class="tip-arrow-container">
+      <span class="tip-arrow opentip toggle-control">&#9664;</span>
+    </div>
+      <div id="tip-content-container"></div>
+    </div>
+  </div>
+</script>
+
+
+
+<script type="text/template" id="template-collection-count">
+  <%= count %>
+</script>
+
+<script type="text/template" id="template-modal-login">
+<div class="modal hide fade in" id="login-dialog" style="width: 450px">
+  <form method="post" action="/login/">
+    <fieldset>
+      <div class="modal-header">
+        <a href="#" data-dismiss="modal" class="close">x
+        </a>
+        <h3>Login</h3>
+      </div>
+      <div class="modal-body">
+        <div class="control-group">
+        <label class="control-label" for="username">Username
+          </label>
+          <div class="controls">
+            <input id="username" type="text" name="username" maxlength="30" />
+          </div>
+        </div>
+        <div class="control-group">
+        <label class="control-label" for="password">Password
+          </label>
+          <div class="controls">
+            <input type="password" name="password" id="password" />
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span class="error">
+        </span>
+        <span class="button primary" id="sign-in" data-control="site-login">
+        <span>{% trans "Sign in" $}
+          </span>
+        </span>
+      </div>
+    </fieldset>
+  </form>
+</div>
+</script>
+
+<script type="text/template" id="template-comment-module">
+  <div>
+    <div id="comment-form">
+    
+    <form id="main-post-form">
+        <div class="control-group">
+            
+            <textarea name="content" placeholder="Leave a comment" data-control="modal-login"></textarea>
+            <span class="small-text">You have <span id="chars-left">500</span> characters left.</span>
+      </div>
+      <div class="control-group">
+        <div class="button small" data-control="modal-login" data-parent-thread="" data-commentee-id=""><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+        <span class="notification"></span>
+      </div>
+    </form>
+    </div>
+    <ul class="comments" data-content="collection"></ul>
+    <div class="button grey" style="position: relative; left: 47%;" data-control="load-more"><span>Load more</span></div>
+  </div>
+</script>
+
+<script type="text/template" id="template-comment-collection">
+  <% _.each(collection, function(comment) { %>
+    <li data-thread="<%= comment.id %>">
+    <%= commentTemplate({comment: comment, thread_id: comment.id}) %>
+      <% if (comment.all_children.length) { %>
+        <ul>
+          <% for (var i=0; i < comment.all_children.length; i++) { %>
+            <li class="<%= i==2?'lastvisible':i>2?'truncated':'' %>"><%= commentTemplate({comment: comment.all_children[i], thread_id: comment.id}) %></li>
+          <% } %>
+        </ul>
+        <% if (comment.all_children.length>3) { %>
+          <div class="more-replies"><span class="pulldown">See all replies<span class="arrow"> &#9660;</span></span></div>
+        <% } %>
+      <% } %>
+    </li>
+  <% }); %>
+</script>
+
+<script type="text/template" id="template-comment">
+  <div id="comments-<%= comment.pk || comment.id %>" class="comment<% if(comment.visibility != 'visible') { print(' removed'); } %>" data-comment-id="<%= comment.pk || comment.id %>">
+    
+    <img class="avatar" src="<%= comment.user.thumbnail_url %>" />
+    <div class="info">
+      <div class="name">
+        <a href="/users/<%= comment.user.username %>"><%= comment.user.username %><% if(comment.user.admin) { %>*<% }%></a>
+      </div>
+      <div class="content">
+        <% if (comment.commentee) { %>
+        <a href="/users/<%= comment.commentee.user.username %>">@<%= comment.commentee.user.username %></a>
+        <% } %>
+        <%= comment.content %>
+      </div>
+      <div>
+        <span class="time"><%= prettyDate(comment.datetime_created)  || $.format.date(comment.datetime_created, "d MMM yyyy") %> 
+        </span>
+        
+      </div>
+      <div data-content="reply-form"></div>
+    </div>
+  </div>
+</script>
+
+<script type="text/template" id="template-comment-reply">
+  <form>
+    <div class="control-group">
+      <textarea name="content"></textarea>
+      <span class="small-text">You have <span id="chars-left-<%= comment_id %>">500</span> characters left.</span>
+    </div>
+    <div class="control-group">
+        <div class="button small" data-parent-thread="<%= thread_id %>" data-commentee-id="<%= commentee_id %>" data-control="modal-login"><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+      <span class="notification"></span>
+    </div>
+  </form>
+</script>
+
+
+<script type="text/template" id="template-project-title">
+  <div id="title" class="editable read inline">
+    <form>
+      <h2><input value="iPad Mini" name="credits"></h2>
+    </form>
+  </div>
+</script>
+<script type="text/template" id="template-report">
+  
+  <div class="section first report">
+      <div class="form">
+        <h4>Report as inappropriate</h4>
+        <div>
+                Please explain why you feel this project is disrespectful or inappropriate, or otherwise breaks the <a href="/community_guidelines" target="_blank">Scratch Community Guidelines.</a>
+                
+                <br>If your report is about disrespectful or inappropriate use of Cloud Data, you can view the <a href="/cloudmonitor/1711290">list of all Cloud Data operations</a> for this project.
+                
+        </div>
+        <form class="form-horizontal">
+            <textarea placeholder="Type reason here"></textarea>
+            <button type="button" data-control="submit">Send</button>
+        </form>
+      </div>
+      <div class="message">
+        Thanks for reporting this project. The Scratch Team will review it based on the Scratch community guidelines.
+      </div>
+  </div>
+<div data-control="close" class="close">x</div>
+
+</script>
+
+
+
+
+    
+     
+    
+       
+    <script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/apps/registration/main.js"></script> 
+    
+
+    
+  <script>
+    
+var Scratch = Scratch || {};
+Scratch.INIT_DATA = Scratch.INIT_DATA || {};
+
+
+
+Scratch.INIT_DATA.ADMIN = false;
+Scratch.INIT_DATA.LOGGED_IN_USER = {
+  
+  options: {
+     
+    
+permissions: [
+    
+],
+
+
+  },
+};
+
+
+
+
+Scratch.INIT_DATA.PROJECT = {
+
+  
+  model: {
+    id: 1711290,
+    title: 'iPad Mini',
+    notes: 'ADD HEAPS OF TAGS AND LOVE\u002DIT\u000AIPAD 2 UPDATE 5.0\u000ANEW FEATURES\u000AHome button on fruit ninga\u000ANew logos\u000AApp store\u000ABug fixes\u000A\u000A\u000AThis is my version of the iPad 2, it has taken me weeks fixing bugs and adding features\u000AI am trying to get the apps working\u000A\u000AUpdate soon.',
+    credits: 'None',
+    creator: 'uglypear',
+    isPublished: true
+  },
+  
+  
+  embedUrl: 'http://scratch.mit.edu/projects/embed/1711290/',
+  
+  
+}
+
+
+
+Scratch.ALERT_MSGS = {
+  'error': 'Oops! Something went wrong',
+  'inappropriate-generic': 'Hmm...the bad word detector thinks there is a problem with your text. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'inappropriate-comment': 'Hmm...the bad word detector thinks there is a problem with your comment. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'empty-comment': "You can't post an empty comment!",
+  'delete_comment': '<div title="Delete Comment?"><p>Are you sure you want to delete this comment? If the comment is mean or disrespectful, please click report instead, to let the Scratch Team know about it.</p></div>',
+  'report_comment': '<div title="Report Comment?"></p>Are you sure you want to report this comment?</p></div>',
+  'followed': 'You are now following ',
+  'unfollowed': 'You are no longer following ',
+  'comment-spam': "Hmm, seems like you've posted the same comment a bunch of times. Please don't spam.",
+  
+
+  'notes-changed': 'Changes saved',
+  'added-to-studio': 'Added to studio',
+  'tags-changed': 'Changes saved',
+  'tags-limited': 'Limit of 3 tags.',
+  'tags-edit-error': 'Server error when editing tag.  Please reload the page to see updates.',
+  'inappropriate-tag': 'Hmm...the bad word detector thinks there is a problem with your tag. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+
+
+}
+
+
+  </script>
+  
+    <script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__//js/apps/global.js"></script>
+    <script>
+      Scratch.NotificationPollTime = 60000;
+    </script>
+    
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__v-2013-05-22-19-09-6-g575be66__/js/project_base.f6ccce7eecdf.js" charset="utf-8"></script>
+
+    
+  </body>
+</html>

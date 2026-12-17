@@ -1,0 +1,2269 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="title" content="Scratch: Imagine, Program, Share"/>
+<meta  name="description" content="Scratch: a programming language for everyone. Create interactive stories, games, music and art - and share it online."/>
+<meta  name="author" content="Lifelong Kindergarten Group at the MIT Media Laboratory"/>
+<meta  name="keywords" content="programming, youth, children, kids, novices, visual programming, animated stories, video games, interactive art, sharing, online communities, user-generated content, media lab, mit, creativity, learning, education, llk, lifelong kindergarten, beginners, beginning, easy, learn, draw, fun, program, games, animation, educators, play, playful "/>
+
+<title>Scratch 	| Project | Super Mario Galaxy V4</title>
+
+<script type="text/javascript" src="/js/prototype.js"></script><script type="text/javascript" src="/js/scriptaculous.js"></script><script type="text/javascript" src="/js/plugins.js"></script><script type="text/javascript" src="/js/scratchr.js?v=1.2"></script><script type="text/javascript" src="/js/projectbox.js"></script><script type="text/javascript" src="/js/project_comment.js"></script><script type="text/javascript" src="/js/charcount.js"></script><script type="text/javascript" src="/js/jquery.js"></script><script type="text/javascript" src="/js/ajax.js"></script><link rel="stylesheet" type="text/css" href="/css/global.css" />
+<!-- |||||| IE- only stylesheet in conditional comment ||||||| -->
+<!--[if IE]>
+<link href="/css/global_ie.css" rel="stylesheet" type="text/css">
+
+<![endif]-->
+<!--[if IE 6]>
+<link href="/css/ie6.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="/js/ie_hacks.js"></script>
+<![endif]-->
+<script type="text/javascript">
+//<![CDATA[
+
+
+
+	function confirmFlagging(){
+		if (checkLogin()) {
+			if(confirm("Do you want to report this project as not appropriate for the Scratch community?")) {
+				return true;
+			}
+		}
+		return false;
+	}
+			
+    function checkLogin() {
+        alert("Please login.");
+        return false;
+    }
+	
+    
+//]]>
+</script></head>
+<body onload="initProjectbox(); initScratchPlayer();">
+	<div id="overlay">
+	</div>
+	<div id="errorbox">
+		<div id="error_notification"></div>	</div>
+<!-- |||||| Begin main container ||||||| -->
+<div id="container">
+
+
+<!-- |||||| Begin header ||||||| -->
+
+  <div id="header" class="clearme">
+    <div id="logo">
+         <h1><a href="/">Scratch</a></h1>
+		
+
+      <h2>imagine &bull; program &bull; share</h2>
+    </div>
+<!-- |||||| Begin main menu ||||||| -->
+    <ul id="nav" class="clearme">
+	<li><a href="#main" class="hidden">Skip Navigation </a></li>
+
+
+      <li id="langselect">
+        <select name="lang" onchange="location = this.options[this.selectedIndex].value;">
+          <option>Language</option>
+		  <option value="/lang/ara">العربية</option>
+          <option value="/lang/de-de">Deutsch</option>
+          <option value="/lang/en-us">English</option>	
+          <option value="/lang/es-es">Español</option>
+          <option value="/lang/fr-fr">Français</option>
+		  <option value="/lang/gre">Ελληνικά</option>
+		  <option value="/lang/hun">magyar</option>
+		  <option value="/lang/ita">Italiano</option>
+		  <option value="/lang/jpn">日本語</option>
+		  <option value="/lang/kor">한국어</option>
+		  <option value="/lang/dut">Nederlands</option>
+		  <option value="/lang/nor">norsk</option>
+		  <option value="/lang/pol">Polski </option>
+		  <option value="/lang/pt-br">Português-Br</option>
+		  <option value="/lang/ru">Русский</option>
+		  <option value="/lang/tur">Türkçe</option>
+		  <option value="/lang/zh-tw">漢字</option>
+        </select>
+      </li>
+	
+	 
+      <li >
+	  
+	  <a href=/>home</a>
+	  </li>
+      <li  id="active" ><a href="/channel/recent">projects</a></li>
+      <li ><a href="/galleries/">galleries</a></li>
+      <li ><a href="/support">support</a></li>
+	 		<li ><a href="/forums">forums</a></li>
+	  	  <li ><a href="/about">about</a></li>
+      
+    </ul>
+<!-- ////// End main menu ////// -->
+	
+     <div id="userbar"><a href="/login" onclick="return(showLogin())">Login</a> or <a href="/signup">Signup</a> for an account</div>
+	
+    <div id="searchbar">
+<!-- Google CSE Search Box Begins  -->
+<form action="/pages/results" id="cse-search-box">
+  <div>
+    <input type="hidden" name="cx" value="010101365770046705949:gg_q9cry0mq" />
+    <input type="hidden" name="cof" value="FORID:11" />
+    <input type="text" name="q" size="20" />
+    <input type="hidden" name="safe" value="active" />
+    <input type="submit" class="search" name="sa" value="search "/>
+  </div>
+</form>
+<!-- Google CSE Search Box Ends -->
+</div>
+	
+<div style="float:left;">
+<div id="logincontainer" style="display:none;">
+
+	<form  name="logs" action="/login" method="POST" accept-charset="UTF-8">
+	username:<input id="UserInput" type="text" name="User" value="" size="12">
+	password:<input type="password" name="Pass" value="" size="12">
+	<input type="hidden" name="refer" value="/projects/Dolfus555/162167">
+	<input type="submit" class="button" value="log in"> &nbsp;&nbsp;<a href="/password_recovery">Did you forget?</a>
+	</form>
+   
+	</div>
+	</div>
+	
+</div>
+<!-- ClickTale Top part -->
+<script type="text/javascript">
+var WRInitTime=(new Date()).getTime();
+</script>
+<!-- ClickTale end of Top part -->
+ 
+<!-- ////// End header ////// -->
+
+
+   <!-- |||||| Begin content area ||||||| -->
+  <div id="main">
+    <!-- ::: Begin project ::: -->
+    <div class="container">
+      <h2 id="project_title">Super Mario Galaxy V4 </h2>
+				<div id="projectwrapper" style="height:482;">
+			<div id="projectload" style="display:block;" align="center">
+				<script type="text/javascript">
+					var embed_project="../../static/projects/Dolfus555/162167.sb"
+				</script>
+				<script type="text/javascript" src="/js/projectembed.js"></script>
+			</div>
+			<div id="downloadjava" style="display:none">
+				<h3>Your browser needs Java to view projects. Click <a href="http://java.com/getjava/index.jsp">here</a> to install Java.</h3>
+				<p><a href="#" onclick="showProject('/projects/Dolfus555/162167');">I'm sure I have the plugin, show me the project!</a></p>
+			</div>
+		</div>
+    </div>
+    <!-- ::: End project ::: -->
+
+    <!-- ::: Begin info ::: -->
+    <div id="projectinfo" style="vertical-align: top">
+<!--
+<rdf:RDF xmlns="http://web.resource.org/cc/" xmlns:dc="http://purl.org/dc/elements/1.1/"xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+	<Work rdf:about="">
+		<dc:title>Super Mario Galaxy V4</dc:title>
+		<dc:date>2008-05-11 21:34:04</dc:date>
+		<dc:description>Sixth update 
+
+
+There is a secret somewhere. 
+
+use the arrow keys. 
+
+to kill the first boss, jump on his cyan back pole when he is spinning. 
+
+ENJOY! 
+
+************* 
+
+Top Viewed: 
+
+1st to to(5/14/08) 
+
+3rd to top(5/13/08) 
+
+Top loved: 
+
+2nd to top(5/14/08) 
+
+1st to top(5/15/08) 
+
+Top Downloaded: 
+
+3rd to top(5/16/08) 
+
+2nd to top(5/21/08)</dc:description>
+		<dc:creator><Agent><dc:title>Dolfus555</dc:title></Agent></dc:creator>
+		<dc:rights><Agent><dc:title>Dolfus555</dc:title></Agent></dc:rights>
+		<dc:type rdf:resource="http://purl.org/dc/dcmitype/InteractiveResource" />
+		<license rdf:resource="http://creativecommons.org/licenses/by-sa/2.0/" />
+	</Work>
+	<License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+		<permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+		<permits rdf:resource="http://web.resource.org/cc/Distribution" />
+		<requires rdf:resource="http://web.resource.org/cc/Notice" />
+		<requires rdf:resource="http://web.resource.org/cc/Attribution" />
+		<permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+		<requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+	</License>
+</rdf:RDF>
+-->
+
+<div id="creation">
+	<div id="whowhen">
+	<img src="/static/icons/buddy/75331_sm.png" alt="user_icon" width="28" height="28" />	<a href="/users/Dolfus555">Dolfus555</a>
+	shared it 7 months, 1 week ago<br />
+	
+		</div>
+
+	<!-- ::: Begin license ::: -->
+	<div id="licenseDiv"><a href="http://creativecommons.org/licenses/by-sa/2.0/">
+	<img src="/img/cc_icon_attribution_small.gif" alt="Attribution" title="Attribution" />	<img src="/img/cc_icon_sharealike_small.gif" alt="Share Alike" title="Share Alike" />	
+	<a href="/pages/license">Some rights reserved</a></div>
+	<!-- ::: End license ::: -->
+</div>
+
+<div id="pactivity">
+	  <!-- ::: Begin viewers, lovers, taggers and favoriters ::: -->
+	  <h5>6534 views, <span id='lovers-count'>854</span> people love it, <a href='/projects/Dolfus555/162167/taggers'><span id='taggers-count'>43 taggers</span></a>, 1211 downloads, in <a href='/projects/Dolfus555/162167/gallerylist'>171 galleries</a></h5><h6></h6></div>
+       <!-- ::: End lovers, taggers and favoriters ::: -->
+	  
+<div id='pactions'>
+	 <div class="project_commands">
+		<!-- ::: Begin loveit ::: --> 
+			<div id="loveitDiv" class="loveit">
+<h5 id="lovelink" class="love">
+<a href="#" id="link759730144" onclick=" event.returnValue = false; return false;" onmouseover="changeLoveItImage1(true);" onmouseout="changeLoveItImage1(false);">Love it?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link759730144', 'click', function(event) { if (checkLogin()) { new Ajax.Updater('loveitDiv','/projects/Dolfus555/162167/loveit', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {changeLoversCount(true);}, requestHeaders:['X-Update', 'loveitDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+		<!-- ::: End loveit ::: -->
+	  
+		<!-- ::: Begin favorite ::: -->
+			<div id="favoriteDiv" class="favoriteit">
+<h5><a href="#" id="link1685870591" onclick=" event.returnValue = false; return false;">Add to my favorites?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1685870591', 'click', function(event) { if (checkLogin()) { new Ajax.Updater('favoriteDiv','/projects/Dolfus555/162167/favorite', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'favoriteDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+		<!-- ::: End favorite ::: -->	
+
+		<!--- ::: Flag it ::: -->
+					<div id="flagDiv" class="flag">
+<h5><a href="#" id="link2126307586" onclick=" event.returnValue = false; return false;" style="color:#aaa">Flag as inappropriate?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link2126307586', 'click', function(event) { if (checkLogin()) { new Ajax.Updater('flagDiv','/projects/Dolfus555/162167/flag', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'flagDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+				<!-- ::: Flag it::: -->
+		
+		
+	  </div>
+	  	  <div id="gallerylistDiv">
+		
+	  </div>
+</div>
+<div id="gallerybox">
+		<div id="gallery_connect"></div></div>
+	      </div>
+    <!-- ::: End info ::: -->
+
+
+    <!-- ::: Begin comments ::: -->
+	    <div id="comments" class="container">
+      <h3>Comments</h3>
+	   <h5>You need to be logged in to post comments</h5>	   		<h4>Add a Comment </h4>	  
+		<form id="pcomment" action="/projects/Dolfus555/162167/comment" method="post">
+
+			<p><textarea id='pcomment_textarea' name="pcomment_textarea" cols="55" rows="3"></textarea>
+			<div id="counter-pcomment_textarea"></div></p>
+			<div class="submit"><input type="submit" id="pcomment_submit" class="button" url="/projects/Dolfus555/162167/comment" value="Add" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("pcomment_submit", 'click', function(event) { if ((checkAll('pcomment_textarea', 0, 0))) { new Ajax.Updater('ajax_pagination_secondary','/projects/Dolfus555/162167/comment', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {document.getElementById('pcomment_textarea').value = ''; document.getElementById('pcomment_submit').disabled = false;}, onLoading:function(request) {document.getElementById('pcomment_submit').disabled = true;}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'ajax_pagination_secondary']}); } }, false);
+//]]>
+</script>		</form>
+	   		<div id="ajax_pagination_secondary">
+	    <div id="project_comment_list"><div class="project_pagination_container">
+	<div id='pagination_secondary' class='pagination'>
+<em>1</em> | <a href="/projects/renderComments/162167/0/?page=2" id="link295780922" onclick=" event.returnValue = false; return false;">2</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link295780922', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=2', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=3" id="link964962947" onclick=" event.returnValue = false; return false;">3</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link964962947', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=3', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=4" id="link1177313175" onclick=" event.returnValue = false; return false;">4</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1177313175', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=4', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=5" id="link2147263338" onclick=" event.returnValue = false; return false;">5</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link2147263338', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=5', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=6" id="link1616163608" onclick=" event.returnValue = false; return false;">6</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1616163608', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=6', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=7" id="link1529760291" onclick=" event.returnValue = false; return false;">7</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1529760291', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=7', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/162167/0/?page=8" id="link2105017901" onclick=" event.returnValue = false; return false;">8</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link2105017901', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=8', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | ... | <a href="/projects/renderComments/162167/0/?page=16" id="link981536313" onclick=" event.returnValue = false; return false;">16</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link981536313', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/162167/0/?page=16', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script></div>
+</div>
+<div id='1255719' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/204838_sm.png" alt="crazystickmanpro" width="28" height="28" />				<a href="/users/crazystickmanpro">crazystickmanpro</a>
+				
+			1 hour, 16 minutes ago</h5><p>cool game</p><span class='flag_comment'><span id='view_hide_link_frame_1255719' class='hidden_element'>(<a href="#" id="view_hide_link_1255719" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1255719', 'click', function(event) { new Ajax.Updater('reply_list_1255719','/projects/display_replies/1255719/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1255719);}, requestHeaders:['X-Update', 'reply_list_1255719']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1255719' class='comment_reply_main'><div id="project_comment_reply_frame_1255719" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1255719" action="/projects/comment_reply/1255719/0" method="post">
+				<p><textarea name="project_comment_reply_input_1255719" id="project_comment_reply_input_1255719"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1255719" class="button" url="/projects/comment_reply/1255719/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1255719", 'click', function(event) { new Ajax.Updater('reply_list_1255719','/projects/comment_reply/1255719/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1255719, true);}, onLoading:function(request) {disableReply(1255719);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1255719']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1255719' class='comment_reply_main'></div>
+</div>
+<div id='1254903' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/177529_sm.png" alt="Navinanok" width="28" height="28" />				<a href="/users/Navinanok">Navinanok</a>
+				
+			4 hours, 10 minutes ago</h5><p>That wasn't too hard.</p><span class='flag_comment'><span id='view_hide_link_frame_1254903' class='hidden_element'>(<a href="#" id="view_hide_link_1254903" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1254903', 'click', function(event) { new Ajax.Updater('reply_list_1254903','/projects/display_replies/1254903/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1254903);}, requestHeaders:['X-Update', 'reply_list_1254903']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1254903' class='comment_reply_main'><div id="project_comment_reply_frame_1254903" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1254903" action="/projects/comment_reply/1254903/0" method="post">
+				<p><textarea name="project_comment_reply_input_1254903" id="project_comment_reply_input_1254903"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1254903" class="button" url="/projects/comment_reply/1254903/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1254903", 'click', function(event) { new Ajax.Updater('reply_list_1254903','/projects/comment_reply/1254903/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1254903, true);}, onLoading:function(request) {disableReply(1254903);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1254903']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1254903' class='comment_reply_main'></div>
+</div>
+<div id='1253469' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200662_sm.png" alt="moose1122" width="28" height="28" />				<a href="/users/moose1122">moose1122</a>
+				
+			13 hours, 35 minutes ago</h5><p>I WON AND I WILL NEVER COMMENT!</p><span class='flag_comment'><span id='view_hide_link_frame_1253469' class='hidden_element'>(<a href="#" id="view_hide_link_1253469" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1253469', 'click', function(event) { new Ajax.Updater('reply_list_1253469','/projects/display_replies/1253469/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1253469);}, requestHeaders:['X-Update', 'reply_list_1253469']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1253469' class='comment_reply_main'><div id="project_comment_reply_frame_1253469" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1253469" action="/projects/comment_reply/1253469/0" method="post">
+				<p><textarea name="project_comment_reply_input_1253469" id="project_comment_reply_input_1253469"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1253469" class="button" url="/projects/comment_reply/1253469/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1253469", 'click', function(event) { new Ajax.Updater('reply_list_1253469','/projects/comment_reply/1253469/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1253469, true);}, onLoading:function(request) {disableReply(1253469);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1253469']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1253469' class='comment_reply_main'></div>
+</div>
+<div id='1251652' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/193192_sm.png" alt="Tridave" width="28" height="28" />				<a href="/users/Tridave">Tridave</a>
+				
+			1 day, 5 hours ago</h5><p>Lol That cheat is sooooooooooo Cool!</p><span class='flag_comment'><span id='view_hide_link_frame_1251652' class='visible_element'>(<a href="#" id="view_hide_link_1251652" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1251652', 'click', function(event) { new Ajax.Updater('reply_list_1251652','/projects/display_replies/1251652/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1251652);}, requestHeaders:['X-Update', 'reply_list_1251652']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1251652' class='comment_reply_main'><div id="project_comment_reply_frame_1251652" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1251652" action="/projects/comment_reply/1251652/0" method="post">
+				<p><textarea name="project_comment_reply_input_1251652" id="project_comment_reply_input_1251652"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1251652" class="button" url="/projects/comment_reply/1251652/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1251652", 'click', function(event) { new Ajax.Updater('reply_list_1251652','/projects/comment_reply/1251652/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1251652, true);}, onLoading:function(request) {disableReply(1251652);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1251652']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1251652' class='comment_reply_main_visible'><div id='1253470' class='comment_1'>
+<h5><img src='/static/icons/buddy/200662_sm.png' alt='moose1122' width='28' height='28'> <a href='/users/moose1122'>moose1122</a>
+13 hours, 34 minutes ago</h5><p>there was no cheats</p><span class='flag_comment'><span id='view_hide_link_frame_1253470' class='visible_element'>(<a href="#" id="view_hide_link_1253470" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1253470', 'click', function(event) { new Ajax.Updater('reply_list_1253470','/projects/display_replies/1253470/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1253470);}, requestHeaders:['X-Update', 'reply_list_1253470']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1253470' class='comment_reply_main'><div id="project_comment_reply_frame_1253470" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1253470" action="/projects/comment_reply/1253470/1" method="post">
+						<p><textarea name="project_comment_reply_input_1253470" id="project_comment_reply_input_1253470"  cols="50" rows="3"></textarea></p>
+				<div class="submit"><input type="submit" id="project_comment_reply_submit_1253470" class="button" url="/projects/comment_reply/1253470/1" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1253470", 'click', function(event) { new Ajax.Updater('reply_list_1253470','/projects/comment_reply/1253470/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1253470, true);}, onLoading:function(request) {disableReply(1253470);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1253470']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1253470' class='comment_reply_main'></div>
+</div>
+</div>
+</div>
+<div id='1251433' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/193233_sm.png" alt="luckytails77" width="28" height="28" />				<a href="/users/luckytails77">luckytails77</a>
+				
+			1 day, 5 hours ago</h5><p>cool game!</p><span class='flag_comment'><span id='view_hide_link_frame_1251433' class='visible_element'>(<a href="#" id="view_hide_link_1251433" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1251433', 'click', function(event) { new Ajax.Updater('reply_list_1251433','/projects/display_replies/1251433/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1251433);}, requestHeaders:['X-Update', 'reply_list_1251433']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1251433' class='comment_reply_main'><div id="project_comment_reply_frame_1251433" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1251433" action="/projects/comment_reply/1251433/0" method="post">
+				<p><textarea name="project_comment_reply_input_1251433" id="project_comment_reply_input_1251433"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1251433" class="button" url="/projects/comment_reply/1251433/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1251433", 'click', function(event) { new Ajax.Updater('reply_list_1251433','/projects/comment_reply/1251433/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1251433, true);}, onLoading:function(request) {disableReply(1251433);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1251433']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1251433' class='comment_reply_main_visible'><div id='1253471' class='comment_1'>
+<h5><img src='/static/icons/buddy/200662_sm.png' alt='moose1122' width='28' height='28'> <a href='/users/moose1122'>moose1122</a>
+13 hours, 34 minutes ago</h5><p>NO!</p><span class='flag_comment'><span id='view_hide_link_frame_1253471' class='hidden_element'>(<a href="#" id="view_hide_link_1253471" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1253471', 'click', function(event) { new Ajax.Updater('reply_list_1253471','/projects/display_replies/1253471/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1253471);}, requestHeaders:['X-Update', 'reply_list_1253471']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1253471' class='comment_reply_main'><div id="project_comment_reply_frame_1253471" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1253471" action="/projects/comment_reply/1253471/1" method="post">
+						<p><textarea name="project_comment_reply_input_1253471" id="project_comment_reply_input_1253471"  cols="50" rows="3"></textarea></p>
+				<div class="submit"><input type="submit" id="project_comment_reply_submit_1253471" class="button" url="/projects/comment_reply/1253471/1" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1253471", 'click', function(event) { new Ajax.Updater('reply_list_1253471','/projects/comment_reply/1253471/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1253471, true);}, onLoading:function(request) {disableReply(1253471);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1253471']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1253471' class='comment_reply_main'></div>
+</div>
+</div>
+</div>
+<div id='1250924' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/117494_sm.png" alt="Troyg12" width="28" height="28" />				<a href="/users/Troyg12">Troyg12</a>
+				
+			1 day, 9 hours ago</h5><p>LOL</p><span class='flag_comment'><span id='view_hide_link_frame_1250924' class='hidden_element'>(<a href="#" id="view_hide_link_1250924" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1250924', 'click', function(event) { new Ajax.Updater('reply_list_1250924','/projects/display_replies/1250924/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1250924);}, requestHeaders:['X-Update', 'reply_list_1250924']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1250924' class='comment_reply_main'><div id="project_comment_reply_frame_1250924" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1250924" action="/projects/comment_reply/1250924/0" method="post">
+				<p><textarea name="project_comment_reply_input_1250924" id="project_comment_reply_input_1250924"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1250924" class="button" url="/projects/comment_reply/1250924/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1250924", 'click', function(event) { new Ajax.Updater('reply_list_1250924','/projects/comment_reply/1250924/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1250924, true);}, onLoading:function(request) {disableReply(1250924);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1250924']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1250924' class='comment_reply_main'></div>
+</div>
+<div id='1250206' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/170720_sm.png" alt="bhs07rscott" width="28" height="28" />				<a href="/users/bhs07rscott">bhs07rscott</a>
+				
+			1 day, 14 hours ago</h5><p>its ok</p><span class='flag_comment'><span id='view_hide_link_frame_1250206' class='hidden_element'>(<a href="#" id="view_hide_link_1250206" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1250206', 'click', function(event) { new Ajax.Updater('reply_list_1250206','/projects/display_replies/1250206/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1250206);}, requestHeaders:['X-Update', 'reply_list_1250206']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1250206' class='comment_reply_main'><div id="project_comment_reply_frame_1250206" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1250206" action="/projects/comment_reply/1250206/0" method="post">
+				<p><textarea name="project_comment_reply_input_1250206" id="project_comment_reply_input_1250206"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1250206" class="button" url="/projects/comment_reply/1250206/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1250206", 'click', function(event) { new Ajax.Updater('reply_list_1250206','/projects/comment_reply/1250206/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1250206, true);}, onLoading:function(request) {disableReply(1250206);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1250206']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1250206' class='comment_reply_main'></div>
+</div>
+<div id='1250105' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/188704_sm.png" alt="lureinhardt" width="28" height="28" />				<a href="/users/lureinhardt">lureinhardt</a>
+				
+			1 day, 15 hours ago</h5><p>awesome. how long did this take you?</p><span class='flag_comment'><span id='view_hide_link_frame_1250105' class='hidden_element'>(<a href="#" id="view_hide_link_1250105" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1250105', 'click', function(event) { new Ajax.Updater('reply_list_1250105','/projects/display_replies/1250105/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1250105);}, requestHeaders:['X-Update', 'reply_list_1250105']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1250105' class='comment_reply_main'><div id="project_comment_reply_frame_1250105" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1250105" action="/projects/comment_reply/1250105/0" method="post">
+				<p><textarea name="project_comment_reply_input_1250105" id="project_comment_reply_input_1250105"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1250105" class="button" url="/projects/comment_reply/1250105/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1250105", 'click', function(event) { new Ajax.Updater('reply_list_1250105','/projects/comment_reply/1250105/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1250105, true);}, onLoading:function(request) {disableReply(1250105);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1250105']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1250105' class='comment_reply_main'></div>
+</div>
+<div id='1249872' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/132924_sm.png" alt="ChefCookie" width="28" height="28" />				<a href="/users/ChefCookie">ChefCookie</a>
+				
+			1 day, 23 hours ago</h5><p>Wow. That was really cool. Must have took forever.</p><span class='flag_comment'><span id='view_hide_link_frame_1249872' class='hidden_element'>(<a href="#" id="view_hide_link_1249872" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1249872', 'click', function(event) { new Ajax.Updater('reply_list_1249872','/projects/display_replies/1249872/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1249872);}, requestHeaders:['X-Update', 'reply_list_1249872']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1249872' class='comment_reply_main'><div id="project_comment_reply_frame_1249872" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1249872" action="/projects/comment_reply/1249872/0" method="post">
+				<p><textarea name="project_comment_reply_input_1249872" id="project_comment_reply_input_1249872"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1249872" class="button" url="/projects/comment_reply/1249872/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1249872", 'click', function(event) { new Ajax.Updater('reply_list_1249872','/projects/comment_reply/1249872/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1249872, true);}, onLoading:function(request) {disableReply(1249872);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1249872']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1249872' class='comment_reply_main'></div>
+</div>
+<div id='1247204' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/139857_sm.png" alt="Rolers_sonic_tails" width="28" height="28" />				<a href="/users/Rolers_sonic_tails">Rolers_sonic_tails</a>
+				
+			2 days, 10 hours ago</h5><p>the man with the 'i beat anorexia' t-shirt is funny</p><span class='flag_comment'><span id='view_hide_link_frame_1247204' class='hidden_element'>(<a href="#" id="view_hide_link_1247204" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1247204', 'click', function(event) { new Ajax.Updater('reply_list_1247204','/projects/display_replies/1247204/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1247204);}, requestHeaders:['X-Update', 'reply_list_1247204']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1247204' class='comment_reply_main'><div id="project_comment_reply_frame_1247204" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1247204" action="/projects/comment_reply/1247204/0" method="post">
+				<p><textarea name="project_comment_reply_input_1247204" id="project_comment_reply_input_1247204"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1247204" class="button" url="/projects/comment_reply/1247204/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1247204", 'click', function(event) { new Ajax.Updater('reply_list_1247204','/projects/comment_reply/1247204/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1247204, true);}, onLoading:function(request) {disableReply(1247204);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1247204']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1247204' class='comment_reply_main'></div>
+</div>
+<div id='1247182' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/139857_sm.png" alt="Rolers_sonic_tails" width="28" height="28" />				<a href="/users/Rolers_sonic_tails">Rolers_sonic_tails</a>
+				
+			2 days, 10 hours ago</h5><p>im on second boss but i disapeared</p><span class='flag_comment'><span id='view_hide_link_frame_1247182' class='hidden_element'>(<a href="#" id="view_hide_link_1247182" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1247182', 'click', function(event) { new Ajax.Updater('reply_list_1247182','/projects/display_replies/1247182/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1247182);}, requestHeaders:['X-Update', 'reply_list_1247182']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1247182' class='comment_reply_main'><div id="project_comment_reply_frame_1247182" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1247182" action="/projects/comment_reply/1247182/0" method="post">
+				<p><textarea name="project_comment_reply_input_1247182" id="project_comment_reply_input_1247182"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1247182" class="button" url="/projects/comment_reply/1247182/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1247182", 'click', function(event) { new Ajax.Updater('reply_list_1247182','/projects/comment_reply/1247182/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1247182, true);}, onLoading:function(request) {disableReply(1247182);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1247182']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1247182' class='comment_reply_main'></div>
+</div>
+<div id='1246623' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/153657_sm.png" alt="zebegnell" width="28" height="28" />				<a href="/users/zebegnell">zebegnell</a>
+				
+			2 days, 12 hours ago</h5><p>lol, that fat guy in the _nd level is funny.</p><span class='flag_comment'><span id='view_hide_link_frame_1246623' class='hidden_element'>(<a href="#" id="view_hide_link_1246623" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1246623', 'click', function(event) { new Ajax.Updater('reply_list_1246623','/projects/display_replies/1246623/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1246623);}, requestHeaders:['X-Update', 'reply_list_1246623']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1246623' class='comment_reply_main'><div id="project_comment_reply_frame_1246623" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1246623" action="/projects/comment_reply/1246623/0" method="post">
+				<p><textarea name="project_comment_reply_input_1246623" id="project_comment_reply_input_1246623"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1246623" class="button" url="/projects/comment_reply/1246623/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1246623", 'click', function(event) { new Ajax.Updater('reply_list_1246623','/projects/comment_reply/1246623/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1246623, true);}, onLoading:function(request) {disableReply(1246623);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1246623']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1246623' class='comment_reply_main'></div>
+</div>
+<div id='1246460' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/152513_sm.png" alt="imbored" width="28" height="28" />				<a href="/users/imbored">imbored</a>
+				
+			2 days, 13 hours ago</h5><p>Ha ha! i found the secret
+
+u need to download it to find it</p><span class='flag_comment'><span id='view_hide_link_frame_1246460' class='hidden_element'>(<a href="#" id="view_hide_link_1246460" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1246460', 'click', function(event) { new Ajax.Updater('reply_list_1246460','/projects/display_replies/1246460/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1246460);}, requestHeaders:['X-Update', 'reply_list_1246460']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1246460' class='comment_reply_main'><div id="project_comment_reply_frame_1246460" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1246460" action="/projects/comment_reply/1246460/0" method="post">
+				<p><textarea name="project_comment_reply_input_1246460" id="project_comment_reply_input_1246460"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1246460" class="button" url="/projects/comment_reply/1246460/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1246460", 'click', function(event) { new Ajax.Updater('reply_list_1246460','/projects/comment_reply/1246460/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1246460, true);}, onLoading:function(request) {disableReply(1246460);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1246460']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1246460' class='comment_reply_main'></div>
+</div>
+<div id='1246120' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/163246_sm.png" alt="Doody" width="28" height="28" />				<a href="/users/Doody">Doody</a>
+				
+			2 days, 17 hours ago</h5><p>but i fell down :(</p><span class='flag_comment'><span id='view_hide_link_frame_1246120' class='hidden_element'>(<a href="#" id="view_hide_link_1246120" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1246120', 'click', function(event) { new Ajax.Updater('reply_list_1246120','/projects/display_replies/1246120/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1246120);}, requestHeaders:['X-Update', 'reply_list_1246120']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1246120' class='comment_reply_main'><div id="project_comment_reply_frame_1246120" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1246120" action="/projects/comment_reply/1246120/0" method="post">
+				<p><textarea name="project_comment_reply_input_1246120" id="project_comment_reply_input_1246120"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1246120" class="button" url="/projects/comment_reply/1246120/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1246120", 'click', function(event) { new Ajax.Updater('reply_list_1246120','/projects/comment_reply/1246120/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1246120, true);}, onLoading:function(request) {disableReply(1246120);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1246120']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1246120' class='comment_reply_main'></div>
+</div>
+<div id='1246119' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/163246_sm.png" alt="Doody" width="28" height="28" />				<a href="/users/Doody">Doody</a>
+				
+			2 days, 17 hours ago</h5><p>im on sec boss</p><span class='flag_comment'><span id='view_hide_link_frame_1246119' class='hidden_element'>(<a href="#" id="view_hide_link_1246119" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1246119', 'click', function(event) { new Ajax.Updater('reply_list_1246119','/projects/display_replies/1246119/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1246119);}, requestHeaders:['X-Update', 'reply_list_1246119']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1246119' class='comment_reply_main'><div id="project_comment_reply_frame_1246119" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1246119" action="/projects/comment_reply/1246119/0" method="post">
+				<p><textarea name="project_comment_reply_input_1246119" id="project_comment_reply_input_1246119"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1246119" class="button" url="/projects/comment_reply/1246119/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1246119", 'click', function(event) { new Ajax.Updater('reply_list_1246119','/projects/comment_reply/1246119/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1246119, true);}, onLoading:function(request) {disableReply(1246119);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1246119']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1246119' class='comment_reply_main'></div>
+</div>
+<div id='1244888' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/201944_sm.png" alt="al1996" width="28" height="28" />				<a href="/users/al1996">al1996</a>
+				
+			3 days, 3 hours ago</h5><p>awsome i liked it alot</p><span class='flag_comment'><span id='view_hide_link_frame_1244888' class='hidden_element'>(<a href="#" id="view_hide_link_1244888" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1244888', 'click', function(event) { new Ajax.Updater('reply_list_1244888','/projects/display_replies/1244888/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1244888);}, requestHeaders:['X-Update', 'reply_list_1244888']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1244888' class='comment_reply_main'><div id="project_comment_reply_frame_1244888" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1244888" action="/projects/comment_reply/1244888/0" method="post">
+				<p><textarea name="project_comment_reply_input_1244888" id="project_comment_reply_input_1244888"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1244888" class="button" url="/projects/comment_reply/1244888/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1244888", 'click', function(event) { new Ajax.Updater('reply_list_1244888','/projects/comment_reply/1244888/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1244888, true);}, onLoading:function(request) {disableReply(1244888);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1244888']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1244888' class='comment_reply_main'></div>
+</div>
+<div id='1243135' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/203483_sm.png" alt="fedcba" width="28" height="28" />				<a href="/users/fedcba">fedcba</a>
+				
+			3 days, 10 hours ago</h5><p>i dont know but this game is asom!</p><span class='flag_comment'><span id='view_hide_link_frame_1243135' class='hidden_element'>(<a href="#" id="view_hide_link_1243135" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1243135', 'click', function(event) { new Ajax.Updater('reply_list_1243135','/projects/display_replies/1243135/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1243135);}, requestHeaders:['X-Update', 'reply_list_1243135']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1243135' class='comment_reply_main'><div id="project_comment_reply_frame_1243135" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1243135" action="/projects/comment_reply/1243135/0" method="post">
+				<p><textarea name="project_comment_reply_input_1243135" id="project_comment_reply_input_1243135"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1243135" class="button" url="/projects/comment_reply/1243135/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1243135", 'click', function(event) { new Ajax.Updater('reply_list_1243135','/projects/comment_reply/1243135/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1243135, true);}, onLoading:function(request) {disableReply(1243135);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1243135']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1243135' class='comment_reply_main'></div>
+</div>
+<div id='1242456' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/172874_sm.png" alt="goombagames" width="28" height="28" />				<a href="/users/goombagames">goombagames</a>
+				
+			3 days, 12 hours ago</h5><p>You have to make a sequal.</p><span class='flag_comment'><span id='view_hide_link_frame_1242456' class='hidden_element'>(<a href="#" id="view_hide_link_1242456" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1242456', 'click', function(event) { new Ajax.Updater('reply_list_1242456','/projects/display_replies/1242456/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1242456);}, requestHeaders:['X-Update', 'reply_list_1242456']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1242456' class='comment_reply_main'><div id="project_comment_reply_frame_1242456" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1242456" action="/projects/comment_reply/1242456/0" method="post">
+				<p><textarea name="project_comment_reply_input_1242456" id="project_comment_reply_input_1242456"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1242456" class="button" url="/projects/comment_reply/1242456/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1242456", 'click', function(event) { new Ajax.Updater('reply_list_1242456','/projects/comment_reply/1242456/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1242456, true);}, onLoading:function(request) {disableReply(1242456);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1242456']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1242456' class='comment_reply_main'></div>
+</div>
+<div id='1240491' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/58001_sm.png" alt="cambamanii" width="28" height="28" />				<a href="/users/cambamanii">cambamanii</a>
+				
+			4 days, 4 hours ago</h5><p>lol, the fat guy is funny</p><span class='flag_comment'><span id='view_hide_link_frame_1240491' class='hidden_element'>(<a href="#" id="view_hide_link_1240491" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1240491', 'click', function(event) { new Ajax.Updater('reply_list_1240491','/projects/display_replies/1240491/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1240491);}, requestHeaders:['X-Update', 'reply_list_1240491']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1240491' class='comment_reply_main'><div id="project_comment_reply_frame_1240491" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1240491" action="/projects/comment_reply/1240491/0" method="post">
+				<p><textarea name="project_comment_reply_input_1240491" id="project_comment_reply_input_1240491"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1240491" class="button" url="/projects/comment_reply/1240491/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1240491", 'click', function(event) { new Ajax.Updater('reply_list_1240491','/projects/comment_reply/1240491/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1240491, true);}, onLoading:function(request) {disableReply(1240491);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1240491']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1240491' class='comment_reply_main'></div>
+</div>
+<div id='1240095' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/159184_sm.png" alt="DiscoWarsisawesome" width="28" height="28" />				<a href="/users/DiscoWarsisawesome">DiscoWarsisawesome</a>
+				
+			4 days, 5 hours ago</h5><p>that was awesome</p><span class='flag_comment'><span id='view_hide_link_frame_1240095' class='hidden_element'>(<a href="#" id="view_hide_link_1240095" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1240095', 'click', function(event) { new Ajax.Updater('reply_list_1240095','/projects/display_replies/1240095/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1240095);}, requestHeaders:['X-Update', 'reply_list_1240095']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1240095' class='comment_reply_main'><div id="project_comment_reply_frame_1240095" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1240095" action="/projects/comment_reply/1240095/0" method="post">
+				<p><textarea name="project_comment_reply_input_1240095" id="project_comment_reply_input_1240095"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1240095" class="button" url="/projects/comment_reply/1240095/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1240095", 'click', function(event) { new Ajax.Updater('reply_list_1240095','/projects/comment_reply/1240095/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1240095, true);}, onLoading:function(request) {disableReply(1240095);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1240095']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1240095' class='comment_reply_main'></div>
+</div>
+<div id='1238455' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/203610_sm.png" alt="Pyrimas" width="28" height="28" />				<a href="/users/Pyrimas">Pyrimas</a>
+				
+			4 days, 19 hours ago</h5><p>XD</p><span class='flag_comment'><span id='view_hide_link_frame_1238455' class='hidden_element'>(<a href="#" id="view_hide_link_1238455" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1238455', 'click', function(event) { new Ajax.Updater('reply_list_1238455','/projects/display_replies/1238455/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1238455);}, requestHeaders:['X-Update', 'reply_list_1238455']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1238455' class='comment_reply_main'><div id="project_comment_reply_frame_1238455" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1238455" action="/projects/comment_reply/1238455/0" method="post">
+				<p><textarea name="project_comment_reply_input_1238455" id="project_comment_reply_input_1238455"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1238455" class="button" url="/projects/comment_reply/1238455/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1238455", 'click', function(event) { new Ajax.Updater('reply_list_1238455','/projects/comment_reply/1238455/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1238455, true);}, onLoading:function(request) {disableReply(1238455);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1238455']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1238455' class='comment_reply_main'></div>
+</div>
+<div id='1238234' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/186997_sm.png" alt="johnstonj" width="28" height="28" />				<a href="/users/johnstonj">johnstonj</a>
+				
+			5 days ago</h5><p>How come you have his red cap off on the last level?</p><span class='flag_comment'><span id='view_hide_link_frame_1238234' class='hidden_element'>(<a href="#" id="view_hide_link_1238234" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1238234', 'click', function(event) { new Ajax.Updater('reply_list_1238234','/projects/display_replies/1238234/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1238234);}, requestHeaders:['X-Update', 'reply_list_1238234']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1238234' class='comment_reply_main'><div id="project_comment_reply_frame_1238234" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1238234" action="/projects/comment_reply/1238234/0" method="post">
+				<p><textarea name="project_comment_reply_input_1238234" id="project_comment_reply_input_1238234"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1238234" class="button" url="/projects/comment_reply/1238234/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1238234", 'click', function(event) { new Ajax.Updater('reply_list_1238234','/projects/comment_reply/1238234/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1238234, true);}, onLoading:function(request) {disableReply(1238234);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1238234']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1238234' class='comment_reply_main'></div>
+</div>
+<div id='1237656' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/176241_sm.png" alt="Irule123345" width="28" height="28" />				<a href="/users/Irule123345">Irule123345</a>
+				
+			5 days, 2 hours ago</h5><p>Check out my new game</p><span class='flag_comment'><span id='view_hide_link_frame_1237656' class='hidden_element'>(<a href="#" id="view_hide_link_1237656" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1237656', 'click', function(event) { new Ajax.Updater('reply_list_1237656','/projects/display_replies/1237656/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1237656);}, requestHeaders:['X-Update', 'reply_list_1237656']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1237656' class='comment_reply_main'><div id="project_comment_reply_frame_1237656" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1237656" action="/projects/comment_reply/1237656/0" method="post">
+				<p><textarea name="project_comment_reply_input_1237656" id="project_comment_reply_input_1237656"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1237656" class="button" url="/projects/comment_reply/1237656/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1237656", 'click', function(event) { new Ajax.Updater('reply_list_1237656','/projects/comment_reply/1237656/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1237656, true);}, onLoading:function(request) {disableReply(1237656);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1237656']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1237656' class='comment_reply_main'></div>
+</div>
+<div id='1237459' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/151256_sm.png" alt="icyemodemonicsam" width="28" height="28" />				<a href="/users/icyemodemonicsam">icyemodemonicsam</a>
+				
+			5 days, 3 hours ago</h5><p>1112w</p><span class='flag_comment'><span id='view_hide_link_frame_1237459' class='hidden_element'>(<a href="#" id="view_hide_link_1237459" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1237459', 'click', function(event) { new Ajax.Updater('reply_list_1237459','/projects/display_replies/1237459/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1237459);}, requestHeaders:['X-Update', 'reply_list_1237459']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1237459' class='comment_reply_main'><div id="project_comment_reply_frame_1237459" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1237459" action="/projects/comment_reply/1237459/0" method="post">
+				<p><textarea name="project_comment_reply_input_1237459" id="project_comment_reply_input_1237459"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1237459" class="button" url="/projects/comment_reply/1237459/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1237459", 'click', function(event) { new Ajax.Updater('reply_list_1237459','/projects/comment_reply/1237459/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1237459, true);}, onLoading:function(request) {disableReply(1237459);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1237459']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1237459' class='comment_reply_main'></div>
+</div>
+<div id='1236263' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200607_sm.png" alt="BubbaGump123" width="28" height="28" />				<a href="/users/BubbaGump123">BubbaGump123</a>
+				
+			5 days, 10 hours ago</h5><p>PLEASE DONT READ THIS. YOU WILL GET KISSED ON THE NEAREST POSSIBLE FRIDAY BY THE LOVE OF YOUR LIFE. TOMORROW WILL BE THE BEST DAY OF YOUR LIFE. HOWEVER IF YOU DONT POST THIS COMMENT TO AT LEAST 3 VIDEOS YOU WILL DIE WITHIN 2 DAYS. NOW UV STARTED READIN DIS DUNT STOP THIS IS SO SCARY. SEND THIS OVER TO 5 VIDEOS IN 143 MINUTES WHEN UR DONE PRESS F6 AND UR CRUSHES NAME WILL APPEAR ON THE SCREEN IN BIG LETTERS. THIS IS SO SCARY BECAUSE IT ACTUALLY WORKs</p><span class='flag_comment'><span id='view_hide_link_frame_1236263' class='hidden_element'>(<a href="#" id="view_hide_link_1236263" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1236263', 'click', function(event) { new Ajax.Updater('reply_list_1236263','/projects/display_replies/1236263/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1236263);}, requestHeaders:['X-Update', 'reply_list_1236263']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1236263' class='comment_reply_main'><div id="project_comment_reply_frame_1236263" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1236263" action="/projects/comment_reply/1236263/0" method="post">
+				<p><textarea name="project_comment_reply_input_1236263" id="project_comment_reply_input_1236263"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1236263" class="button" url="/projects/comment_reply/1236263/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1236263", 'click', function(event) { new Ajax.Updater('reply_list_1236263','/projects/comment_reply/1236263/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1236263, true);}, onLoading:function(request) {disableReply(1236263);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1236263']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1236263' class='comment_reply_main'></div>
+</div>
+<div id='1235974' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/153657_sm.png" alt="zebegnell" width="28" height="28" />				<a href="/users/zebegnell">zebegnell</a>
+				
+			5 days, 13 hours ago</h5><p>sweet!make a sequel!!!</p><span class='flag_comment'><span id='view_hide_link_frame_1235974' class='hidden_element'>(<a href="#" id="view_hide_link_1235974" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1235974', 'click', function(event) { new Ajax.Updater('reply_list_1235974','/projects/display_replies/1235974/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1235974);}, requestHeaders:['X-Update', 'reply_list_1235974']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1235974' class='comment_reply_main'><div id="project_comment_reply_frame_1235974" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1235974" action="/projects/comment_reply/1235974/0" method="post">
+				<p><textarea name="project_comment_reply_input_1235974" id="project_comment_reply_input_1235974"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1235974" class="button" url="/projects/comment_reply/1235974/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1235974", 'click', function(event) { new Ajax.Updater('reply_list_1235974','/projects/comment_reply/1235974/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1235974, true);}, onLoading:function(request) {disableReply(1235974);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1235974']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1235974' class='comment_reply_main'></div>
+</div>
+<div id='1234478' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/171544_sm.png" alt="parkerlikesblaze" width="28" height="28" />				<a href="/users/parkerlikesblaze">parkerlikesblaze</a>
+				
+			6 days, 3 hours ago</h5><p>This game is amazing!!! Love it</p><span class='flag_comment'><span id='view_hide_link_frame_1234478' class='hidden_element'>(<a href="#" id="view_hide_link_1234478" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1234478', 'click', function(event) { new Ajax.Updater('reply_list_1234478','/projects/display_replies/1234478/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1234478);}, requestHeaders:['X-Update', 'reply_list_1234478']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1234478' class='comment_reply_main'><div id="project_comment_reply_frame_1234478" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1234478" action="/projects/comment_reply/1234478/0" method="post">
+				<p><textarea name="project_comment_reply_input_1234478" id="project_comment_reply_input_1234478"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1234478" class="button" url="/projects/comment_reply/1234478/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1234478", 'click', function(event) { new Ajax.Updater('reply_list_1234478','/projects/comment_reply/1234478/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1234478, true);}, onLoading:function(request) {disableReply(1234478);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1234478']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1234478' class='comment_reply_main'></div>
+</div>
+<div id='1233956' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/184031_sm.png" alt="FWSchool" width="28" height="28" />				<a href="/users/FWSchool">FWSchool</a>
+				
+			6 days, 5 hours ago</h5><p>PLEASE DONT READ THIS. YOU WILL GET KISSED ON THE NEAREST POSSIBLE FRIDAY BY THE LOVE OF YOUR LIFE. TOMORROW WILL BE THE BEST DAY OF YOUR LIFE. HOWEVER IF YOU DONT POST THIS COMMENT TO AT LEAST 3 VIDEOS YOU WILL DIE WITHIN 2 DAYS. NOW UV STARTED READIN DIS DUNT STOP THIS IS SO SCARY. SEND THIS OVER TO 5 VIDEOS IN 143 MINUTES WHEN UR DONE PRESS F6 AND UR CRUSHES NAME WILL APPEAR ON THE SCREEN IN BIG LETTERS. THIS IS SO SCARY BECAUSE IT ACTUALLY WORKs</p><span class='flag_comment'><span id='view_hide_link_frame_1233956' class='hidden_element'>(<a href="#" id="view_hide_link_1233956" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1233956', 'click', function(event) { new Ajax.Updater('reply_list_1233956','/projects/display_replies/1233956/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1233956);}, requestHeaders:['X-Update', 'reply_list_1233956']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1233956' class='comment_reply_main'><div id="project_comment_reply_frame_1233956" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1233956" action="/projects/comment_reply/1233956/0" method="post">
+				<p><textarea name="project_comment_reply_input_1233956" id="project_comment_reply_input_1233956"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1233956" class="button" url="/projects/comment_reply/1233956/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1233956", 'click', function(event) { new Ajax.Updater('reply_list_1233956','/projects/comment_reply/1233956/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1233956, true);}, onLoading:function(request) {disableReply(1233956);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1233956']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1233956' class='comment_reply_main'></div>
+</div>
+<div id='1232921' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/202685_sm.png" alt="Animationdude" width="28" height="28" />				<a href="/users/Animationdude">Animationdude</a>
+				
+			6 days, 9 hours ago</h5><p>great game</p><span class='flag_comment'><span id='view_hide_link_frame_1232921' class='hidden_element'>(<a href="#" id="view_hide_link_1232921" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1232921', 'click', function(event) { new Ajax.Updater('reply_list_1232921','/projects/display_replies/1232921/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1232921);}, requestHeaders:['X-Update', 'reply_list_1232921']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1232921' class='comment_reply_main'><div id="project_comment_reply_frame_1232921" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1232921" action="/projects/comment_reply/1232921/0" method="post">
+				<p><textarea name="project_comment_reply_input_1232921" id="project_comment_reply_input_1232921"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1232921" class="button" url="/projects/comment_reply/1232921/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1232921", 'click', function(event) { new Ajax.Updater('reply_list_1232921','/projects/comment_reply/1232921/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1232921, true);}, onLoading:function(request) {disableReply(1232921);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1232921']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1232921' class='comment_reply_main'></div>
+</div>
+<div id='1231967' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/202384_sm.png" alt="sonicbros" width="28" height="28" />				<a href="/users/sonicbros">sonicbros</a>
+				
+			6 days, 21 hours ago</h5><p>he wont move</p><span class='flag_comment'><span id='view_hide_link_frame_1231967' class='hidden_element'>(<a href="#" id="view_hide_link_1231967" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1231967', 'click', function(event) { new Ajax.Updater('reply_list_1231967','/projects/display_replies/1231967/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1231967);}, requestHeaders:['X-Update', 'reply_list_1231967']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1231967' class='comment_reply_main'><div id="project_comment_reply_frame_1231967" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1231967" action="/projects/comment_reply/1231967/0" method="post">
+				<p><textarea name="project_comment_reply_input_1231967" id="project_comment_reply_input_1231967"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1231967" class="button" url="/projects/comment_reply/1231967/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1231967", 'click', function(event) { new Ajax.Updater('reply_list_1231967','/projects/comment_reply/1231967/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1231967, true);}, onLoading:function(request) {disableReply(1231967);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1231967']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1231967' class='comment_reply_main'></div>
+</div>
+<div id='1229001' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/145407_sm.png" alt="itsEMILagain" width="28" height="28" />				<a href="/users/itsEMILagain">itsEMILagain</a>
+				
+			1 week ago</h5><p>GREAT game!</p><span class='flag_comment'><span id='view_hide_link_frame_1229001' class='hidden_element'>(<a href="#" id="view_hide_link_1229001" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1229001', 'click', function(event) { new Ajax.Updater('reply_list_1229001','/projects/display_replies/1229001/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1229001);}, requestHeaders:['X-Update', 'reply_list_1229001']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1229001' class='comment_reply_main'><div id="project_comment_reply_frame_1229001" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1229001" action="/projects/comment_reply/1229001/0" method="post">
+				<p><textarea name="project_comment_reply_input_1229001" id="project_comment_reply_input_1229001"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1229001" class="button" url="/projects/comment_reply/1229001/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1229001", 'click', function(event) { new Ajax.Updater('reply_list_1229001','/projects/comment_reply/1229001/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1229001, true);}, onLoading:function(request) {disableReply(1229001);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1229001']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1229001' class='comment_reply_main'></div>
+</div>
+<div id='1228169' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/191205_sm.png" alt="angryjawa275" width="28" height="28" />				<a href="/users/angryjawa275">angryjawa275</a>
+				
+			1 week, 1 day ago</h5><p>the secret is type chim on level 2 and it shows a fat guy</p><span class='flag_comment'><span id='view_hide_link_frame_1228169' class='hidden_element'>(<a href="#" id="view_hide_link_1228169" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1228169', 'click', function(event) { new Ajax.Updater('reply_list_1228169','/projects/display_replies/1228169/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1228169);}, requestHeaders:['X-Update', 'reply_list_1228169']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1228169' class='comment_reply_main'><div id="project_comment_reply_frame_1228169" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1228169" action="/projects/comment_reply/1228169/0" method="post">
+				<p><textarea name="project_comment_reply_input_1228169" id="project_comment_reply_input_1228169"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1228169" class="button" url="/projects/comment_reply/1228169/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1228169", 'click', function(event) { new Ajax.Updater('reply_list_1228169','/projects/comment_reply/1228169/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1228169, true);}, onLoading:function(request) {disableReply(1228169);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1228169']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1228169' class='comment_reply_main'></div>
+</div>
+<div id='1228004' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/108570_sm.png" alt="xmuffinsx" width="28" height="28" />				<a href="/users/xmuffinsx">xmuffinsx</a>
+				
+			1 week, 1 day ago</h5><p>I love this game to death. ♥</p><span class='flag_comment'><span id='view_hide_link_frame_1228004' class='hidden_element'>(<a href="#" id="view_hide_link_1228004" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1228004', 'click', function(event) { new Ajax.Updater('reply_list_1228004','/projects/display_replies/1228004/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1228004);}, requestHeaders:['X-Update', 'reply_list_1228004']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1228004' class='comment_reply_main'><div id="project_comment_reply_frame_1228004" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1228004" action="/projects/comment_reply/1228004/0" method="post">
+				<p><textarea name="project_comment_reply_input_1228004" id="project_comment_reply_input_1228004"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1228004" class="button" url="/projects/comment_reply/1228004/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1228004", 'click', function(event) { new Ajax.Updater('reply_list_1228004','/projects/comment_reply/1228004/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1228004, true);}, onLoading:function(request) {disableReply(1228004);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1228004']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1228004' class='comment_reply_main'></div>
+</div>
+<div id='1226607' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/201684_sm.png" alt="instante19" width="28" height="28" />				<a href="/users/instante19">instante19</a>
+				
+			1 week, 1 day ago</h5><p>I need a program to play it... Do you now it?</p><span class='flag_comment'><span id='view_hide_link_frame_1226607' class='hidden_element'>(<a href="#" id="view_hide_link_1226607" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1226607', 'click', function(event) { new Ajax.Updater('reply_list_1226607','/projects/display_replies/1226607/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1226607);}, requestHeaders:['X-Update', 'reply_list_1226607']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1226607' class='comment_reply_main'><div id="project_comment_reply_frame_1226607" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1226607" action="/projects/comment_reply/1226607/0" method="post">
+				<p><textarea name="project_comment_reply_input_1226607" id="project_comment_reply_input_1226607"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1226607" class="button" url="/projects/comment_reply/1226607/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1226607", 'click', function(event) { new Ajax.Updater('reply_list_1226607','/projects/comment_reply/1226607/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1226607, true);}, onLoading:function(request) {disableReply(1226607);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1226607']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1226607' class='comment_reply_main'></div>
+</div>
+<div id='1226089' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/193758_sm.png" alt="ScratchIllusion" width="28" height="28" />				<a href="/users/ScratchIllusion">ScratchIllusion</a>
+				
+			1 week, 1 day ago</h5><p>best game on scratch......... AWESOME!!!!!!!!!!!!!</p><span class='flag_comment'><span id='view_hide_link_frame_1226089' class='hidden_element'>(<a href="#" id="view_hide_link_1226089" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1226089', 'click', function(event) { new Ajax.Updater('reply_list_1226089','/projects/display_replies/1226089/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1226089);}, requestHeaders:['X-Update', 'reply_list_1226089']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1226089' class='comment_reply_main'><div id="project_comment_reply_frame_1226089" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1226089" action="/projects/comment_reply/1226089/0" method="post">
+				<p><textarea name="project_comment_reply_input_1226089" id="project_comment_reply_input_1226089"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1226089" class="button" url="/projects/comment_reply/1226089/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1226089", 'click', function(event) { new Ajax.Updater('reply_list_1226089','/projects/comment_reply/1226089/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1226089, true);}, onLoading:function(request) {disableReply(1226089);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1226089']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1226089' class='comment_reply_main'></div>
+</div>
+<div id='1224748' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198855_sm.png" alt="Ohmygosh" width="28" height="28" />				<a href="/users/Ohmygosh">Ohmygosh</a>
+				
+			1 week, 2 days ago</h5><p>it like the real game</p><span class='flag_comment'><span id='view_hide_link_frame_1224748' class='hidden_element'>(<a href="#" id="view_hide_link_1224748" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1224748', 'click', function(event) { new Ajax.Updater('reply_list_1224748','/projects/display_replies/1224748/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1224748);}, requestHeaders:['X-Update', 'reply_list_1224748']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1224748' class='comment_reply_main'><div id="project_comment_reply_frame_1224748" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1224748" action="/projects/comment_reply/1224748/0" method="post">
+				<p><textarea name="project_comment_reply_input_1224748" id="project_comment_reply_input_1224748"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1224748" class="button" url="/projects/comment_reply/1224748/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1224748", 'click', function(event) { new Ajax.Updater('reply_list_1224748','/projects/comment_reply/1224748/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1224748, true);}, onLoading:function(request) {disableReply(1224748);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1224748']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1224748' class='comment_reply_main'></div>
+</div>
+<div id='1224633' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198783_sm.png" alt="scratchman123" width="28" height="28" />				<a href="/users/scratchman123">scratchman123</a>
+				
+			1 week, 2 days ago</h5><p>whats the secret???
+other then not finding the secret it was cool</p><span class='flag_comment'><span id='view_hide_link_frame_1224633' class='visible_element'>(<a href="#" id="view_hide_link_1224633" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1224633', 'click', function(event) { new Ajax.Updater('reply_list_1224633','/projects/display_replies/1224633/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1224633);}, requestHeaders:['X-Update', 'reply_list_1224633']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1224633' class='comment_reply_main'><div id="project_comment_reply_frame_1224633" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1224633" action="/projects/comment_reply/1224633/0" method="post">
+				<p><textarea name="project_comment_reply_input_1224633" id="project_comment_reply_input_1224633"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1224633" class="button" url="/projects/comment_reply/1224633/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1224633", 'click', function(event) { new Ajax.Updater('reply_list_1224633','/projects/comment_reply/1224633/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1224633, true);}, onLoading:function(request) {disableReply(1224633);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1224633']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1224633' class='comment_reply_main_visible'><div id='1224980' class='comment_1'>
+<h5><img src='/static/icons/buddy/187238_sm.png' alt='dev1995' width='28' height='28'> <a href='/users/dev1995'>dev1995</a>
+1 week, 2 days ago</h5><p>i'll give you a hint, it is on level 6.</p><span class='flag_comment'><span id='view_hide_link_frame_1224980' class='hidden_element'>(<a href="#" id="view_hide_link_1224980" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1224980', 'click', function(event) { new Ajax.Updater('reply_list_1224980','/projects/display_replies/1224980/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1224980);}, requestHeaders:['X-Update', 'reply_list_1224980']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1224980' class='comment_reply_main'><div id="project_comment_reply_frame_1224980" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1224980" action="/projects/comment_reply/1224980/1" method="post">
+						<p><textarea name="project_comment_reply_input_1224980" id="project_comment_reply_input_1224980"  cols="50" rows="3"></textarea></p>
+				<div class="submit"><input type="submit" id="project_comment_reply_submit_1224980" class="button" url="/projects/comment_reply/1224980/1" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1224980", 'click', function(event) { new Ajax.Updater('reply_list_1224980','/projects/comment_reply/1224980/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1224980, true);}, onLoading:function(request) {disableReply(1224980);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1224980']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1224980' class='comment_reply_main'></div>
+</div>
+</div>
+</div>
+<div id='1223165' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200785_sm.png" alt="cparker3" width="28" height="28" />				<a href="/users/cparker3">cparker3</a>
+				
+			1 week, 2 days ago</h5><p>the secret is silly and weird I don't get it.
+But, seriously, it is a good game.</p><span class='flag_comment'><span id='view_hide_link_frame_1223165' class='hidden_element'>(<a href="#" id="view_hide_link_1223165" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1223165', 'click', function(event) { new Ajax.Updater('reply_list_1223165','/projects/display_replies/1223165/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1223165);}, requestHeaders:['X-Update', 'reply_list_1223165']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1223165' class='comment_reply_main'><div id="project_comment_reply_frame_1223165" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1223165" action="/projects/comment_reply/1223165/0" method="post">
+				<p><textarea name="project_comment_reply_input_1223165" id="project_comment_reply_input_1223165"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1223165" class="button" url="/projects/comment_reply/1223165/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1223165", 'click', function(event) { new Ajax.Updater('reply_list_1223165','/projects/comment_reply/1223165/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1223165, true);}, onLoading:function(request) {disableReply(1223165);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1223165']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1223165' class='comment_reply_main'></div>
+</div>
+<div id='1223103' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/133201_sm.png" alt="mariobros64" width="28" height="28" />				<a href="/users/mariobros64">mariobros64</a>
+				
+			1 week, 2 days ago</h5><p>Dolfus555-This task, If you choose to accept it, wil be to help me make &quot;Scratch-An Adventure&quot;. This message will self-destruct in 5 seconds</p><span class='flag_comment'><span id='view_hide_link_frame_1223103' class='hidden_element'>(<a href="#" id="view_hide_link_1223103" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1223103', 'click', function(event) { new Ajax.Updater('reply_list_1223103','/projects/display_replies/1223103/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1223103);}, requestHeaders:['X-Update', 'reply_list_1223103']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1223103' class='comment_reply_main'><div id="project_comment_reply_frame_1223103" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1223103" action="/projects/comment_reply/1223103/0" method="post">
+				<p><textarea name="project_comment_reply_input_1223103" id="project_comment_reply_input_1223103"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1223103" class="button" url="/projects/comment_reply/1223103/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1223103", 'click', function(event) { new Ajax.Updater('reply_list_1223103','/projects/comment_reply/1223103/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1223103, true);}, onLoading:function(request) {disableReply(1223103);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1223103']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1223103' class='comment_reply_main'></div>
+</div>
+<div id='1222633' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/151286_sm.png" alt="frogflipper" width="28" height="28" />				<a href="/users/frogflipper">frogflipper</a>
+				
+			1 week, 2 days ago</h5><p>cool game. but the icon,..... i mean come on kidz play on this website!!!!</p><span class='flag_comment'><span id='view_hide_link_frame_1222633' class='hidden_element'>(<a href="#" id="view_hide_link_1222633" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1222633', 'click', function(event) { new Ajax.Updater('reply_list_1222633','/projects/display_replies/1222633/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1222633);}, requestHeaders:['X-Update', 'reply_list_1222633']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1222633' class='comment_reply_main'><div id="project_comment_reply_frame_1222633" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1222633" action="/projects/comment_reply/1222633/0" method="post">
+				<p><textarea name="project_comment_reply_input_1222633" id="project_comment_reply_input_1222633"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1222633" class="button" url="/projects/comment_reply/1222633/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1222633", 'click', function(event) { new Ajax.Updater('reply_list_1222633','/projects/comment_reply/1222633/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1222633, true);}, onLoading:function(request) {disableReply(1222633);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1222633']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1222633' class='comment_reply_main'></div>
+</div>
+<div id='1222195' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/194458_sm.png" alt="aarbear" width="28" height="28" />				<a href="/users/aarbear">aarbear</a>
+				
+			1 week, 2 days ago</h5><p>lvl.6 has battle lode runner music or something.</p><span class='flag_comment'><span id='view_hide_link_frame_1222195' class='hidden_element'>(<a href="#" id="view_hide_link_1222195" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1222195', 'click', function(event) { new Ajax.Updater('reply_list_1222195','/projects/display_replies/1222195/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1222195);}, requestHeaders:['X-Update', 'reply_list_1222195']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1222195' class='comment_reply_main'><div id="project_comment_reply_frame_1222195" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1222195" action="/projects/comment_reply/1222195/0" method="post">
+				<p><textarea name="project_comment_reply_input_1222195" id="project_comment_reply_input_1222195"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1222195" class="button" url="/projects/comment_reply/1222195/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1222195", 'click', function(event) { new Ajax.Updater('reply_list_1222195','/projects/comment_reply/1222195/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1222195, true);}, onLoading:function(request) {disableReply(1222195);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1222195']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1222195' class='comment_reply_main'></div>
+</div>
+<div id='1221706' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200773_sm.png" alt="XxLozziexX" width="28" height="28" />				<a href="/users/XxLozziexX">XxLozziexX</a>
+				
+			1 week, 2 days ago</h5><p>Awesome ness</p><span class='flag_comment'><span id='view_hide_link_frame_1221706' class='hidden_element'>(<a href="#" id="view_hide_link_1221706" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1221706', 'click', function(event) { new Ajax.Updater('reply_list_1221706','/projects/display_replies/1221706/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1221706);}, requestHeaders:['X-Update', 'reply_list_1221706']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1221706' class='comment_reply_main'><div id="project_comment_reply_frame_1221706" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1221706" action="/projects/comment_reply/1221706/0" method="post">
+				<p><textarea name="project_comment_reply_input_1221706" id="project_comment_reply_input_1221706"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1221706" class="button" url="/projects/comment_reply/1221706/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1221706", 'click', function(event) { new Ajax.Updater('reply_list_1221706','/projects/comment_reply/1221706/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1221706, true);}, onLoading:function(request) {disableReply(1221706);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1221706']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1221706' class='comment_reply_main'></div>
+</div>
+<div id='1220742' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/194893_sm.png" alt="GEORGE59417" width="28" height="28" />				<a href="/users/GEORGE59417">GEORGE59417</a>
+				
+			1 week, 3 days ago</h5><p>this  is a awsome game</p><span class='flag_comment'><span id='view_hide_link_frame_1220742' class='hidden_element'>(<a href="#" id="view_hide_link_1220742" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1220742', 'click', function(event) { new Ajax.Updater('reply_list_1220742','/projects/display_replies/1220742/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1220742);}, requestHeaders:['X-Update', 'reply_list_1220742']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1220742' class='comment_reply_main'><div id="project_comment_reply_frame_1220742" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1220742" action="/projects/comment_reply/1220742/0" method="post">
+				<p><textarea name="project_comment_reply_input_1220742" id="project_comment_reply_input_1220742"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1220742" class="button" url="/projects/comment_reply/1220742/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1220742", 'click', function(event) { new Ajax.Updater('reply_list_1220742','/projects/comment_reply/1220742/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1220742, true);}, onLoading:function(request) {disableReply(1220742);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1220742']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1220742' class='comment_reply_main'></div>
+</div>
+<div id='1220718' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/194893_sm.png" alt="GEORGE59417" width="28" height="28" />				<a href="/users/GEORGE59417">GEORGE59417</a>
+				
+			1 week, 3 days ago</h5><p>COOL IN 3D AWSOME</p><span class='flag_comment'><span id='view_hide_link_frame_1220718' class='hidden_element'>(<a href="#" id="view_hide_link_1220718" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1220718', 'click', function(event) { new Ajax.Updater('reply_list_1220718','/projects/display_replies/1220718/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1220718);}, requestHeaders:['X-Update', 'reply_list_1220718']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1220718' class='comment_reply_main'><div id="project_comment_reply_frame_1220718" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1220718" action="/projects/comment_reply/1220718/0" method="post">
+				<p><textarea name="project_comment_reply_input_1220718" id="project_comment_reply_input_1220718"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1220718" class="button" url="/projects/comment_reply/1220718/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1220718", 'click', function(event) { new Ajax.Updater('reply_list_1220718','/projects/comment_reply/1220718/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1220718, true);}, onLoading:function(request) {disableReply(1220718);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1220718']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1220718' class='comment_reply_main'></div>
+</div>
+<div id='1217284' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200754_sm.png" alt="oriios" width="28" height="28" />				<a href="/users/oriios">oriios</a>
+				
+			1 week, 3 days ago</h5><p>fun</p><span class='flag_comment'><span id='view_hide_link_frame_1217284' class='hidden_element'>(<a href="#" id="view_hide_link_1217284" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1217284', 'click', function(event) { new Ajax.Updater('reply_list_1217284','/projects/display_replies/1217284/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1217284);}, requestHeaders:['X-Update', 'reply_list_1217284']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1217284' class='comment_reply_main'><div id="project_comment_reply_frame_1217284" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1217284" action="/projects/comment_reply/1217284/0" method="post">
+				<p><textarea name="project_comment_reply_input_1217284" id="project_comment_reply_input_1217284"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1217284" class="button" url="/projects/comment_reply/1217284/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1217284", 'click', function(event) { new Ajax.Updater('reply_list_1217284','/projects/comment_reply/1217284/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1217284, true);}, onLoading:function(request) {disableReply(1217284);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1217284']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1217284' class='comment_reply_main'></div>
+</div>
+<div id='1215928' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200617_sm.png" alt="dandandandandandan" width="28" height="28" />				<a href="/users/dandandandandandan">dandandandandandan</a>
+				
+			1 week, 4 days ago</h5><p>cool game</p><span class='flag_comment'><span id='view_hide_link_frame_1215928' class='hidden_element'>(<a href="#" id="view_hide_link_1215928" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1215928', 'click', function(event) { new Ajax.Updater('reply_list_1215928','/projects/display_replies/1215928/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1215928);}, requestHeaders:['X-Update', 'reply_list_1215928']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1215928' class='comment_reply_main'><div id="project_comment_reply_frame_1215928" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1215928" action="/projects/comment_reply/1215928/0" method="post">
+				<p><textarea name="project_comment_reply_input_1215928" id="project_comment_reply_input_1215928"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1215928" class="button" url="/projects/comment_reply/1215928/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1215928", 'click', function(event) { new Ajax.Updater('reply_list_1215928','/projects/comment_reply/1215928/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1215928, true);}, onLoading:function(request) {disableReply(1215928);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1215928']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1215928' class='comment_reply_main'></div>
+</div>
+<div id='1215771' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200457_sm.png" alt="pyromaster" width="28" height="28" />				<a href="/users/pyromaster">pyromaster</a>
+				
+			1 week, 4 days ago</h5><p>great game, me and my brother love it!</p><span class='flag_comment'><span id='view_hide_link_frame_1215771' class='hidden_element'>(<a href="#" id="view_hide_link_1215771" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1215771', 'click', function(event) { new Ajax.Updater('reply_list_1215771','/projects/display_replies/1215771/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1215771);}, requestHeaders:['X-Update', 'reply_list_1215771']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1215771' class='comment_reply_main'><div id="project_comment_reply_frame_1215771" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1215771" action="/projects/comment_reply/1215771/0" method="post">
+				<p><textarea name="project_comment_reply_input_1215771" id="project_comment_reply_input_1215771"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1215771" class="button" url="/projects/comment_reply/1215771/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1215771", 'click', function(event) { new Ajax.Updater('reply_list_1215771','/projects/comment_reply/1215771/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1215771, true);}, onLoading:function(request) {disableReply(1215771);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1215771']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1215771' class='comment_reply_main'></div>
+</div>
+<div id='1214495' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/200403_sm.png" alt="rakashij" width="28" height="28" />				<a href="/users/rakashij">rakashij</a>
+				
+			1 week, 4 days ago</h5><p>I LOVE IT
+!
+!</p><span class='flag_comment'><span id='view_hide_link_frame_1214495' class='hidden_element'>(<a href="#" id="view_hide_link_1214495" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1214495', 'click', function(event) { new Ajax.Updater('reply_list_1214495','/projects/display_replies/1214495/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1214495);}, requestHeaders:['X-Update', 'reply_list_1214495']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1214495' class='comment_reply_main'><div id="project_comment_reply_frame_1214495" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1214495" action="/projects/comment_reply/1214495/0" method="post">
+				<p><textarea name="project_comment_reply_input_1214495" id="project_comment_reply_input_1214495"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1214495" class="button" url="/projects/comment_reply/1214495/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1214495", 'click', function(event) { new Ajax.Updater('reply_list_1214495','/projects/comment_reply/1214495/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1214495, true);}, onLoading:function(request) {disableReply(1214495);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1214495']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1214495' class='comment_reply_main'></div>
+</div>
+<div id='1214041' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/197047_sm.png" alt="bensam" width="28" height="28" />				<a href="/users/bensam">bensam</a>
+				
+			1 week, 4 days ago</h5><p>best game ever!</p><span class='flag_comment'><span id='view_hide_link_frame_1214041' class='hidden_element'>(<a href="#" id="view_hide_link_1214041" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1214041', 'click', function(event) { new Ajax.Updater('reply_list_1214041','/projects/display_replies/1214041/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1214041);}, requestHeaders:['X-Update', 'reply_list_1214041']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1214041' class='comment_reply_main'><div id="project_comment_reply_frame_1214041" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1214041" action="/projects/comment_reply/1214041/0" method="post">
+				<p><textarea name="project_comment_reply_input_1214041" id="project_comment_reply_input_1214041"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1214041" class="button" url="/projects/comment_reply/1214041/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1214041", 'click', function(event) { new Ajax.Updater('reply_list_1214041','/projects/comment_reply/1214041/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1214041, true);}, onLoading:function(request) {disableReply(1214041);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1214041']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1214041' class='comment_reply_main'></div>
+</div>
+<div id='1213625' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/188704_sm.png" alt="lureinhardt" width="28" height="28" />				<a href="/users/lureinhardt">lureinhardt</a>
+				
+			1 week, 4 days ago</h5><p>awesome.</p><span class='flag_comment'><span id='view_hide_link_frame_1213625' class='hidden_element'>(<a href="#" id="view_hide_link_1213625" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1213625', 'click', function(event) { new Ajax.Updater('reply_list_1213625','/projects/display_replies/1213625/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1213625);}, requestHeaders:['X-Update', 'reply_list_1213625']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1213625' class='comment_reply_main'><div id="project_comment_reply_frame_1213625" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1213625" action="/projects/comment_reply/1213625/0" method="post">
+				<p><textarea name="project_comment_reply_input_1213625" id="project_comment_reply_input_1213625"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1213625" class="button" url="/projects/comment_reply/1213625/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1213625", 'click', function(event) { new Ajax.Updater('reply_list_1213625','/projects/comment_reply/1213625/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1213625, true);}, onLoading:function(request) {disableReply(1213625);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1213625']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1213625' class='comment_reply_main'></div>
+</div>
+<div id='1212641' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/173523_sm.png" alt="bayo" width="28" height="28" />				<a href="/users/bayo">bayo</a>
+				
+			1 week, 5 days ago</h5><p>yay</p><span class='flag_comment'><span id='view_hide_link_frame_1212641' class='hidden_element'>(<a href="#" id="view_hide_link_1212641" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1212641', 'click', function(event) { new Ajax.Updater('reply_list_1212641','/projects/display_replies/1212641/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1212641);}, requestHeaders:['X-Update', 'reply_list_1212641']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1212641' class='comment_reply_main'><div id="project_comment_reply_frame_1212641" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1212641" action="/projects/comment_reply/1212641/0" method="post">
+				<p><textarea name="project_comment_reply_input_1212641" id="project_comment_reply_input_1212641"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1212641" class="button" url="/projects/comment_reply/1212641/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1212641", 'click', function(event) { new Ajax.Updater('reply_list_1212641','/projects/comment_reply/1212641/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1212641, true);}, onLoading:function(request) {disableReply(1212641);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1212641']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1212641' class='comment_reply_main'></div>
+</div>
+<div id='1212638' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/173523_sm.png" alt="bayo" width="28" height="28" />				<a href="/users/bayo">bayo</a>
+				
+			1 week, 5 days ago</h5><p>sweet man that gets a love it</p><span class='flag_comment'><span id='view_hide_link_frame_1212638' class='hidden_element'>(<a href="#" id="view_hide_link_1212638" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1212638', 'click', function(event) { new Ajax.Updater('reply_list_1212638','/projects/display_replies/1212638/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1212638);}, requestHeaders:['X-Update', 'reply_list_1212638']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1212638' class='comment_reply_main'><div id="project_comment_reply_frame_1212638" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1212638" action="/projects/comment_reply/1212638/0" method="post">
+				<p><textarea name="project_comment_reply_input_1212638" id="project_comment_reply_input_1212638"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1212638" class="button" url="/projects/comment_reply/1212638/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1212638", 'click', function(event) { new Ajax.Updater('reply_list_1212638','/projects/comment_reply/1212638/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1212638, true);}, onLoading:function(request) {disableReply(1212638);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1212638']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1212638' class='comment_reply_main'></div>
+</div>
+<div id='1211970' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/189157_sm.png" alt="linkoftermina" width="28" height="28" />				<a href="/users/linkoftermina">linkoftermina</a>
+				
+			1 week, 5 days ago</h5><p>cool. but im not clicking the love it button. you have too many love it's as it is.</p><span class='flag_comment'><span id='view_hide_link_frame_1211970' class='hidden_element'>(<a href="#" id="view_hide_link_1211970" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1211970', 'click', function(event) { new Ajax.Updater('reply_list_1211970','/projects/display_replies/1211970/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1211970);}, requestHeaders:['X-Update', 'reply_list_1211970']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1211970' class='comment_reply_main'><div id="project_comment_reply_frame_1211970" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1211970" action="/projects/comment_reply/1211970/0" method="post">
+				<p><textarea name="project_comment_reply_input_1211970" id="project_comment_reply_input_1211970"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1211970" class="button" url="/projects/comment_reply/1211970/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1211970", 'click', function(event) { new Ajax.Updater('reply_list_1211970','/projects/comment_reply/1211970/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1211970, true);}, onLoading:function(request) {disableReply(1211970);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1211970']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1211970' class='comment_reply_main'></div>
+</div>
+<div id='1210290' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/194208_sm.png" alt="Archconquerer" width="28" height="28" />				<a href="/users/Archconquerer">Archconquerer</a>
+				
+			1 week, 5 days ago</h5><p>This game is like, so cool.  I downloaded it immediatly.  It is awsome. Go Dolfus555!</p><span class='flag_comment'><span id='view_hide_link_frame_1210290' class='hidden_element'>(<a href="#" id="view_hide_link_1210290" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1210290', 'click', function(event) { new Ajax.Updater('reply_list_1210290','/projects/display_replies/1210290/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1210290);}, requestHeaders:['X-Update', 'reply_list_1210290']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1210290' class='comment_reply_main'><div id="project_comment_reply_frame_1210290" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1210290" action="/projects/comment_reply/1210290/0" method="post">
+				<p><textarea name="project_comment_reply_input_1210290" id="project_comment_reply_input_1210290"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1210290" class="button" url="/projects/comment_reply/1210290/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1210290", 'click', function(event) { new Ajax.Updater('reply_list_1210290','/projects/comment_reply/1210290/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1210290, true);}, onLoading:function(request) {disableReply(1210290);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1210290']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1210290' class='comment_reply_main'></div>
+</div>
+<div id='1207759' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/199083_sm.png" alt="biruka0" width="28" height="28" />				<a href="/users/biruka0">biruka0</a>
+				
+			1 week, 6 days ago</h5><p>dis game is hot</p><span class='flag_comment'><span id='view_hide_link_frame_1207759' class='hidden_element'>(<a href="#" id="view_hide_link_1207759" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1207759', 'click', function(event) { new Ajax.Updater('reply_list_1207759','/projects/display_replies/1207759/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1207759);}, requestHeaders:['X-Update', 'reply_list_1207759']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1207759' class='comment_reply_main'><div id="project_comment_reply_frame_1207759" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1207759" action="/projects/comment_reply/1207759/0" method="post">
+				<p><textarea name="project_comment_reply_input_1207759" id="project_comment_reply_input_1207759"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1207759" class="button" url="/projects/comment_reply/1207759/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1207759", 'click', function(event) { new Ajax.Updater('reply_list_1207759','/projects/comment_reply/1207759/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1207759, true);}, onLoading:function(request) {disableReply(1207759);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1207759']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1207759' class='comment_reply_main'></div>
+</div>
+<div id='1207437' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198817_sm.png" alt="ihsara" width="28" height="28" />				<a href="/users/ihsara">ihsara</a>
+				
+			1 week, 6 days ago</h5><p>Like it but it should be a bit harder
+*(^_^)*/</p><span class='flag_comment'><span id='view_hide_link_frame_1207437' class='hidden_element'>(<a href="#" id="view_hide_link_1207437" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1207437', 'click', function(event) { new Ajax.Updater('reply_list_1207437','/projects/display_replies/1207437/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1207437);}, requestHeaders:['X-Update', 'reply_list_1207437']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1207437' class='comment_reply_main'><div id="project_comment_reply_frame_1207437" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1207437" action="/projects/comment_reply/1207437/0" method="post">
+				<p><textarea name="project_comment_reply_input_1207437" id="project_comment_reply_input_1207437"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1207437" class="button" url="/projects/comment_reply/1207437/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1207437", 'click', function(event) { new Ajax.Updater('reply_list_1207437','/projects/comment_reply/1207437/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1207437, true);}, onLoading:function(request) {disableReply(1207437);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1207437']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1207437' class='comment_reply_main'></div>
+</div>
+<div id='1206712' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/195655_sm.png" alt="Moadamix" width="28" height="28" />				<a href="/users/Moadamix">Moadamix</a>
+				
+			2 weeks ago</h5><p>i love it as coming from adamdog</p><span class='flag_comment'><span id='view_hide_link_frame_1206712' class='hidden_element'>(<a href="#" id="view_hide_link_1206712" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1206712', 'click', function(event) { new Ajax.Updater('reply_list_1206712','/projects/display_replies/1206712/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1206712);}, requestHeaders:['X-Update', 'reply_list_1206712']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1206712' class='comment_reply_main'><div id="project_comment_reply_frame_1206712" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1206712" action="/projects/comment_reply/1206712/0" method="post">
+				<p><textarea name="project_comment_reply_input_1206712" id="project_comment_reply_input_1206712"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1206712" class="button" url="/projects/comment_reply/1206712/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1206712", 'click', function(event) { new Ajax.Updater('reply_list_1206712','/projects/comment_reply/1206712/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1206712, true);}, onLoading:function(request) {disableReply(1206712);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1206712']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1206712' class='comment_reply_main'></div>
+</div>
+<div id='1205915' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198353_sm.png" alt="donboyd5" width="28" height="28" />				<a href="/users/donboyd5">donboyd5</a>
+				
+			2 weeks ago</h5><p>too easy you should add more levels</p><span class='flag_comment'><span id='view_hide_link_frame_1205915' class='hidden_element'>(<a href="#" id="view_hide_link_1205915" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1205915', 'click', function(event) { new Ajax.Updater('reply_list_1205915','/projects/display_replies/1205915/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1205915);}, requestHeaders:['X-Update', 'reply_list_1205915']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1205915' class='comment_reply_main'><div id="project_comment_reply_frame_1205915" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1205915" action="/projects/comment_reply/1205915/0" method="post">
+				<p><textarea name="project_comment_reply_input_1205915" id="project_comment_reply_input_1205915"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1205915" class="button" url="/projects/comment_reply/1205915/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1205915", 'click', function(event) { new Ajax.Updater('reply_list_1205915','/projects/comment_reply/1205915/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1205915, true);}, onLoading:function(request) {disableReply(1205915);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1205915']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1205915' class='comment_reply_main'></div>
+</div>
+<div id='1205910' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198353_sm.png" alt="donboyd5" width="28" height="28" />				<a href="/users/donboyd5">donboyd5</a>
+				
+			2 weeks ago</h5><p>fgyghtuyh</p><span class='flag_comment'><span id='view_hide_link_frame_1205910' class='hidden_element'>(<a href="#" id="view_hide_link_1205910" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1205910', 'click', function(event) { new Ajax.Updater('reply_list_1205910','/projects/display_replies/1205910/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1205910);}, requestHeaders:['X-Update', 'reply_list_1205910']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1205910' class='comment_reply_main'><div id="project_comment_reply_frame_1205910" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1205910" action="/projects/comment_reply/1205910/0" method="post">
+				<p><textarea name="project_comment_reply_input_1205910" id="project_comment_reply_input_1205910"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1205910" class="button" url="/projects/comment_reply/1205910/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1205910", 'click', function(event) { new Ajax.Updater('reply_list_1205910','/projects/comment_reply/1205910/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1205910, true);}, onLoading:function(request) {disableReply(1205910);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1205910']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1205910' class='comment_reply_main'></div>
+</div>
+<div id='1203876' class='comment'>
+	
+			<h5><img src="/static/icons/buddy/198308_sm.png" alt="Bento_Box" width="28" height="28" />				<a href="/users/Bento_Box">Bento_Box</a>
+				
+			2 weeks, 1 day ago</h5><p>This is an awesome game! I beat it, but it's still awesome.</p><span class='flag_comment'><span id='view_hide_link_frame_1203876' class='hidden_element'>(<a href="#" id="view_hide_link_1203876" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_1203876', 'click', function(event) { new Ajax.Updater('reply_list_1203876','/projects/display_replies/1203876/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(1203876);}, requestHeaders:['X-Update', 'reply_list_1203876']}) }, false);
+//]]>
+</script>)</span></span><div id='reply_to_1203876' class='comment_reply_main'><div id="project_comment_reply_frame_1203876" class="project_comment_reply_frame">
+	<div class="project_comment_reply_main">
+	<h5> Comment Reply </h5>
+	<form id="project_comment_reply_form_1203876" action="/projects/comment_reply/1203876/0" method="post">
+				<p><textarea name="project_comment_reply_input_1203876" id="project_comment_reply_input_1203876"  cols="55" rows="3"></textarea></p>
+						<div class="submit"><input type="submit" id="project_comment_reply_submit_1203876" class="button" url="/projects/comment_reply/1203876/0" value="Reply" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("project_comment_reply_submit_1203876", 'click', function(event) { new Ajax.Updater('reply_list_1203876','/projects/comment_reply/1203876/0', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyBox(1203876, true);}, onLoading:function(request) {disableReply(1203876);}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'reply_list_1203876']}) }, false);
+//]]>
+</script>	</form>
+	</div>
+</div></div>
+<div id='reply_list_1203876' class='comment_reply_main'></div>
+</div>
+</div>		</div>
+	</div>
+		<!-- ::: End comments ::: -->
+  </div>
+  <!-- ////// End main content ////// -->
+
+
+  <!-- |||||| Begin sidebar ||||||| -->
+  <div id="sidebar">
+
+	<div  id="projectdown" class="sidecontainer highlight">
+<h3>
+<img src="/img/gr_code.png" alt="scratch code" width="86" height="50">Download this project!</h3>
+
+    Download &quot;<a href='#' onClick='checkLogin();'><strong>Super Mario Galaxy V&#0133;</strong></a>&quot;28 sprites  and 141 scripts of and open it in <a href='/'>Scratch</a>     </div>
+
+
+	<!-- ::: Begin notes ::: -->
+    <div id="notes">
+      <h3>Project Notes </h3>
+	  <p id="pdesc">Sixth update <br><br><br>There is a secret somewhere. <br><br>use the arrow keys. <br><br>to kill the first boss, jump on his cyan back pole when he is spinning. <br><br>ENJOY! <br><br>************* <br><br>Top Viewed: <br><br>1st to to(5/14/08) <br><br>3rd to top(5/13/08) <br><br>Top loved: <br><br>2nd to top(5/14/08) <br><br>1st to top(5/15/08) <br><br>Top Downloaded: <br><br>3rd to top(5/16/08) <br><br>2nd to top(5/21/08)</p>
+          </div>
+    <!-- ::: End notes ::: -->
+
+
+	<!-- ::: Begin tags ::: -->
+	    <div id="club" class="sidecontainer">
+       <h4>Tags</h4>
+	    <div id="project_tag_list"><ul id="taglist">
+	<li id="tag-167">
+	<span class="tag_size_1"><a href="/tags/view/simulation">simulation</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-93">
+	<span class="tag_size_2"><a href="/tags/view/game">game</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-338">
+	<span class="tag_size_2"><a href="/tags/view/awesome">awesome</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1007">
+	<span class="tag_size_2"><a href="/tags/view/super">super</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-357">
+	<span class="tag_size_3"><a href="/tags/view/mario">mario</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1673">
+	<span class="tag_size_2"><a href="/tags/view/planets">planets</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-435">
+	<span class="tag_size_3"><a href="/tags/view/space">space</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2077">
+	<span class="tag_size_3"><a href="/tags/view/glitchy">glitchy</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1878">
+	<span class="tag_size_2"><a href="/tags/view/planet">planet</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1446">
+	<span class="tag_size_2"><a href="/tags/view/asteroids">asteroids</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1977">
+	<span class="tag_size_2"><a href="/tags/view/goomba">goomba</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2766">
+	<span class="tag_size_2"><a href="/tags/view/galaxy">galaxy</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-23989">
+	<span class="tag_size_2"><a href="/tags/view/super mario galaxy">super mario galaxy</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-4293">
+	<span class="tag_size_2"><a href="/tags/view/indy">indy</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-193">
+	<span class="tag_size_1"><a href="/tags/view/cool">cool</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-3396">
+	<span class="tag_size_2"><a href="/tags/view/boss">boss</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-8697">
+	<span class="tag_size_2"><a href="/tags/view/chim">chim</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2411">
+	<span class="tag_size_2"><a href="/tags/view/scroll">scroll</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-40611">
+	<span class="tag_size_2"><a href="/tags/view/how to scroll">how to scroll</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1561">
+	<span class="tag_size_2"><a href="/tags/view/scrolling">scrolling</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-63411">
+	<span class="tag_size_2"><a href="/tags/view/scrolling mario">scrolling mario</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2803">
+	<span class="tag_size_2"><a href="/tags/view/super mario">super mario</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-37111">
+	<span class="tag_size_1"><a href="/tags/view/gordo">gordo</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-3713">
+	<span class="tag_size_1"><a href="/tags/view/kirby">kirby</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-3393">
+	<span class="tag_size_1"><a href="/tags/view/waffles">waffles</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-3722">
+	<span class="tag_size_2"><a href="/tags/view/popular">popular</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-75176">
+	<span class="tag_size_1"><a href="/tags/view/>=)">>=)</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2696">
+	<span class="tag_size_1"><a href="/tags/view/:p">:p</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-7991">
+	<span class="tag_size_1"><a href="/tags/view/super mario bros">super mario bros</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1031">
+	<span class="tag_size_1"><a href="/tags/view/star">star</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-4333">
+	<span class="tag_size_1"><a href="/tags/view/best game ever">best game ever</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-89218">
+	<span class="tag_size_1"><a href="/tags/view/funnnnnnnnnnnnnnnnnnnnnnn">funnnnnnnnnnnnnnnnnnnnnnn</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-25109">
+	<span class="tag_size_1"><a href="/tags/view/top loved">top loved</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-93316">
+	<span class="tag_size_1"><a href="/tags/view/supermariogalaxy">supermariogalaxy</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-94847">
+	<span class="tag_size_1"><a href="/tags/view/type chim on level 2">type chim on level 2</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2468">
+	<span class="tag_size_1"><a href="/tags/view/yay">yay</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-19717">
+	<span class="tag_size_1"><a href="/tags/view/esay">esay</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-96081">
+	<span class="tag_size_1"><a href="/tags/view/click for cool stuff">click for cool stuff</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-29602">
+	<span class="tag_size_1"><a href="/tags/view/coll">coll</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-876">
+	<span class="tag_size_1"><a href="/tags/view/best">best</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-4603">
+	<span class="tag_size_1"><a href="/tags/view/great!">great!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-538">
+	<span class="tag_size_1"><a href="/tags/view/amazing">amazing</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-97458">
+	<span class="tag_size_1"><a href="/tags/view/marvoulous">marvoulous</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-97459">
+	<span class="tag_size_1"><a href="/tags/view/most tags">most tags</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-5183">
+	<span class="tag_size_1"><a href="/tags/view/ever">ever</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1606">
+	<span class="tag_size_1"><a href="/tags/view/meow">meow</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-8798">
+	<span class="tag_size_1"><a href="/tags/view/yoyo">yoyo</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1084">
+	<span class="tag_size_1"><a href="/tags/view/sonic">sonic</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-92149">
+	<span class="tag_size_1"><a href="/tags/view/st. julian hotel">st. julian hotel</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-99090">
+	<span class="tag_size_1"><a href="/tags/view/global warming is fake!">global warming is fake!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-705">
+	<span class="tag_size_1"><a href="/tags/view/naruto">naruto</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-5880">
+	<span class="tag_size_1"><a href="/tags/view/v4">v4</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-100865">
+	<span class="tag_size_1"><a href="/tags/view/not v1 but v4!!!">not v1 but v4!!!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+	</ul>
+</div>	  <br>
+	        <h5>Add Tags</h5>
+        <form id='tag' action="/projects/Dolfus555/162167/tag" method="post" onSubmit="this.tag_textarea.value='';">
+        <p><input type="text" id= 'tag_textarea' name="tag_textarea" size="25" maxlength="25" onClick="this.value == '';" onkeypress="return (tagsubmit_ajax(event));"></input> 
+		<div class="submit"><input type="submit" id="tag_submit" class="button" url="/projects/Dolfus555/162167/tag" value="Add" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("tag_submit", 'click', function(event) { if ((checkAll('tag_textarea', 0, 0))) { new Ajax.Updater('project_tag_list','/projects/Dolfus555/162167/tag', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {document.getElementById('tag_textarea').value = ''; 
+				document.getElementById('tag_submit').disabled = false;}, onLoading:function(request) {document.getElementById('tag_submit').disabled = true;}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'project_tag_list']}); } }, false);
+//]]>
+</script></p>
+        </form>
+	       </div>
+		<!-- ::: End tags ::: -->
+
+	<!-- ::: Begin share ::: -->
+    <div id="share" class="sidecontainer">
+        <h4>Link to this Project</h4>
+	<a href="#" onclick="shareTo('html');return false;" title="Put this project on your own site" class="projectsharelink" id="htmlsharelink">Embed</a> 
+<!--<a href="#" onclick="shareTo('email');return false;" class="projectsharelink" id="emailsharelink">Email</a>-->
+<a href="#" onclick="shareTo('share');return false;" title=" Share this project with other sites." class="projectsharelink" id="sharesharelink"></a>
+<br />
+
+
+<link rel='image_src' href='http://scratch.mit.edu/static/projects/Dolfus555/162167_sm.png' />
+
+<!-- ::: Share ::: -->
+<script type="text/javascript">
+var share_uri="http://scratch.mit.edu/projects/Dolfus555/162167";
+var share_title="Super Mario Galaxy V4";
+var share_description='Sixth update       There is a secret somewhere.     use the arrow keys.     to kill the first boss, jump on his cyan back pole when he is spinning.     ENJOY!     *************     Top Viewed:     1st to to(5/14/08)     3rd to top(5/13/08)     Top loved:     2nd to top(5/14/08)     1st to top(5/15/08)     Top Downloaded:     3rd to top(5/16/08)     2nd to top(5/21/08)';
+var share_windowoptions=',toolbar=0,status=0,scrollbars=yes,resizable=yes';
+</script>
+
+<!-- ::: HTML Embed Code ::: -->
+<div id="htmlshare" class="projectsharesub">
+<span style="font-weight:bold;">Copy this code onto your website</span><br />
+<span onclick="$('htmlforimg').focus();$('htmlforimg').select();return false;"> As an image</span> <span style="font-size:7pt;">(works on most sites)</span>: 
+<br />
+<input type="text" size="30" id="htmlforimg" value="&lt;a href='http://scratch.mit.edu/projects/Dolfus555/162167'&gt;&lt;img src='http://scratch.mit.edu/static/projects/Dolfus555/162167_med.png' width='425' height='319' alt='Scratch Project'&gt;&lt;/a&gt;">
+<span onclick="$('htmlforapplet').focus();$('htmlforapplet').select();return false;">As an applet</span>:
+<br />
+<input type="text" size="30" id="htmlforapplet" value="&lt;applet id='ProjectApplet' style='display:block' code='ScratchApplet' codebase='http://scratch.mit.edu/static/misc' archive='ScratchApplet.jar' height='387' width='482'&gt;&lt;param name='project' value='../../static/projects/Dolfus555/162167.sb'&gt;&lt;/applet&gt; &lt;a href='http://scratch.mit.edu/projects/Dolfus555/162167'&gt;Learn more about this project&lt;/a&gt;">
+</div>
+
+<div id="htmlviewedshare" class="projectsharesub">
+This will play your project when the page loads.<br />
+<input type="text" size="30" value="&lt;applet id='ProjectApplet' style='display:block' code='ScratchApplet' codebase='http://scratch.mit.edu/static/misc' archive='ScratchApplet.jar' height='387' width='482'&gt;&lt;param name='project' value='../../static/projects/Dolfus555/162167.sb'&gt;&lt;/applet&gt; &lt;a href='http://scratch.mit.edu/projects/Dolfus555/162167'&gt;Learn more about this project&lt;/a&gt;">
+</div>
+
+<div id="linkpicshare" class="projectsharesub">
+This will put a picture on your site that is linked to this page.<br />
+<input type="text" size="30" value="
+&lt;a href='http://scratch.mit.edu/projects/Dolfus555/162167'&gt;&lt;img src='http://scratch.mit.edu/static/projects/Dolfus555/162167_med.png' width='425' height='319' alt='Scratch Project'&gt;&lt;/a&gt;">
+</div>
+
+<script type="text/javascript">
+function hideAllShare() {
+	$$('.projectsharesub').each(function(e){
+		$(e).hide();
+	});
+	$$('.projectsharelink').each(function(e){
+                $(e).style.fontWeight="normal";
+        });
+}
+function shareTo(e) {
+	var el = $(e + 'share');
+	var l = $(e + 'sharelink');
+	var eV = el.visible();
+	var eL = (l.style.fontWeight == 'bold');
+	hideAllShare();
+	if (!eV) el.show();
+	if (!eL) l.style.fontWeight='bold';
+}
+hideAllShare();
+</script>
+<!-- ADDTHIS BUTTON BEGIN -->
+<script type="text/javascript">
+addthis_pub = '[ACCOUNT-ID]';
+addthis_options         = 'email, favorites, digg, delicious, google, facebook, live, more';
+</script>
+<a href="http://www.addthis.com/bookmark.php" onMouseOver="return addthis_open(this, '', '[URL]', '[TITLE]')" onMouseOut="addthis_close()" onClick="return addthis_sendto()"><img src="http://s9.addthis.com/button1-bm.gif" width="125" height="16" border="0" alt="" /></a><script type="text/javascript" src="http://s7.addthis.com/js/152/addthis_widget.js"></script>
+<!-- ADDTHIS BUTTON END -->
+<!---
+
+<a href="#" onclick="var share=window.open('http://del.icio.us/post?url='+share_uri+'&title='+share_title+'&notes='+share_description, 'share', 'width=765,height=368'+share_windowoptions);return false;"><img src="http://del.icio.us/static/img/delicious.small.gif" alt="logo"> del.icio.us</a>
+<br>
+<a href="#" onclick="var share=window.open('http://digg.com/remote-submit?phase=2&url=' + share_uri + '&title=' + share_title + '&bodytext=' + share_description + '&topic=programming', 'share', 'width=650,height=450'+share_windowoptions);return false;"><img src="http://digg.com/img/digg.gif" alt="logo"> Digg</a>
+<br><a href="#" onclick="var share=window.open('http://www.facebook.com/sharer.php?u='+share_uri+'&t='+share_title,'share', 'height=436,width=646'+share_windowoptions);return false;"><img src="http://static.ak.facebook.com/images/share/facebook_share_icon.gif" alt="logo"> Facebook</a>
+<br><a href="#" onclick="var share=window.open('http://reddit.com/submit?url='+share_uri+'&title='+share_title, 'share','width=650,height=450'+share_windowoptions);return false;"><img src="http://sp.reddit.com/reddithead4.gif" alt="logo"> Reddit</a>
+//-->
+
+    </div>
+	<!-- ::: End share ::: -->
+
+
+	<!-- ::: Begin more projects ::: -->
+    <div  id="div" class="sidecontainer">
+      <h4>More Projects by <a href="/users/Dolfus555">Dolfus555</a> </h4>
+	  <div id="moreProjContent">
+		<div id="ajax_pagination">
+				<ul class="projectlist">
+				<li> <a href="/projects/Dolfus555/254786">
+		<img src="/static/projects/Dolfus555/254786_sm.png" title="Chim Sugar Trail" alt="Chim Sugar Tr&amp;#0133;" width="90" height="68" />		</a><a href="/projects/Dolfus555/254786">Chim Sugar Tr&#0133;</a><br>
+		  242 views </li>
+				<li> <a href="/projects/Dolfus555/254691">
+		<img src="/static/projects/Dolfus555/254691_sm.png" title="Mouse Tracer" alt="Mouse Tracer" width="90" height="68" />		</a><a href="/projects/Dolfus555/254691">Mouse Tracer</a><br>
+		  242 views </li>
+				<li> <a href="/projects/Dolfus555/253476">
+		<img src="/static/projects/Dolfus555/253476_sm.png" title="Faster Slope Art" alt="Faster Slope &amp;#0133;" width="90" height="68" />		</a><a href="/projects/Dolfus555/253476">Faster Slope &#0133;</a><br>
+		  154 views </li>
+				<li> <a href="/projects/Dolfus555/252612">
+		<img src="/static/projects/Dolfus555/252612_sm.png" title="The Best Pacman Game on Scratch" alt="The Best Pacm&amp;#0133;" width="90" height="68" />		</a><a href="/projects/Dolfus555/252612">The Best Pacm&#0133;</a><br>
+		  287 views </li>
+				<li> <a href="/projects/Dolfus555/248700">
+		<img src="/static/projects/Dolfus555/248700_sm.png" title="3D Walking Stick Guy" alt="3D Walking St&amp;#0133;" width="90" height="68" />		</a><a href="/projects/Dolfus555/248700">3D Walking St&#0133;</a><br>
+		  405 views </li>
+			</ul>
+	  
+	<div class="project_pagination_container">
+		<div id='pagination' class='pagination'>
+<em>1</em> | <a href="/projects/moreprojects/Dolfus555/?page=2" id="link1831869959" onclick=" event.returnValue = false; return false;">2</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1831869959', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=2', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=3" id="link1613834730" onclick=" event.returnValue = false; return false;">3</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1613834730', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=3', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=4" id="link2107679679" onclick=" event.returnValue = false; return false;">4</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link2107679679', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=4', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=5" id="link1604350266" onclick=" event.returnValue = false; return false;">5</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1604350266', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=5', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=6" id="link1943659607" onclick=" event.returnValue = false; return false;">6</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1943659607', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=6', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=7" id="link660219055" onclick=" event.returnValue = false; return false;">7</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link660219055', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=7', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/Dolfus555/?page=8" id="link578606857" onclick=" event.returnValue = false; return false;">8</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link578606857', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=8', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | ... | <a href="/projects/moreprojects/Dolfus555/?page=16" id="link1544019346" onclick=" event.returnValue = false; return false;">16</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1544019346', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/Dolfus555/?page=16', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script></div>
+	</div>
+		</div>
+	  </div>
+    </div>
+	<!-- ::: End more projects ::: -->
+  </div>
+  <!-- ////// End main sidebar ////// -->
+
+
+<div id="footer" class="clearme">
+<a href="/privacy">Privacy Policy</a> | 
+
+<a href="/terms">Terms of Use</a> | 
+
+<a href="/contact/us">Contact Us</a> 
+
+</div>
+</div>
+
+<!-- ClickTale Bottom part -->
+<div id="ClickTaleDiv" style="display: none;"></div>
+<script src="/WRb.js" type="text/javascript"></script>
+<script type="text/javascript">
+if(typeof ClickTale=='function') ClickTale(22427,0.00012);
+</script>
+<!-- ClickTale end of Bottom part -->
+
+<!-- Start Quantcast tag -->
+<script type="text/javascript">
+_qoptions={
+qacct:"p-ceDf5rCr2q-1c"
+};
+</script>
+<script type="text/javascript" src="//secure.quantserve.com/quant.js"></script>
+<noscript>
+<img src="//secure.quantserve.com/pixel/p-ceDf5rCr2q-1c.gif" style="display: none;" border="0" height="1" width="1" alt="Quantcast"/>
+</noscript>
+<!-- End Quantcast tag -->
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-1470754-1");
+pageTracker._trackPageview();
+</script>
+</body>
+</html>

@@ -1,0 +1,333 @@
+21 sprites. Saved from project 1727984.
+
+==== Stage (4 scripts) ====
+when @greenFlag clicked
+switch backdrop to [background3 v]
+forever
+    play sound [c00L v] until done
+end
+
+when I receive [Play game v]
+switch backdrop to [background2 v]
+
+when I receive [Instructions v]
+switch backdrop to [background4 v]
+
+when I receive [Back v]
+switch backdrop to [background3 v]
+
+==== Epic Pink Ball (5 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+go to x: (-116) y: (-25)
+set [scrollx v] to [0]
+forever
+    set [x v] to ((x) * (0.9))
+    if <key [right arrow v] pressed?> then
+        change [x v] by ()
+        turn @turnRight (15) degrees::motion
+        change [scrollx v] by (-5.6)
+    end
+    if <key [left arrow v] pressed?> then
+        change [x v] by ()
+        turn @turnLeft (15) degrees::motion
+        change [scrollx v] by (5.6)
+    end
+    if <touching color [#636363]?> then
+        set [y v] to [1.2]
+        if <key [up arrow v] pressed?> then
+            change [y v] by (14)
+        end
+    end
+    change x by (x)
+    change y by (y)
+    change [y v] by (-1)
+    if on edge, bounce
+    if <touching color [#ff0000]?> then
+        go to x: (-116) y: (-25)
+        set [scrollx v] to [0]
+    end
+    if <touching color [#00ff52]?> then
+        broadcast [You win! v]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#393939]?> then
+        set [x v] to [1]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#292929]?> then
+        set [x v] to [-1]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#848484]?> then
+        set [y v] to [0]
+        set [y v] to [-3]
+    end
+end
+
+==== Back (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    go to [front v] layer
+end
+
+when I receive [You win! v]
+hide
+
+==== Front (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    go to [front v] layer
+end
+
+when I receive [You win! v]
+hide
+
+==== Terrain1 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (0.1)))
+end
+
+==== Terrain2 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (0.9)))
+end
+
+==== Terrain3 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (1.9)))
+end
+
+==== Terrain4 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (2.6)))
+end
+
+==== Terrain5 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (2.9)))
+end
+
+==== Terrain6 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (3.1)))
+end
+
+==== Terrain7 (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+broadcast [Flashing v]
+forever
+    set x to ((scrollx) + ((480) * (3.4)))
+end
+
+when I receive [Flashing v]
+forever
+    wait (2) seconds
+    hide
+    wait (1) seconds
+    show
+end
+
+==== Terrain8 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (3.9)))
+end
+
+==== Terrain9 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (4.7)))
+end
+
+==== Terrain10 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (5.5)))
+end
+
+==== Terrain11 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (6.5)))
+end
+
+==== Terrain12 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (7.5)))
+end
+
+==== Terrain13 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Play game v]
+show
+forever
+    set x to ((scrollx) + ((480) * (8.2)))
+end
+
+==== PINK (4 scripts) ====
+when @greenFlag clicked
+show
+
+when I receive [Play game v]
+hide
+
+when I receive [Instructions v]
+hide
+
+when I receive [Back v]
+show
+
+==== Play button (4 scripts) ====
+when @greenFlag clicked
+show
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Play game v]
+
+when I receive [Instructions v]
+hide
+
+when I receive [Back v]
+show
+
+==== Instructions (4 scripts) ====
+when @greenFlag clicked
+show
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Instructions v]
+
+when I receive [Back v]
+show
+
+when I receive [Play game v]
+hide
+
+==== Back button (3 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Instructions v]
+show
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Back v]
+
+==== Your Time! (3 scripts) ====
+when @greenFlag clicked
+set [Time v] to [0]
+hide variable [Time v]
+hide
+
+when I receive [Play game v]
+forever
+    wait (0.955) seconds
+    change [Time v] by (1)
+end
+
+when I receive [You win! v]
+show
+show variable [Time v]
+stop [all v]

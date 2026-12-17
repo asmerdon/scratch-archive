@@ -1,0 +1,121 @@
+5 sprites. Saved from project 1634988.
+
+==== Stage (3 scripts) ====
+when @greenFlag clicked
+
+when I receive [Start v]
+forever
+    switch backdrop to [background2 v]
+end
+
+when @greenFlag clicked
+switch backdrop to [background1 v]
+
+==== Crypto 137 (6 scripts) ====
+when @greenFlag clicked
+go to x: (-171) y: (-136)
+
+when @greenFlag clicked
+hide
+
+when I receive [Start v]
+show
+say [Darn it, I crashed my frickin' saucer again!] for (3.5) seconds
+broadcast [Time for Pox v]
+
+when I receive [Time for Crypto v]
+say [Yeah!] for (1) seconds
+broadcast [Time for Pox2 v]
+
+when I receive [Time for Crypto2 v]
+say [DARN IT!] for (1.5) seconds
+broadcast [Time for Pox3 v]
+
+when I receive [Time for Crypto3 v]
+say [You've got it!] for (1.5) seconds
+broadcast [Repair the Saucer v]
+go to x: (-171) y: (-150)
+forever
+    if <key [up arrow v] pressed?> then
+        point in direction ()
+        switch costume to [costume2 v]
+        move (2.5) steps
+        if on edge, bounce
+    else
+        point in direction (180)
+        move (5) steps
+        if on edge, bounce
+        switch costume to [costume1 v]
+    end
+    if <key [right arrow v] pressed?> then
+        point in direction (90)
+        move (5) steps
+        if on edge, bounce
+    end
+    if <key [left arrow v] pressed?> then
+        point in direction (-90)
+        move (5) steps
+        if on edge, bounce
+    end
+end
+
+==== start button (2 scripts) ====
+when @greenFlag clicked
+show
+forever
+    if <touching [mouse-pointer v]?> then
+        switch costume to [costume2 v]
+    else
+        switch costume to [costume1 v]
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Start v]
+
+==== DAH logo (2 scripts) ====
+when I receive [Start v]
+hide
+
+when @greenFlag clicked
+show
+
+==== UFO (5 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start v]
+show
+
+when I receive [Repair the Saucer v]
+show variable [Saucer's repair: v]
+forever
+    wait (0.2) seconds
+    change [Saucer's repair: v] by (1)
+end
+
+when @greenFlag clicked
+hide variable [Saucer's repair: v]
+
+when @greenFlag clicked
+set [Saucer's repair: v] to [0]
+
+==== Pox (5 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [Start v]
+show
+
+when I receive [Time for Pox v]
+say [Crypto,Crypto. Can you hear me?] for (3) seconds
+broadcast [Time for Crypto v]
+
+when I receive [Time for Pox2 v]
+say [Ok, good. I have track down you're saucer's computer and it seems that you are in Area 51, again. ] for (5) seconds
+broadcast [Time for Crypto2 v]
+
+when I receive [Time for Pox3 v]
+say [Defend the saucer while i try and repair it from the mothership.] for (3.5) seconds
+broadcast [Time for Crypto3 v]

@@ -1,0 +1,366 @@
+13 sprites. Saved from project 1851826.
+
+==== Stage (2 scripts) ====
+when @greenFlag clicked
+set [Level 1 v] to [0]
+switch backdrop to [background3 v]
+forever
+    play sound [Runaway v] until done
+end
+
+when I receive [Start the game. v]
+set [Level 1 v] to [0]
+switch backdrop to [background2 v]
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            repeat (10)
+                change [pixelate v] effect by (5)::looks
+            end
+            switch backdrop to [background4 v]
+            repeat (10)
+                change [pixelate v] effect by (-5)::looks
+            end
+        end
+    end
+end
+
+==== Z-809 (5 scripts) ====
+when @greenFlag clicked
+hide
+go to x: (-116) y: (-25)
+point in direction (90)
+set [scrollx v] to [0]
+set [Degrees v] to [0]
+set [Degrees2 v] to [0]
+forever
+    set [x v] to ((x) * (0.9))
+    if <<key [right arrow v] pressed?> and <<(Level 1) = [1]> or <(Level 1) \> [1]>>> then
+        change [scrollx v] by (-5.6)
+        change [Degrees v] by (0.2)
+    else
+        if <key [right arrow v] pressed?> then
+            change [x v] by (0.7)
+            change [scrollx v] by (-5.6)
+            change [Degrees v] by (0.2)
+        end
+    end
+    if <<key [left arrow v] pressed?> and <<(Level 1) = [1]> or <(Level 1) \> [1]>>> then
+        change [scrollx v] by (5.6)
+        change [Degrees v] by (-0.2)
+    else
+        if <key [left arrow v] pressed?> then
+            change [x v] by (-0.7)
+            change [scrollx v] by (5.6)
+            change [Degrees v] by (-0.2)
+        end
+    end
+    if <touching color [#636363]?> then
+        set [y v] to [1.2]
+        if <key [up arrow v] pressed?> then
+            change [y v] by (14)
+        end
+    end
+    change x by (x)
+    change y by (y)
+    turn @turnRight (Degrees) degrees::motion
+    turn @turnLeft (Degrees2) degrees::motion
+    if on edge, bounce
+    change [y v] by (-1)
+    go to [front v] layer
+    if <touching color [#ff0000]?> then
+        go to x: (-116) y: (-25)
+        set [scrollx v] to [0]
+        if <not <key [right arrow v] pressed?>> then
+            change [Degrees v] by (-1)
+        end
+        if <not <key [left arrow v] pressed?>> then
+            change [Degrees2 v] by (1)
+        end
+    end
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            repeat (20)
+                change [pixelate v] effect by (2)::looks
+            end
+            point in direction (90)
+            go to x: (-66) y: (-54)
+            set [Degrees v] to [0]
+            repeat (20)
+                change [pixelate v] effect by (-2)::looks
+            end
+            set [Degrees v] to [0]
+        end
+    end
+    if <touching [Back edge1 v]?> then
+        change x by (10)
+        change [scrollx v] by (-5.6)
+    end
+    if <touching [Front edge 1 v]?> then
+        change x by (-10)
+        change [scrollx v] by (5.6)
+    end
+    if <<touching [Elevator 1 v]?> and <(scrolly) \< [235]>> then
+        go to x: (([x position v] of [Elevator 1 v]::sensing) + (3)) y: (([y position v] of [Elevator 1 v]::sensing) + (-5))
+        point in direction (90)
+        broadcast [Level 2 v]
+        change [Degrees v] by ()
+        change [Degrees2 v] by ()
+        change [scrollx v] by ()
+        change [x v] by ()
+        change [y v] by ()
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#393939]?> then
+        set [x v] to [1]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#292929]?> then
+        set [x v] to [-1]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching color [#848484]?> then
+        set [y v] to [0]
+        set [y v] to [-3]
+    end
+end
+
+when I receive [Start the game. v]
+show
+
+==== Title (2 scripts) ====
+when @greenFlag clicked
+go to x: () y: (16)
+show
+
+when I receive [Start the game. v]
+hide
+
+==== Start (2 scripts) ====
+when @greenFlag clicked
+go to x: (-1) y: (-49)
+show
+set [Start v] to [0]
+go to [front v] layer
+set [ghost v] effect to (99)::looks
+wait (1) seconds
+repeat (50)
+    change [ghost v] effect by (-2)::looks
+end
+forever
+    if <touching [mouse-pointer v]?> then
+        set [ghost v] effect to (25)::looks
+    else
+        set [ghost v] effect to ()::looks
+    end
+end
+
+when this sprite clicked
+hide
+broadcast [Start the game. v]
+
+==== Government (3 scripts) ====
+when @greenFlag clicked
+go to x: (-2) y: (85)
+hide
+switch costume to [costume1 v]
+
+when I receive [Start the game. v]
+show
+go to [front v] layer
+forever
+    if <<key [space v] pressed?> and <(costume [number v]) = [7]>> then
+        repeat (35)
+            change [ghost v] effect by (9)::looks
+        end
+        hide
+        broadcast [Level 1 v]
+    else
+        if <key [space v] pressed?> then
+            repeat (35)
+                change [ghost v] effect by (9)::looks
+            end
+            next costume
+            repeat (35)
+                change [ghost v] effect by (-9)::looks
+            end
+        end
+    end
+end
+
+when I receive [Level 1 v]
+forever
+    if <key [space v] pressed?> then
+        change [Level 1 v] by (1)
+    end
+end
+
+==== Government 2 (1 scripts) ====
+when @greenFlag clicked
+go to x: (-2) y: (85)
+hide
+switch costume to [costume1 v]
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            repeat (10)
+                change [pixelate v] effect by (5)::looks
+            end
+            show
+            repeat (10)
+                change [pixelate v] effect by (-5)::looks
+            end
+        end
+    end
+    if <<key [space v] pressed?> and <(costume [number v]) = [2]>> then
+        wait (0.2) seconds
+        repeat (35)
+            change [ghost v] effect by (9)::looks
+        end
+        hide
+    else
+        if <<key [space v] pressed?> and <<(Level 1) = [1]> or <(Level 1) \> [1]>>> then
+            wait (0.2) seconds
+            repeat (35)
+                change [ghost v] effect by (9)::looks
+            end
+            next costume
+            repeat (35)
+                change [ghost v] effect by (-9)::looks
+            end
+        end
+    end
+end
+
+==== Sides (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    go to [front v] layer
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+end
+
+==== T-1 (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+    set x to ((scrollx) + ((480) * (-1)))
+end
+
+==== T0 (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            repeat (10)
+                change [pixelate v] effect by (5)::looks
+            end
+            show
+            repeat (10)
+                change [pixelate v] effect by (-5)::looks
+            end
+        end
+    end
+    set x to ((scrollx) + ((480) * ()))
+end
+
+==== T1 (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            repeat (10)
+                change [pixelate v] effect by (5)::looks
+            end
+            show
+            repeat (10)
+                change [pixelate v] effect by (-5)::looks
+            end
+        end
+    end
+    set x to ((scrollx) + ((480) * (1.5)))
+    set y to ((scrolly) + ((480) * (-0.24)))
+end
+
+==== Back edge1 (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+    set x to ((scrollx) + ((480) * (-1.5)))
+end
+
+==== Front edge 1 (1 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+    set x to ((scrollx) + ((480) * (2.12)))
+    set y to ((scrolly) + ((480) * (-0.1)))
+end
+
+==== Elevator 1 (1 scripts) ====
+when @greenFlag clicked
+switch costume to [costume1 v]
+hide
+set [scrolly v] to [0]
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+    set x to ((scrollx) + ((480) * (1.9300000000000002)))
+    if <touching [Z-809 v]?> then
+        change [scrolly v] by (5)
+    end
+    if <(scrolly) = [235]> then
+        broadcast [Level 2 v]
+        change [scrolly v] by (1)
+    end
+end
+
+==== Elevator doors 1 (2 scripts) ====
+when @greenFlag clicked
+switch costume to [costume1 v]
+hide
+forever
+    if <(Level 1) = [1]> then
+        if <key [space v] pressed?> then
+            show
+        end
+    end
+    set x to ((scrollx) + ((480) * (1.9300000000000002)))
+end
+
+when I receive [Level 2 v]
+switch costume to [costume4 v]
+go to x: (-58) y: (-25)

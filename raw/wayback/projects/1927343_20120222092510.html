@@ -1,0 +1,2325 @@
+ 
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html dir="ltr"><head>
+<meta name="google-site-verification" content="u33lYT_BSTmtVtHAe6kZgzxLgP5WtKTyfNy6svbv7jc" />
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="title" content="Scratch: Imagine, Program, Share"/>
+<meta  name="description" content="Scratch: a programming language for everyone. Create interactive stories, games, music and art - and share them online."/>
+<meta  name="author" content="Lifelong Kindergarten Group at the MIT Media Laboratory"/>
+<meta  name="keywords" content="programming, youth, children, kids, novices, visual programming, animated stories, video games, interactive art, sharing, online communities, user-generated content, media lab, mit, creativity, learning, education, llk, lifelong kindergarten, beginners, beginning, easy, learn, draw, fun, program, games, animation, educators, play, playful, digital expression, 21st century skills, participatory media, scratchr, social software, cscw, cscl "/>
+
+<title>Scratch 	| Project | Chobo</title>
+
+<link rel="stylesheet" type="text/css" href="/css/main.css" /><script type="text/javascript" src="/js/projects.js"></script><script type="text/javascript" src="/js/scriptaculous.js"></script>
+<!-- |||||| IE- only stylesheet in conditional comment ||||||| -->
+<!--[if IE]>
+<link href="/css/global_ie.css" rel="stylesheet" type="text/css">
+
+<![endif]-->
+<!--[if IE 6]>
+<link href="/css/ie6.css" rel="stylesheet" type="text/css">
+<script type="text/javascript" src="/js/ie_hacks.js"></script>
+<![endif]-->
+<script type="text/javascript">
+//<![CDATA[
+
+
+
+	var loveit_loading = false;
+	function checkLoading() {
+		if(!loveit_loading && checkLogin())	{
+			loveit_loading = true;
+			return true;
+		}
+		else {
+			return false;
+		}
+	}
+	
+	function confirmFlagging(){
+		if (checkLogin()) {
+			if(confirm("Do you want to report this project as not appropriate for the Scratch community?")) {
+				return true;
+			}
+		}
+		return false;
+	}
+			
+    function checkLogin() {
+        alert("You need an account to do this. Please login. It's totally worth it!");
+        return false;
+    }
+	
+    
+//]]>
+</script>
+</head>
+<!--init scratch player or flash player-->
+<body onload="initProjectbox(); initScratchPlayer();">
+	<div id="overlay">
+	</div>
+	<div id="errorbox">
+		<div id="error_notification"></div>	</div>
+<!-- |||||| Begin main container ||||||| -->
+<div id="container">
+
+
+<!-- |||||| Begin header ||||||| -->
+<!-- ClickTale Top part -->
+<script type="text/javascript">
+var WRInitTime=(new Date()).getTime();
+</script>
+<!-- ClickTale end of Top part -->
+
+
+<div id="header" class="clearme">
+    <div id="logo">
+         <h1><a href="/"></a></h1>
+      <h2>imagine &bull; program &bull; share</h2>
+    </div>
+<!-- |||||| Begin main menu ||||||| -->
+    <ul id="nav" class="clearme">
+	<li><a href="#main" class="hidden">Skip Navigation </a></li>
+
+
+<li style="float:right; margin-right:6px;">
+
+<script type="text/javascript" language="JavaScript"><!--
+function langm(d) {
+if(d.length < 1) { return; }
+if(document.getElementById(d).style.display == "none") { document.getElementById(d).style.display = "block"; }
+else { document.getElementById(d).style.display = "none"; }
+}
+--></script>
+
+
+<div id="langmenu">
+
+    <span onClick="javascript:langm('langbg')"><a class="drop">Language<img src="/img/drop-down.gif" height="11" width="11" align="top"/></a></span>
+
+</div>
+
+</li>
+	
+	 
+      <li >
+	  
+	  <a href=/>home</a>
+	  </li>
+      <li  id="active" ><a href="/channel/featured">projects</a></li>
+      <li ><a href="/galleries/">galleries</a></li>
+	 
+      <li ><a href="/redirect/support">support</a></li> 
+	 		<li ><a href="/forums">forums</a></li>
+	  	  <li ><a href="/redirect/about">about</a></li>
+      
+    </ul>
+<!-- ////// End main menu ////// -->
+
+<!-- ////// Continue language menu ////// -->
+            <div id="langbg" style="display:none;">
+            	<img src="/img/langtop.png" height="24" width="330" align="top"/>
+                <div style="width:330px; padding-left:16px; float:left; background: url(/img/lang-1px.png) repeat-y scroll 0pt 50%;">
+
+              
+<ul id='languages'><li><a href='/lang/afr'>Afrikaans</a><li><a href='/lang/ara'>العربية</a><li><a href='/lang/bul'>Bulgarian</a><li><a href='/lang/cat'>Catalan</a><li><a href='/lang/scr'>Croatian</a><li><a href='/lang/cze'>Czech</a><li><a href='/lang/dan'>Danish</a><li><a href='/lang/de-de'>Deutsch</a><li><a href='/lang/en-us'>English</a><li><a href='/lang/es-es'>Español</a><li><a href='/lang/eo'>Esperanto</a></ul><ul id='languages'><li><a href='/lang/est'>Estonian</a><li><a href='/lang/fao'>Faroese</a><li><a href='/lang/fin'>Finnish</a><li><a href='/lang/fr-fr'>Français</a><li><a href='/lang/glg'>Galecian</a><li><a href='/lang/gre'>Ελληνικά</a><li><a href='/lang/heb'>Hebrew</a><li><a href='/lang/hin'>Hindi</a><li><a href='/lang/hun'>Magyar</a><li><a href='/lang/ice'>Icelandic</a><li><a href='/lang/ind'>Indonesian</a></ul><ul id='languages'><li><a href='/lang/ita'>Italiano</a><li><a href='/lang/jpn'>日本語</a><li><a href='/lang/kor'>한국어</a><li><a href='/lang/lit'>Lithuanian</a><li><a href='/lang/mk-mk'>Macedonian</a><li><a href='/lang/may'>Malaysian</a><li><a href='/lang/mon'>Mongolian</a><li><a href='/lang/dut'>Nederlands</a><li><a href='/lang/nor'>Norsk</a><li><a href='/lang/per'>Persian</a><li><a href='/lang/pol'>Polski</a></ul><ul id='languages'><li><a href='/lang/pt'>Portuguese</a><li><a href='/lang/pt-br'>Português-Br</a><li><a href='/lang/rus'>Русский</a><li><a href='/lang/slo'>Slovak</a><li><a href='/lang/slv'>Slovenian</a><li><a href='/lang/swe'>Swedish</a><li><a href='/lang/tha'>Thai</a><li><a href='/lang/tur'>Türkçe</a><li><a href='/lang/ukr'>Ukrainian</a><li><a href='/lang/vie'>Vietnamese</a><li><a href='/lang/zh-cn'>简体中文</a></ul>                </div>
+                <img src="/img/langbottom.png" height="17" width="330" />
+            </div>
+<!-- ////// End language menu ////// -->			
+
+	
+     <div id="userbar"><a href="/login" onclick="showLogin(); return false;">Login</a> or <a href="/multiaccountwarn">Signup</a> for an account</div>
+	
+    <div id="searchbar">
+<!-- Google CSE Search Box Begins  -->
+<form action="/pages/results" id="cse-search-box">
+  <div>
+    <input type="hidden" name="cx" value="010101365770046705949:gg_q9cry0mq" />
+    <input type="hidden" name="cof" value="FORID:11" />
+    <input type="text" name="q" size="20" />
+    <input type="hidden" name="safe" value="active" />
+    <input type="submit" class="search" name="sa" value="search "/>
+  </div>
+</form>
+<!-- Google CSE Search Box Ends -->
+</div>
+	
+<div style="float:left;">
+<div id="logincontainer" style="display:none;">
+
+	<form  name="logs" action="/login" method="POST" accept-charset="UTF-8">
+	username:<input id="UserInput" type="text" name="User" value="" size="12">
+	password:<input type="password" name="Pass" value="" size="12">
+	<input type="hidden" name="Hmph" value="09cd451048f10b539ea81170bd6d91df541a6a02">
+	<input type="hidden" name="refer" value="/projects/eRKSToCK/1927343">
+	<input type="submit" class="button" value="log in"> &nbsp;&nbsp;<a href="/password_recovery">Did you forget?</a>
+	</form>
+   
+	</div>
+	</div>
+	
+
+</div>
+<!-- ////// End header ////// -->
+
+
+
+  <!-- |||||| Begin content area ||||||| -->
+  <div id="main">
+    <!-- ::: Begin project ::: -->
+    <div class="container">
+	
+	
+      <h2 id="project_title">Chobo </h2>
+				<div id="projectwrapper">
+					<!--Play with Java Player -->
+			<div id="projectload" style="display:block;" align="center">
+				<applet id="ProjectApplet" style="display:block" code="ScratchApplet" codebase="/static/misc/" archive="ScratchApplet.jar" height="387" width="482"><param name="project" value="../../static/projects/eRKSToCK/1927343.sb?version=1"><param name="java_arguments" value="-Xmx128m"><h3><a href="http://www.java.com/getjava/">Install Java</a> to view this project right on your browser!<a href="/projects/eRKSToCK/1927343/downloadsb"><img src="/static/projects/eRKSToCK/1927343_med.png"></a></h3></applet>
+			</div>
+					</div>
+    </div>
+    <!-- ::: End project ::: -->
+
+    <!-- ::: Begin info ::: -->
+    <div id="projectinfo" style="vertical-align: top">
+<!--
+<rdf:RDF xmlns="http://web.resource.org/cc/" xmlns:dc="http://purl.org/dc/elements/1.1/"xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+	<Work rdf:about="">
+		<dc:title>Chobo</dc:title>
+		<dc:date>2011-07-17 09:22:27</dc:date>
+		<dc:description>this is a small highscore game that i've been workin on, your goal is to kill the red thingys and the cars. you will die if you touch the ball or the drill below the red things.
+
+when I made this I wanted to make a game that looked slightly professional
+
+use arrows to move
+
+enjoy! :D
+
+credit to stickyninja and Alliance for the sounds and music</dc:description>
+		<dc:creator><Agent><dc:title>eRKSToCK</dc:title></Agent></dc:creator>
+		<dc:rights><Agent><dc:title>eRKSToCK</dc:title></Agent></dc:rights>
+		<dc:type rdf:resource="http://purl.org/dc/dcmitype/InteractiveResource" />
+		<license rdf:resource="http://creativecommons.org/licenses/by-sa/2.0/" />
+	</Work>
+	<License rdf:about="http://creativecommons.org/licenses/by-sa/2.0/">
+		<permits rdf:resource="http://web.resource.org/cc/Reproduction" />
+		<permits rdf:resource="http://web.resource.org/cc/Distribution" />
+		<requires rdf:resource="http://web.resource.org/cc/Notice" />
+		<requires rdf:resource="http://web.resource.org/cc/Attribution" />
+		<permits rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+		<requires rdf:resource="http://web.resource.org/cc/ShareAlike" />
+	</License>
+</rdf:RDF>
+-->
+
+<div id="creation">
+	<div id="whowhen">
+	<img src="/static/icons/buddy/772749_sm.png?t=" alt="user_icon" width="28" height="28" />	
+	<a href="/users/eRKSToCK">eRKSToCK</a> 	
+	shared it 7 months, 1 week ago<br />
+	
+		</div>
+
+	<!-- ::: Begin license ::: -->
+	<div id="licenseDiv">
+    <a href="http://creativecommons.org/licenses/by-sa/2.0/">
+	<img src="/img/cc_icon_attribution_small.gif" alt="Attribution" title="Attribution" />	<img src="/img/cc_icon_sharealike_small.gif" alt="Share Alike" title="Share Alike" />	</a>
+	<a href="/pages/license">Some rights reserved</a>
+    </div>
+	<!-- ::: End license ::: -->
+</div>
+
+<div id="pactivity">
+	  <!-- ::: Begin viewers, lovers, taggers and favoriters ::: -->
+	  <h5>2397 views, <a href='/projects/eRKSToCK/1927343/taggers'><span id='taggers-count'>31 taggers</span></a>, <span id='lovers-count'>288</span> people love it, <a href='/projects/eRKSToCK/1927343/mods'>15 remixes</a>  by 13 people, 443 downloads, in <a href='/projects/eRKSToCK/1927343/gallerylist'>33 galleries</a></h5><h6></h6></div>
+<!-- ::: End lovers, taggers and favoriters ::: -->
+	  
+<div id='pactions'>
+    <div class="project_commands">
+        <!-- ::: Begin loveit ::: -->
+        <div id="loveitDiv" class="loveit">
+<h5 id="lovelink" class="love">
+<a href="#" id="loveitLink" onclick=" event.returnValue = false; return false;" onmouseover="changeLoveItImage1(true);" onmouseout="changeLoveItImage1(false);">Love it?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('loveitLink', 'click', function(event) { if (checkLoading()) { new Ajax.Updater('loveitDiv','/projects/eRKSToCK/1927343/loveit', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {changeLoversCount(true);}, requestHeaders:['X-Update', 'loveitDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+        <!-- ::: End loveit ::: -->
+
+        <!-- ::: Begin favorite ::: -->
+        <div id="favoriteDiv" class="favoriteit">
+<h5><a href="#" id="link1607612159" onclick=" event.returnValue = false; return false;">Add to my favorites?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1607612159', 'click', function(event) { if (checkLogin()) { new Ajax.Updater('favoriteDiv','/projects/eRKSToCK/1927343/favorite', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'favoriteDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+        <!-- ::: End favorite ::: -->
+
+        <!--- ::: Flag it ::: -->
+                    <div id="flagDiv" class="flag">
+<h5><a href="#" id="link1125577141" onclick=" event.returnValue = false; return false;" style="color:#aaa">Flag as inappropriate?</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1125577141', 'click', function(event) { if (checkLogin()) { new Ajax.Updater('flagDiv','/projects/eRKSToCK/1927343/flag', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'flagDiv']}); } }, false);
+//]]>
+</script></h5>
+
+</div>
+                <!-- ::: Flag it::: -->
+    </div>
+    
+        
+    <div id="gallerylistDiv">
+
+    </div>
+</div>
+
+<div id="gallerybox">
+<div id="gallery_connect"></div></div>
+
+
+
+</div>
+<!-- ::: End info ::: -->
+
+
+<!-- ::: Begin comments ::: -->
+<div id="comments" class="container">
+  <h3>Comments</h3>
+   <h5>You need to be logged in to post comments</h5>       <h4>Add a Comment </h4>
+        <form id="pcomment" action="/projects/eRKSToCK/1927343/comment" method="post">
+
+        <p><textarea id='pcomment_textarea' name="pcomment_textarea" cols="55" rows="3"></textarea>
+        <div id="counter-pcomment_textarea"></div></p>
+        <div class="submit"><input type="submit" id="pcomment_submit" class="button" url="/projects/eRKSToCK/1927343/comment" value="Add" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("pcomment_submit", 'click', function(event) { if ((checkAll('pcomment_textarea', 0, 0))) { new Ajax.Updater('ajax_pagination_secondary','/projects/eRKSToCK/1927343/comment', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {document.getElementById('pcomment_textarea').value = ''; document.getElementById('pcomment_submit').disabled = false;}, onLoading:function(request) {document.getElementById('pcomment_submit').disabled = true;}, insertion:Insertion.Top, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'ajax_pagination_secondary']}); } }, false);
+//]]>
+</script>    </form>
+      <div style="height:9px;">&nbsp</div>
+    <div id="ajax_pagination_secondary">
+    <div id="project_comment_list">
+ <div class="comment" id="9944339">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/806486_sm.png?t=2011-07-21+17%3A08%3A13" alt="Eterpay" width="28" height="28" />       
+	   <a href="/users/Eterpay">Eterpay</a> 	   
+        1 day, 11 hours ago    </h5>
+
+    <p>
+        82!!!!!!!! WOOT!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9944339">
+             </div>
+</div>
+ <div class="comment" id="9944235">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/806486_sm.png?t=2011-07-21+17%3A08%3A13" alt="Eterpay" width="28" height="28" />       
+	   <a href="/users/Eterpay">Eterpay</a> 	   
+        1 day, 11 hours ago    </h5>
+
+    <p>
+        64 WOOT!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9944235">
+             </div>
+</div>
+ <div class="comment" id="9944136">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/806486_sm.png?t=2011-07-21+17%3A08%3A13" alt="Eterpay" width="28" height="28" />       
+	   <a href="/users/Eterpay">Eterpay</a> 	   
+        1 day, 11 hours ago    </h5>
+
+    <p>
+        36 =D        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9944136">
+             </div>
+</div>
+ <div class="comment" id="9924811">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/630673_sm.png?t=2012-02-10+17%3A44%3A57" alt="hoboejoe" width="28" height="28" />       
+	   <a href="/users/hoboejoe">hoboejoe</a> 	   
+        3 days, 16 hours ago    </h5>
+
+    <p>
+        29        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9924811">
+             </div>
+</div>
+ <div class="comment" id="9922972">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1042651_sm.png?t=2012-02-20+05%3A28%3A10" alt="EpicScratchMan" width="28" height="28" />       
+	   <a href="/users/EpicScratchMan">EpicScratchMan</a> 	   
+        3 days, 20 hours ago    </h5>
+
+    <p>
+        37 lol got fever        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9922972">
+             </div>
+</div>
+ <div class="comment" id="9913914">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1018681_sm.png?t=2012-01-04+18%3A11%3A21" alt="banana47" width="28" height="28" />       
+	   <a href="/users/banana47">banana47</a> 	   
+        5 days, 6 hours ago    </h5>
+
+    <p>
+        65        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9913914">
+             </div>
+</div>
+ <div class="comment" id="9896179">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1186046_sm.png?t=2012-02-19+08%3A36%3A11" alt="NYPrehistory" width="28" height="28" />       
+	   <a href="/users/NYPrehistory">NYPrehistory</a> 	   
+        1 week ago    </h5>
+
+    <p>
+        33        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9896179">
+             </div>
+</div>
+ <div class="comment" id="9863109">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1187341_sm.png?t=2012-02-10+07%3A10%3A00" alt="jabbaba" width="28" height="28" />       
+	   <a href="/users/jabbaba">jabbaba</a> 	   
+        1 week, 4 days ago    </h5>
+
+    <p>
+        20 
+I am not too good.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9863109">
+             </div>
+</div>
+ <div class="comment" id="9851259">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1107597_sm.png?t=2012-02-16+06%3A51%3A11" alt="WinthropScratch" width="28" height="28" />       
+	   <a href="/users/WinthropScratch">WinthropScratch</a> 	   
+        1 week, 6 days ago    </h5>
+
+    <p>
+        this is awsome        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9851259">
+             </div>
+</div>
+ <div class="comment" id="9848712">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1132083_sm.png?t=2012-02-18+06%3A40%3A26" alt="WO997" width="28" height="28" />       
+	   <a href="/users/WO997">WO997</a> 	   
+        1 week, 6 days ago    </h5>
+
+    <p>
+        how much time you did?        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9848712">
+             </div>
+</div>
+ <div class="comment" id="9832628">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1141784_sm.png?t=2012-01-21+16%3A28%3A40" alt="Vproductions" width="28" height="28" />       
+	   <a href="/users/Vproductions">Vproductions</a> 	   
+        2 weeks, 2 days ago    </h5>
+
+    <p>
+        13 i really think this is cool. im going to look at your other stuff.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9832628">
+             </div>
+</div>
+ <div class="comment" id="9825081">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1158918_sm.png?t=2012-01-24+17%3A36%3A24" alt="zombiewizard81" width="28" height="28" />       
+	   <a href="/users/zombiewizard81">zombiewizard81</a> 	   
+        2 weeks, 3 days ago    </h5>
+
+    <p>
+        4 I SUCK        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9825081">
+             </div>
+</div>
+ <div class="comment" id="9774574">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/630673_sm.png?t=2012-02-10+17%3A44%3A57" alt="hoboejoe" width="28" height="28" />       
+	   <a href="/users/hoboejoe">hoboejoe</a> 	   
+        3 weeks, 2 days ago    </h5>
+
+    <p>
+        30        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9774574">
+             </div>
+</div>
+ <div class="comment" id="9706332">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/962467_sm.png?t=2012-01-25+19%3A21%3A11" alt="spyker" width="28" height="28" />       
+	   <a href="/users/spyker">spyker</a> 	   
+        1 month ago    </h5>
+
+    <p>
+        Who needs turbo mode? This is fast!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9706332">
+             </div>
+</div>
+ <div class="comment" id="9702213">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/487159_sm.png?t=2012-02-14+20%3A03%3A56" alt="JSJrocks" width="28" height="28" />       
+	   <a href="/users/JSJrocks">JSJrocks</a> 	   
+        1 month ago    </h5>
+
+    <p>
+        67        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9702213">
+             </div>
+</div>
+ <div class="comment" id="9699996">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/92124_sm.png?t=2012-02-14+08%3A22%3A33" alt="bendad" width="28" height="28" />       
+	   <a href="/users/bendad">bendad</a> 	   
+        1 month ago    </h5>
+
+    <p>
+        82!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9699996">
+             </div>
+</div>
+ <div class="comment" id="9674701">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/741648_sm.png?t=2012-01-29+11%3A49%3A43" alt="skwiek" width="28" height="28" />       
+	   <a href="/users/skwiek">skwiek</a> 	   
+        1 month ago    </h5>
+
+    <p>
+        1000'st comment, wow !
+By the way, this game is still epic !        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9674701">
+                    
+<div class="comment_1" id="9690886">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        1 month ago    </h5>
+
+    <p>
+            ill see :) if i make one im uploading it.        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9690886">
+     </div>
+</div>
+<div class="comment_1" id="9690883">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        1 month ago    </h5>
+
+    <p>
+            maybe...        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9690883">
+     </div>
+</div>
+<div class="comment_1" id="9690399">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        1 month ago    </h5>
+
+    <p>
+            i think so.... hm..... it isnt rly 3d gameplay......
+i dunno i might make one        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_9690399" class="visible_element">(<a href="#" id="view_hide_link_9690399" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_9690399', 'click', function(event) { new Ajax.Updater('reply_list_9690399','/projects/display_replies/9690399/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(9690399);}, requestHeaders:['X-Update', 'reply_list_9690399']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_9690399">
+     </div>
+</div>
+<div class="comment_1" id="9683703">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        1 month ago    </h5>
+
+    <p>
+            thank you :)        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_9683703" class="visible_element">(<a href="#" id="view_hide_link_9683703" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_9683703', 'click', function(event) { new Ajax.Updater('reply_list_9683703','/projects/display_replies/9683703/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(9683703);}, requestHeaders:['X-Update', 'reply_list_9683703']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_9683703">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="9665789">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1031828_sm.png?t=2012-01-04+10%3A43%3A20" alt="EricIvan" width="28" height="28" />       
+	   <a href="/users/EricIvan">EricIvan</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        <a href="http://scratch.mit.edu/galleries/view/149468">(link to gallery)</a> (See gallery notes) Your LL is 13!.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9665789">
+             </div>
+</div>
+ <div class="comment" id="9665756">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1031828_sm.png?t=2012-01-04+10%3A43%3A20" alt="EricIvan" width="28" height="28" />       
+	   <a href="/users/EricIvan">EricIvan</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        55!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9665756">
+             </div>
+</div>
+ <div class="comment" id="9653614">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/970886_sm.png?t=2012-01-20+06%3A59%3A24" alt="Pelzclif" width="28" height="28" />       
+	   <a href="/users/Pelzclif">Pelzclif</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        17... I STINK AT THIS!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9653614">
+             </div>
+</div>
+ <div class="comment" id="9650358">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/741439_sm.png?t=2011-12-07+20%3A48%3A25" alt="noobydoobydoo" width="28" height="28" />       
+	   <a href="/users/noobydoobydoo">noobydoobydoo</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        One of my friends got a score of 242.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9650358">
+                    
+<div class="comment_1" id="9650402">
+    
+	<h5>
+        <img src="/static/icons/buddy/741439_sm.png?t=2011-12-07+20%3A48%3A25" alt="noobydoobydoo" width="28" height="28" />		<a href="/users/noobydoobydoo">noobydoobydoo</a> 	
+        1 month, 1 week ago    </h5>
+
+    <p>
+            Never mind. 282        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9650402">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="9642092">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/741439_sm.png?t=2011-12-07+20%3A48%3A25" alt="noobydoobydoo" width="28" height="28" />       
+	   <a href="/users/noobydoobydoo">noobydoobydoo</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        BEST GAME EVER!!!!! High score 140!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9642092">
+             </div>
+</div>
+ <div class="comment" id="9640552">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1085543_sm.png?t=2012-02-17+10%3A27%3A38" alt="Zilla97" width="28" height="28" />       
+	   <a href="/users/Zilla97">Zilla97</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        whaT THE HECK AM I SUPPOSED TO DO        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9640552">
+             </div>
+</div>
+ <div class="comment" id="9631475">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1136164_sm.png?t=2012-01-10+15%3A54%3A23" alt="tommy007" width="28" height="28" />       
+	   <a href="/users/tommy007">tommy007</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        Epic!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9631475">
+             </div>
+</div>
+ <div class="comment" id="9626036">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1134432_sm.png?t=2012-02-17+14%3A18%3A59" alt="coco0405" width="28" height="28" />       
+	   <a href="/users/coco0405">coco0405</a> 	   
+        1 month, 1 week ago    </h5>
+
+    <p>
+        awsome can u teach me how to do that        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9626036">
+             </div>
+</div>
+ <div class="comment" id="9620143">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/808191_sm.png?t=2012-01-14+13%3A36%3A27" alt="emmajill3000" width="28" height="28" />       
+	   <a href="/users/emmajill3000">emmajill3000</a> 	   
+        1 month, 2 weeks ago    </h5>
+
+    <p>
+        41, cool game!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9620143">
+             </div>
+</div>
+ <div class="comment" id="9620128">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/808191_sm.png?t=2012-01-14+13%3A36%3A27" alt="emmajill3000" width="28" height="28" />       
+	   <a href="/users/emmajill3000">emmajill3000</a> 	   
+        1 month, 2 weeks ago    </h5>
+
+    <p>
+        COOL GAME!!!!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9620128">
+             </div>
+</div>
+ <div class="comment" id="9620122">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/808191_sm.png?t=2012-01-14+13%3A36%3A27" alt="emmajill3000" width="28" height="28" />       
+	   <a href="/users/emmajill3000">emmajill3000</a> 	   
+        1 month, 2 weeks ago    </h5>
+
+    <p>
+        41 :|        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9620122">
+             </div>
+</div>
+ <div class="comment" id="9546006">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1107098_sm.png?t=2011-12-16+05%3A33%3A22" alt="namsan" width="28" height="28" />       
+	   <a href="/users/namsan">namsan</a> 	   
+        1 month, 3 weeks ago    </h5>
+
+    <p>
+        is it me or is this kinda slow ????        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9546006">
+                    
+<div class="comment_1" id="9605915">
+    
+	<h5>
+        <img src="/static/icons/buddy/423364_sm.png?t=2012-02-06+11%3A37%3A50" alt="NeilWest" width="28" height="28" />		<a href="/users/NeilWest">NeilWest</a> 	
+        1 month, 2 weeks ago    </h5>
+
+    <p>
+            Try flash.        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9605915">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="9484845">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/782569_sm.png?t=2012-01-25+00%3A30%3A27" alt="Luxturna" width="28" height="28" />       
+	   <a href="/users/Luxturna">Luxturna</a> 	   
+        2 months ago    </h5>
+
+    <p>
+        273 loveits? WOW! now 274...        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9484845">
+             </div>
+</div>
+ <div class="comment" id="9386824">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/743241_sm.png?t=2012-02-09+08%3A11%3A15" alt="moodyplug" width="28" height="28" />       
+	   <a href="/users/moodyplug">moodyplug</a> 	   
+        2 months, 2 weeks ago    </h5>
+
+    <p>
+        <img src="http://scratch.mit.edu/img/pages/credits/cat-face-bullet.gif" alt="Meow!">        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9386824">
+             </div>
+</div>
+ <div class="comment" id="9372636">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1092990_sm.png?t=2011-12-14+09%3A40%3A50" alt="rgibbons131" width="28" height="28" />       
+	   <a href="/users/rgibbons131">rgibbons131</a> 	   
+        2 months, 2 weeks ago    </h5>
+
+    <p>
+        70        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9372636">
+             </div>
+</div>
+ <div class="comment" id="9361070">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/710011_sm.png?t=2011-09-28+22%3A36%3A10" alt="bobworldlego" width="28" height="28" />       
+	   <a href="/users/bobworldlego">bobworldlego</a> 	   
+        2 months, 2 weeks ago    </h5>
+
+    <p>
+        127
+WOOOT!!!!!!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9361070">
+             </div>
+</div>
+ <div class="comment" id="9360841">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/1088211_sm.png?t=2011-12-09+12%3A17%3A44" alt="polarmonkey" width="28" height="28" />       
+	   <a href="/users/polarmonkey">polarmonkey</a> 	   
+        2 months, 2 weeks ago    </h5>
+
+    <p>
+        imagine • program • share        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9360841">
+             </div>
+</div>
+ <div class="comment" id="9338656">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/955701_sm.png?t=2012-02-10+15%3A46%3A19" alt="NeonTyphlosionJr" width="28" height="28" />       
+	   <a href="/users/NeonTyphlosionJr">NeonTyphlosio</a>&#0133; 	   
+        2 months, 2 weeks ago    </h5>
+
+    <p>
+        2099TH VIEW! EPICSAUCE IS NOT EPIC ENOUGH TO DESCRIBE THIS EPIC GAME!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9338656">
+             </div>
+</div>
+ <div class="comment" id="9324017">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/134660_sm.png?t=2012-01-28+09%3A43%3A13" alt="racso" width="28" height="28" />       
+	   <a href="/users/racso">racso</a> 	   
+        2 months, 3 weeks ago    </h5>
+
+    <p>
+        Amazing scripting!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9324017">
+             </div>
+</div>
+ <div class="comment" id="9269295">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/763725_sm.png?t=2011-11-09+19%3A23%3A12" alt="masonmario2" width="28" height="28" />       
+	   <a href="/users/masonmario2">masonmario2</a> 	   
+        2 months, 4 weeks ago    </h5>
+
+    <p>
+        27        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9269295">
+             </div>
+</div>
+ <div class="comment" id="9198324">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/982365_sm.png?t=2012-01-11+09%3A23%3A53" alt="aaron9" width="28" height="28" />       
+	   <a href="/users/aaron9">aaron9</a> 	   
+        3 months, 1 week ago    </h5>
+
+    <p>
+        54        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9198324">
+             </div>
+</div>
+ <div class="comment" id="9186701">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/781978_sm.png?t=2011-12-17+13%3A13%3A11" alt="Legofan11" width="28" height="28" />       
+	   <a href="/users/Legofan11">Legofan11</a> 	   
+        3 months, 1 week ago    </h5>
+
+    <p>
+        33 :(        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9186701">
+             </div>
+</div>
+ <div class="comment" id="9087374">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/916126_sm.png?t=2011-11-21+15%3A36%3A00" alt="knexman" width="28" height="28" />       
+	   <a href="/users/knexman">knexman</a> 	   
+        3 months, 3 weeks ago    </h5>
+
+    <p>
+        WOW I just got a score of 119!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9087374">
+                    
+<div class="comment_1" id="9437860">
+    
+	<h5>
+        <img src="/static/icons/buddy/720135_sm.png?t=2012-01-28+18%3A55%3A36" alt="chanmanpartyman" width="28" height="28" />		<a href="/users/chanmanpartyman">chanmanpartyman</a> 	
+        2 months, 1 week ago    </h5>
+
+    <p>
+            Thanks :)        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9437860">
+     </div>
+</div>
+<div class="comment_1" id="9437660">
+    
+	<h5>
+        <img src="/static/icons/buddy/720135_sm.png?t=2012-01-28+18%3A55%3A36" alt="chanmanpartyman" width="28" height="28" />		<a href="/users/chanmanpartyman">chanmanpartyman</a> 	
+        2 months, 1 week ago    </h5>
+
+    <p>
+            I was just jokin' that is what the &quot;:P&quot; was for :)        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_9437660" class="visible_element">(<a href="#" id="view_hide_link_9437660" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_9437660', 'click', function(event) { new Ajax.Updater('reply_list_9437660','/projects/display_replies/9437660/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(9437660);}, requestHeaders:['X-Update', 'reply_list_9437660']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_9437660">
+     </div>
+</div>
+<div class="comment_1" id="9436352">
+    
+	<h5>
+        <img src="/static/icons/buddy/720135_sm.png?t=2012-01-28+18%3A55%3A36" alt="chanmanpartyman" width="28" height="28" />		<a href="/users/chanmanpartyman">chanmanpartyman</a> 	
+        2 months, 1 week ago    </h5>
+
+    <p>
+            LIAR!!! :P        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_9436352" class="visible_element">(<a href="#" id="view_hide_link_9436352" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_9436352', 'click', function(event) { new Ajax.Updater('reply_list_9436352','/projects/display_replies/9436352/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(9436352);}, requestHeaders:['X-Update', 'reply_list_9436352']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_9436352">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="9062947">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/726767_sm.png?t=2012-01-18+11%3A04%3A33" alt="minimonster" width="28" height="28" />       
+	   <a href="/users/minimonster">minimonster</a> 	   
+        3 months, 3 weeks ago    </h5>
+
+    <p>
+        28        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9062947">
+             </div>
+</div>
+ <div class="comment" id="9023284">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/916126_sm.png?t=2011-11-21+15%3A36%3A00" alt="knexman" width="28" height="28" />       
+	   <a href="/users/knexman">knexman</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        Woah, I got a combo of 6!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! I love using !        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9023284">
+             </div>
+</div>
+ <div class="comment" id="9012008">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />       
+	   <a href="/users/eRKSToCK">eRKSToCK</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        the 2011 viewer &gt;:D        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9012008">
+             </div>
+</div>
+ <div class="comment" id="9010910">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/916126_sm.png?t=2011-11-21+15%3A36%3A00" alt="knexman" width="28" height="28" />       
+	   <a href="/users/knexman">knexman</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        2010 Views!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9010910">
+             </div>
+</div>
+ <div class="comment" id="9006690">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/945326_sm.png?t=2011-09-11+08%3A45%3A13" alt="pika254" width="28" height="28" />       
+	   <a href="/users/pika254">pika254</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        87! took for ever got like five fevers!(on the game)        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9006690">
+                    
+<div class="comment_1" id="9010896">
+    
+	<h5>
+        <img src="/static/icons/buddy/916126_sm.png?t=2011-11-21+15%3A36%3A00" alt="knexman" width="28" height="28" />		<a href="/users/knexman">knexman</a> 	
+        4 months ago    </h5>
+
+    <p>
+            Yeah, that would be bad if you were so mad at the game that you got five fevers and finally after you were sick you got a really good highscore. lol        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_9010896" class="visible_element">(<a href="#" id="view_hide_link_9010896" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_9010896', 'click', function(event) { new Ajax.Updater('reply_list_9010896','/projects/display_replies/9010896/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(9010896);}, requestHeaders:['X-Update', 'reply_list_9010896']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_9010896">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="9006644">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/945326_sm.png?t=2011-09-11+08%3A45%3A13" alt="pika254" width="28" height="28" />       
+	   <a href="/users/pika254">pika254</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        41        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_9006644">
+             </div>
+</div>
+ <div class="comment" id="8996314">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/776354_sm.png?t=2011-11-04+17%3A00%3A03" alt="coinman" width="28" height="28" />       
+	   <a href="/users/coinman">coinman</a> 	   
+        4 months ago    </h5>
+
+    <p>
+        2000th view!!!!!!!!!!!!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8996314">
+             </div>
+</div>
+ <div class="comment" id="8988175">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/466140_sm.png?t=2012-02-12+15%3A30%3A42" alt="staw160" width="28" height="28" />       
+	   <a href="/users/staw160">staw160</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        64        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8988175">
+             </div>
+</div>
+ <div class="comment" id="8987104">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/581617_sm.png?t=2011-07-11+19%3A09%3A17" alt="biolegend" width="28" height="28" />       
+	   <a href="/users/biolegend">biolegend</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        74!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8987104">
+             </div>
+</div>
+ <div class="comment" id="8984169">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/460819_sm.png?t=2011-09-24+12%3A50%3A40" alt="gggamer" width="28" height="28" />       
+	   <a href="/users/gggamer">gggamer</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        45!!!        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8984169">
+             </div>
+</div>
+ <div class="comment" id="8978179">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/383715_sm.png?t=2011-03-17+19%3A57%3A56" alt="goalkeepery" width="28" height="28" />       
+	   <a href="/users/goalkeepery">goalkeepery</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        Do you make the graphics to your games yourself? they are so amazing.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8978179">
+             </div>
+</div>
+ <div class="comment" id="8978130">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/383715_sm.png?t=2011-03-17+19%3A57%3A56" alt="goalkeepery" width="28" height="28" />       
+	   <a href="/users/goalkeepery">goalkeepery</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        You are the best game maker on scratch.        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8978130">
+             </div>
+</div>
+ <div class="comment" id="8973353">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/855762_sm.png?t=2011-07-10+11%3A25%3A50" alt="ianrocks" width="28" height="28" />       
+	   <a href="/users/ianrocks">ianrocks</a> 	   
+        4 months, 1 week ago    </h5>
+
+    <p>
+        56        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8973353">
+             </div>
+</div>
+ <div class="comment" id="8944257">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/916961_sm.png?t=2012-02-02+21%3A52%3A38" alt="Super_Creator" width="28" height="28" />       
+	   <a href="/users/Super_Creator">Super_Creator</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        17 is my highest score so fAR        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8944257">
+                    
+<div class="comment_1" id="8944284">
+    
+	<h5>
+        <img src="/static/icons/buddy/916961_sm.png?t=2012-02-02+21%3A52%3A38" alt="Super_Creator" width="28" height="28" />		<a href="/users/Super_Creator">Super_Creator</a> 	
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+            nevermind I just got 26        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_8944284" class="visible_element">(<a href="#" id="view_hide_link_8944284" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_8944284', 'click', function(event) { new Ajax.Updater('reply_list_8944284','/projects/display_replies/8944284/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(8944284);}, requestHeaders:['X-Update', 'reply_list_8944284']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_8944284">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="8942850">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/884028_sm.png?t=2011-07-14+18%3A04%3A00" alt="aidenpons" width="28" height="28" />       
+	   <a href="/users/aidenpons">aidenpons</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        36 without the arrow keys...thats my highest score        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8942850">
+             </div>
+</div>
+ <div class="comment" id="8938105">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/748602_sm.png?t=2011-12-10+14%3A58%3A41" alt="cfuller" width="28" height="28" />       
+	   <a href="/users/cfuller">cfuller</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        hey eRKSToCK i have a couple questions for u- 1) do you make professional games, like.. for phones and stuff?? 2) what's minecraft? Everyones doing it, and i kinda think itz interesting... but i don't know what it is :/        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8938105">
+                    
+<div class="comment_1" id="9006695">
+    
+	<h5>
+        <img src="/static/icons/buddy/945326_sm.png?t=2011-09-11+08%3A45%3A13" alt="pika254" width="28" height="28" />		<a href="/users/pika254">pika254</a> 	
+        4 months ago    </h5>
+
+    <p>
+            minecraft  is the best game ever!        </p>
+
+    <span class="flag_comment">
+        </span>
+    
+        <div class="comment_reply_main" id="reply_list_9006695">
+     </div>
+</div>
+<div class="comment_1" id="8947444">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        4 months, 1 week ago    </h5>
+
+    <p>
+            1 nope :( 2 it an awesome game where you can build stuff in 3d :D here's the website http://www.minecraft.net/ you should really check it out search on youtube or something ;)        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_8947444" class="visible_element">(<a href="#" id="view_hide_link_8947444" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_8947444', 'click', function(event) { new Ajax.Updater('reply_list_8947444','/projects/display_replies/8947444/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(8947444);}, requestHeaders:['X-Update', 'reply_list_8947444']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_8947444">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="8931276">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/896744_sm.png?t=2011-09-11+12%3A58%3A13" alt="ethanmcnugget" width="28" height="28" />       
+	   <a href="/users/ethanmcnugget">ethanmcnugget</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        how        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8931276">
+             </div>
+</div>
+ <div class="comment" id="8924671">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/991930_sm.png?t=2011-10-08+13%3A19%3A27" alt="matt6233" width="28" height="28" />       
+	   <a href="/users/matt6233">matt6233</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        first try i got 3
+
+then 42        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8924671">
+             </div>
+</div>
+ <div class="comment" id="8921502">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/649887_sm.png?t=2012-02-19+10%3A26%3A11" alt="skeletonxf" width="28" height="28" />       
+	   <a href="/users/skeletonxf">skeletonxf</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        This tag list needs pruning too -&gt;        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8921502">
+                    
+<div class="comment_1" id="8921583">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+            XD        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_8921583" class="visible_element">(<a href="#" id="view_hide_link_8921583" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_8921583', 'click', function(event) { new Ajax.Updater('reply_list_8921583','/projects/display_replies/8921583/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(8921583);}, requestHeaders:['X-Update', 'reply_list_8921583']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_8921583">
+     </div>
+</div>
+             </div>
+</div>
+ <div class="comment" id="8915600">
+
+    <div >
+  
+	<h5>
+        <img src="/static/icons/buddy/649887_sm.png?t=2012-02-19+10%3A26%3A11" alt="skeletonxf" width="28" height="28" />       
+	   <a href="/users/skeletonxf">skeletonxf</a> 	   
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+        100! 3x my rough score. Took me nearly 3 months to find out you could use the down arrow key :D        </p>
+
+    <span class="flag_comment">
+        </span>
+        
+        </div>
+	
+    <div class="comment_reply_main_visible" id="reply_list_8915600">
+                    
+<div class="comment_1" id="8916855">
+    
+	<h5>
+        <img src="/static/icons/buddy/772749_sm.png?t=2012-02-10+02%3A25%3A55" alt="eRKSToCK" width="28" height="28" />		<a href="/users/eRKSToCK">eRKSToCK</a> 	
+        4 months, 2 weeks ago    </h5>
+
+    <p>
+            lol :D is useful? :y        </p>
+
+    <span class="flag_comment">
+    <span id="view_hide_link_frame_8916855" class="visible_element">(<a href="#" id="view_hide_link_8916855" onclick=" event.returnValue = false; return false;">view all replies</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('view_hide_link_8916855', 'click', function(event) { new Ajax.Updater('reply_list_8916855','/projects/display_replies/8916855/1', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {showReplyList(8916855);}, requestHeaders:['X-Update', 'reply_list_8916855']}) }, false);
+//]]>
+</script>)</span>    </span>
+    
+        <div class="comment_reply_main" id="reply_list_8916855">
+     </div>
+</div>
+             </div>
+</div>
+
+<div class="project_pagination_container">
+	<div id='pagination_secondary' class='pagination'>
+<em>1</em> | <a href="/projects/renderComments/1927343/0/?page=2" id="link512584434" onclick=" event.returnValue = false; return false;">2</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link512584434', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=2', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=3" id="link655754217" onclick=" event.returnValue = false; return false;">3</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link655754217', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=3', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=4" id="link1811340048" onclick=" event.returnValue = false; return false;">4</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1811340048', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=4', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=5" id="link822486974" onclick=" event.returnValue = false; return false;">5</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link822486974', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=5', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=6" id="link420807174" onclick=" event.returnValue = false; return false;">6</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link420807174', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=6', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=7" id="link1410877447" onclick=" event.returnValue = false; return false;">7</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1410877447', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=7', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | <a href="/projects/renderComments/1927343/0/?page=8" id="link2012539599" onclick=" event.returnValue = false; return false;">8</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link2012539599', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=8', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script> | ... | <a href="/projects/renderComments/1927343/0/?page=12" id="link1387203855" onclick=" event.returnValue = false; return false;">12</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1387203855', 'click', function(event) { new Ajax.Updater('ajax_pagination_secondary','/projects/renderComments/1927343/0/?page=12', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination_secondary']}) }, false);
+//]]>
+</script></div>
+</div>
+</div>    </div>
+</div>
+<!-- ::: End comments ::: -->
+
+</div>
+<!-- ////// End main content ////// -->
+
+
+  <!-- |||||| Begin sidebar ||||||| -->
+  <div id="sidebar">
+
+	<div  id="projectdown" class="sidecontainer highlight">
+        <h3>
+        <img src="/img/gr_code_1.4.png" alt="Project made in Scratch 1.4" width="86" height="50">Download this project!        </h3>
+
+        Download the 48 sprites and 117 scripts  of &quot<a href="javascript:alert('Please login');"><strong>Chobo</strong></a>&quot; and open it in <a href="/download">Scratch</a>    </div>
+
+    	
+	<!-- ::: Begin switch to player ::: -->
+		<!-- ::: End switch to player ::: -->
+	
+	<!-- ::: Begin notes ::: -->
+    <div id="notes">
+      <h3>Project Notes </h3>
+	        <p id="pdesc">
+	
+      this is a small highscore game that i've been workin on, your goal is to kill the red thingys and the cars. you will die if you touch the ball or the drill below the red things.<br><br>when I made this I wanted to make a game that looked slightly professional<br><br>use arrows to move<br><br>enjoy! :D<br><br>credit to stickyninja and Alliance for the sounds and music      </p>
+          </div>
+    <!-- ::: End notes ::: -->
+
+
+	<!-- ::: Begin tags ::: -->
+        <div id="club" class="sidecontainer">
+       <h4>Tags</h4>
+	    <div id="project_tag_list"><ul id="taglist">
+	<li id="tag-93">
+	<span class="tag_size_2"><a href="/tags/view/game">game</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-193">
+	<span class="tag_size_1"><a href="/tags/view/cool">cool</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-282">
+	<span class="tag_size_1"><a href="/tags/view/and">and</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-338">
+	<span class="tag_size_1"><a href="/tags/view/awesome">awesome</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-560">
+	<span class="tag_size_1"><a href="/tags/view/wow">wow</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-813">
+	<span class="tag_size_1"><a href="/tags/view/kool">kool</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-876">
+	<span class="tag_size_1"><a href="/tags/view/best">best</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1101">
+	<span class="tag_size_2"><a href="/tags/view/big">big</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-1276">
+	<span class="tag_size_1"><a href="/tags/view/i">i</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2150">
+	<span class="tag_size_2"><a href="/tags/view/professional">professional</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2326">
+	<span class="tag_size_2"><a href="/tags/view/addicting">addicting</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-2499">
+	<span class="tag_size_1"><a href="/tags/view/nice!">nice!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-3529">
+	<span class="tag_size_1"><a href="/tags/view/comments">comments</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-6775">
+	<span class="tag_size_1"><a href="/tags/view/are">are</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-7008">
+	<span class="tag_size_1"><a href="/tags/view/favorite">favorite</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-7067">
+	<span class="tag_size_2"><a href="/tags/view/this is a tag">this is a tag</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-7613">
+	<span class="tag_size_1"><a href="/tags/view/am">am</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-11731">
+	<span class="tag_size_1"><a href="/tags/view/xd">xd</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-21351">
+	<span class="tag_size_1"><a href="/tags/view/loveit">loveit</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-34927">
+	<span class="tag_size_1"><a href="/tags/view/i like tags">i like tags</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-82873">
+	<span class="tag_size_1"><a href="/tags/view/xemnas">xemnas</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-158028">
+	<span class="tag_size_1"><a href="/tags/view/got it memorized?">got it memorized?</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-164162">
+	<span class="tag_size_1"><a href="/tags/view/i wuz here too!">i wuz here too!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-201836">
+	<span class="tag_size_1"><a href="/tags/view/this game rocks">this game rocks</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-321151">
+	<span class="tag_size_1"><a href="/tags/view/download this!!!!!!!!!!!">download this!!!!!!!!!!!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-322336">
+	<span class="tag_size_2"><a href="/tags/view/041 was here">041 was here</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-372344">
+	<span class="tag_size_1"><a href="/tags/view/eddy102 wuz here!">eddy102 wuz here!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-386270">
+	<span class="tag_size_1"><a href="/tags/view/checkitnow12 was here">checkitnow12 was here</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-396501">
+	<span class="tag_size_2"><a href="/tags/view/chobo">chobo</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-397728">
+	<span class="tag_size_1"><a href="/tags/view/x-e-m">x-e-m</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-397729">
+	<span class="tag_size_1"><a href="/tags/view/n-a-s">n-a-s</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-397792">
+	<span class="tag_size_1"><a href="/tags/view/i am addicted to this">i am addicted to this</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-397793">
+	<span class="tag_size_1"><a href="/tags/view/the game xdddd">the game xdddd</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-397999">
+	<span class="tag_size_1"><a href="/tags/view/addiction!">addiction!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-398465">
+	<span class="tag_size_1"><a href="/tags/view/fever mode pwns everythin">fever mode pwns everythin</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-398517">
+	<span class="tag_size_1"><a href="/tags/view/ilawson wuz here">ilawson wuz here</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-399511">
+	<span class="tag_size_1"><a href="/tags/view/so awesome x">so awesome x</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-399716">
+	<span class="tag_size_1"><a href="/tags/view/thisgameishardbutaddictiv">thisgameishardbutaddictiv</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-401251">
+	<span class="tag_size_1"><a href="/tags/view/i wuz here &gt;:7">i wuz here &gt;:7</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-405498">
+	<span class="tag_size_2"><a href="/tags/view/i had to give it some tag">i had to give it some tag</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-406959">
+	<span class="tag_size_2"><a href="/tags/view/this needed a tag.">this needed a tag.</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-406960">
+	<span class="tag_size_2"><a href="/tags/view/so i gave it one.">so i gave it one.</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-411388">
+	<span class="tag_size_1"><a href="/tags/view/tag spammers">tag spammers</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-420478">
+	<span class="tag_size_1"><a href="/tags/view/i suck at this game">i suck at this game</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+		<li id="tag-420479">
+	<span class="tag_size_1"><a href="/tags/view/but i love it anyways!">but i love it anyways!</a></span>
+		
+			<span class='tag_actions'>
+									</span>
+	</li>
+	</ul>
+</div>	  <br>
+	        <h5>Add Tags</h5>
+        <form id='tag' action="/projects/eRKSToCK/1927343/tag" method="post" onSubmit="this.tag_textarea.value='';">
+        <p><input type="text" id= 'tag_textarea' name="tag_textarea" size="25" maxlength="25" onClick="this.value == '';" onkeypress="return (tagsubmit_ajax(event));"></input> 
+		<div class="submit"><input type="submit" id="tag_submit" class="button" url="/projects/eRKSToCK/1927343/tag" value="Add" onclick="event.returnValue = false; return false;" /></div><script type="text/javascript">
+//<![CDATA[
+Event.observe("tag_submit", 'click', function(event) { if ((checkAll('tag_textarea', 0, 0))) { new Ajax.Updater('project_tag_list','/projects/eRKSToCK/1927343/tag', {asynchronous:true, evalScripts:true, onComplete:function(request, json) {document.getElementById('tag_textarea').value = ''; 
+				document.getElementById('tag_submit').disabled = false;}, onLoading:function(request) {document.getElementById('tag_submit').disabled = true;}, parameters:Form.serialize(Event.element(event).form), requestHeaders:['X-Update', 'project_tag_list']}); } }, false);
+//]]>
+</script></p>
+        </form>
+	       </div>
+    <!-- ::: End tags ::: -->
+
+	<!-- ::: Begin share ::: -->
+    <div id="share" class="sidecontainer">
+        <h4>Link to this Project</h4>
+        <a href="#" onclick="shareTo('html');return false;" title="Put this project on your own site" class="projectsharelink" id="htmlsharelink">Embed</a> 
+<!--<a href="#" onclick="shareTo('email');return false;" class="projectsharelink" id="emailsharelink">Email</a>-->
+<a href="#" onclick="shareTo('share');return false;" title=" Share this project with other sites." class="projectsharelink" id="sharesharelink"></a>
+<br />
+
+
+<link rel='image_src' href='http://scratch.mit.edu/static/projects/eRKSToCK/1927343_sm.png' />
+
+<!-- ::: Share ::: -->
+<script type="text/javascript">
+var share_uri="http://scratch.mit.edu/projects/eRKSToCK/1927343";
+var share_title="Chobo";
+var share_description='this is a small highscore game that i&#039;ve been workin on, your goal is to kill the red thingys and the cars. you will die if you touch the ball or the drill below the red things.  when I made this I wanted to make a game that looked slightly professional  use arrows to move  enjoy! :D  credit to stickyninja and Alliance for the sounds and music';
+var share_windowoptions=',toolbar=0,status=0,scrollbars=yes,resizable=yes';
+</script>
+
+<!-- ::: HTML Embed Code ::: -->
+<div id="htmlshare" class="projectsharesub">
+<span style="font-weight:bold;">Copy this code onto your website</span><br />
+<span onclick="$('htmlforimg').focus();$('htmlforimg').select();return false;"> As an image</span> <span style="font-size:7pt;">(works on most sites)</span>: 
+<br />
+<input type="text" size="30" id="htmlforimg" value="&lt;a href='http://scratch.mit.edu/projects/eRKSToCK/1927343'&gt;&lt;img src='http://scratch.mit.edu/static/projects/eRKSToCK/1927343_med.png' width='425' height='319' alt='Scratch Project'&gt;&lt;/a&gt;">
+<span onclick="$('htmlforapplet').focus();$('htmlforapplet').select();return false;">As an applet</span>:
+<br />
+<input type="text" size="30" id="htmlforapplet" value="&lt;applet id='ProjectApplet' style='display:block' code='ScratchApplet' codebase='http://scratch.mit.edu/static/misc' archive='ScratchApplet.jar' height='387' width='482'&gt;&lt;param name='project' value='../../static/projects/eRKSToCK/1927343.sb'&gt;&lt;/applet&gt; &lt;a href='http://scratch.mit.edu/projects/eRKSToCK/1927343'&gt;Learn more about this project&lt;/a&gt;">
+</div>
+
+<div id="htmlviewedshare" class="projectsharesub">
+This will play your project when the page loads.<br />
+<input type="text" size="30" value="&lt;applet id='ProjectApplet' style='display:block' code='ScratchApplet' codebase='http://scratch.mit.edu/static/misc' archive='ScratchApplet.jar' height='387' width='482'&gt;&lt;param name='project' value='../../static/projects/eRKSToCK/1927343.sb'&gt;&lt;/applet&gt; &lt;a href='http://scratch.mit.edu/projects/eRKSToCK/1927343'&gt;Learn more about this project&lt;/a&gt;">
+</div>
+
+<div id="linkpicshare" class="projectsharesub">
+This will put a picture on your site that is linked to this page.<br />
+<input type="text" size="30" value="
+&lt;a href='http://scratch.mit.edu/projects/eRKSToCK/1927343'&gt;&lt;img src='http://scratch.mit.edu/static/projects/eRKSToCK/1927343_med.png' width='425' height='319' alt='Scratch Project'&gt;&lt;/a&gt;">
+</div>
+
+<script type="text/javascript">
+function hideAllShare() {
+	$$('.projectsharesub').each(function(e){
+		$(e).hide();
+	});
+	$$('.projectsharelink').each(function(e){
+                $(e).style.fontWeight="normal";
+        });
+}
+function shareTo(e) {
+	var el = $(e + 'share');
+	var l = $(e + 'sharelink');
+	var eV = el.visible();
+	var eL = (l.style.fontWeight == 'bold');
+	hideAllShare();
+	if (!eV) el.show();
+	if (!eL) l.style.fontWeight='bold';
+}
+hideAllShare();
+</script>
+        <!-- ADDTHIS BUTTON BEGIN -->
+        <script type="text/javascript">
+        addthis_pub = '[ACCOUNT-ID]';
+        addthis_options         = 'email, favorites, digg, delicious, google, facebook, live, more';
+        </script>
+        <a href="http://www.addthis.com/bookmark.php" onMouseOver="return addthis_open(this, '', '[URL]', '[TITLE]')" onMouseOut="addthis_close()" onClick="return addthis_sendto()"><img src="http://s9.addthis.com/button1-bm.gif" width="125" height="16" border="0" alt="" /></a><script type="text/javascript" src="http://s7.addthis.com/js/152/addthis_widget.js"></script>
+        <!-- ADDTHIS BUTTON END -->
+    </div>
+	    
+	<!-- ::: Begin more projects ::: -->
+    <div  id="div" class="sidecontainer">
+      <h4>More Projects by <a href="/users/eRKSToCK">eRKSToCK</a></h4>
+	  <div id="moreProjContent">
+		<div id="ajax_pagination">
+				<ul class="projectlist">
+				<li> <a href="/projects/eRKSToCK/2347034">
+		<img src="/static/projects/eRKSToCK/2347034_sm.png" title="Terrain drawer" alt="Terrain drawer" width="90" height="68" />		</a><a href="/projects/eRKSToCK/2347034">Terrain drawer</a><br>
+		  81 views </li>
+				<li> <a href="/projects/eRKSToCK/2345086">
+		<img src="/static/projects/eRKSToCK/2345086_sm.png" title="Minecraft Server update" alt="Minecraft Ser&amp;#0133;" width="90" height="68" />		</a><a href="/projects/eRKSToCK/2345086">Minecraft Ser&#0133;</a><br>
+		  112 views </li>
+				<li> <a href="/projects/eRKSToCK/2325525">
+		<img src="/static/projects/eRKSToCK/2325525_sm.png" title="eRKpong" alt="eRKpong" width="90" height="68" />		</a><a href="/projects/eRKSToCK/2325525">eRKpong</a><br>
+		  726 views </li>
+				<li> <a href="/projects/eRKSToCK/2304770">
+		<img src="/static/projects/eRKSToCK/2304770_sm.png" title="Physics test" alt="Physics test" width="90" height="68" />		</a><a href="/projects/eRKSToCK/2304770">Physics test</a><br>
+		  618 views </li>
+				<li> <a href="/projects/eRKSToCK/2284171">
+		<img src="/static/projects/eRKSToCK/2284171_sm.png" title="eRKPG sensor" alt="eRKPG sensor" width="90" height="68" />		</a><a href="/projects/eRKSToCK/2284171">eRKPG sensor</a><br>
+		  612 views </li>
+			</ul>
+	  
+	<div class="project_pagination_container">
+		<div id='pagination' class='pagination'>
+<em>1</em> | <a href="/projects/moreprojects/eRKSToCK/?page=2" id="link1918116102" onclick=" event.returnValue = false; return false;">2</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1918116102', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=2', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=3" id="link1424277837" onclick=" event.returnValue = false; return false;">3</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1424277837', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=3', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=4" id="link667576012" onclick=" event.returnValue = false; return false;">4</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link667576012', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=4', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=5" id="link1225147697" onclick=" event.returnValue = false; return false;">5</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1225147697', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=5', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=6" id="link1116520669" onclick=" event.returnValue = false; return false;">6</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1116520669', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=6', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=7" id="link1977136732" onclick=" event.returnValue = false; return false;">7</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1977136732', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=7', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | <a href="/projects/moreprojects/eRKSToCK/?page=8" id="link345745348" onclick=" event.returnValue = false; return false;">8</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link345745348', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=8', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script> | ... | <a href="/projects/moreprojects/eRKSToCK/?page=22" id="link1784386880" onclick=" event.returnValue = false; return false;">22</a><script type="text/javascript">
+//<![CDATA[
+Event.observe('link1784386880', 'click', function(event) { new Ajax.Updater('ajax_pagination','/projects/moreprojects/eRKSToCK/?page=22', {asynchronous:true, evalScripts:true, requestHeaders:['X-Update', 'ajax_pagination']}) }, false);
+//]]>
+</script></div>
+	</div>
+		</div>
+	  </div>
+    </div>
+	<!-- ::: End more projects ::: -->
+  </div>
+  <!-- ////// End main sidebar ////// -->
+
+
+<div id="footer" class="clearme">
+<a href="/download">Download</a> | 
+<a href="/redirect/donate">Donate</a> | 
+<a href="/redirect/privacy">Privacy</a> | 
+<a href="/redirect/terms">Community Guidelines</a> | 
+<a href="/redirect/copyright">DMCA</a> | 
+<a href="/contact/us">Contact Us </a>
+
+<div id="ipaddress">
+Scratch is a project of the <a href="http://llk.media.mit.edu">Lifelong Kindergarten Group</a> at the <a href="http://www.media.mit.edu">MIT Media Lab</a>
+</div>
+<div id="ipaddress"> 174.129.237.157 </div>
+</div>
+</div>
+<!-- ClickTale Bottom part -->
+<div id="ClickTaleDiv" style="display: none;"></div>
+<script type="text/javascript">
+if(document.location.protocol!='https:')
+  document.write(unescape("%3Cscript src='http://s.clicktale.net/WRb.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+if(typeof ClickTale=='function') ClickTale(22427,0.00036,"www");
+</script>
+<!-- ClickTale end of Bottom part -->
+
+<!-- Start Quantcast tag -->
+<script type="text/javascript">
+_qoptions={
+qacct:"p-ceDf5rCr2q-1c"
+};
+</script>
+<script type="text/javascript" src="//secure.quantserve.com/quant.js"></script>
+<noscript>
+<img src="//secure.quantserve.com/pixel/p-ceDf5rCr2q-1c.gif" style="display: none;" border="0" height="1" width="1" alt="Quantcast"/>
+</noscript>
+<!-- End Quantcast tag -->
+
+<!-- Start Google Analytics -->
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-1470754-1");
+pageTracker._trackPageview();
+</script>
+<!-- End Google Analytics -->
+<div id="ajax_indicator">
+<img src="/img/spinner.gif" alt="" /><div>Please Wait...</div>
+</div></body>
+</html>

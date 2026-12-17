@@ -1,0 +1,2580 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+     
+    <meta name="google-site-verification" content="m_3TAXDreGTFyoYnEmU9mcKB4Xtw5mw6yRkuJtXRKxM" />
+    <title>08jackt on Scratch</title>
+    
+    
+        <link href="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/css/main.34ae5ad070e0.css" rel="stylesheet" type="text/css" />
+   
+   <link rel="stylesheet" href="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//css/handheld.css" media="handheld, only screen and (max-device-width:480px)"/>
+
+    
+<!-- templates/profiles/profile_detail.html block css -->
+<link href="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//css/pages/profile.css" rel="stylesheet" />
+<link href="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//css/pages/scratcher_promotion.css" rel="stylesheet" />
+<link href="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//vendor/redmond/jquery.ui.all.css" rel="stylesheet"/>
+<!-- end block css -->
+
+    <script type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/jquery.min.js"></script> 
+    <script type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/raven-0.6.min.js"></script> <!-- depends on jquery -->
+    <script>
+      window.console||(window.console={log:$.noop,error:$.noop,debug:$.noop}); // ensure console fails gracefully when missing
+      // define _gaq here to log errors with GA. ga.js script gets loaded furthe down
+      var _gaq = window._gaq || [];
+      _gaq.push(['_setAccount', 'UA-30688952-1']);
+      _gaq.push(['_trackPageview']);
+      
+      if(!location.port){ // if not on a developer port
+        (function(){
+          Raven.config('https://e359fd9a45c94dc39a46744c1a76ec2b@app.getsentry.com/3893'); // configure GetSentry
+          var oldWindowOnError = window.onerror; // need this for window.onerror to work correctly in IE8.
+          window.onerror = function(msg,file,lineNum){// catch & report any errors in window.onerror supporting browsers.
+            _gaq.push(['_trackEvent', 'Error_JavaScript', msg + '  file:' + file + '  line:' + lineNum ]); // track errors with GA since
+      
+            //if we're on jiggler throw the error to the user
+            if(location.host.indexOf('jiggler') > -1) {
+              if(oldWindowOnError) oldWindowOnError(msg,file,lineNum);
+              return false;
+            }
+            console.log('WINDOW.ONERROR ','msg: ',msg,'file: ',file,'lineNum: ',lineNum); // otherwise log it
+            return true; // and capture it so code continues
+          };
+        })();
+        }
+    </script>
+
+  </head>
+  
+  <body class="" >
+    <!--[if lt IE 8]>
+      <p class="upgrade-browser">Scratch 2.0 only supports IE8 and above. To use the site, <a href="http://browsehappy.com/">upgrade your browser today</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a>.</p>
+    <![endif]-->
+    <div id="pagewrapper">
+       
+      
+      <div id="topnav" >
+        <div class="container">
+          <a href="/" class="logo"><span class="scratch"></span></a>
+          <ul class="site-nav">
+            <li><a id="project-create" href="/projects/editor/?tip_bar=getStarted">Create</a></li><li><a href="/explore/?date=this_month">Explore</a></li><li><a href="/discuss/">Discuss</a></li><li class="last"><a href="/help/">Help</a></li>
+          </ul>
+            <form class="search" action="/search/projects/" method="get" class="search">
+            <input type="submit" class="glass" value="">
+        
+	<input type="text" placeholder="Search" name="q" >
+               
+              <input type="hidden" name="date" value="anytime">
+          <input type="hidden" name="sort_by" value="datetime_shared">
+          </form>
+            
+            <ul class="account-nav" >
+                <li class="join-scratch" data-control="registration"><span class=""><span>Join Scratch</span></span></li><li id="login-dropdown" class="sign-in dropdown"><span data-toggle="dropdown" class="dropdown-toggle"><span>Sign in</span></span><div class="popover bottom dropdown-menu"><div class="arrow"></div><div class="popover-content" ><form method="post" id="login" action="#"><label for="username">Username</label><input type="text" id="login_dropdown_username" name="username" maxlength="30" class="wide username" /><label for="password" class="password">Password</label><input type="password" name="password" class="wide password" /><div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='1tN5oOqFnTjS7r7hbn75jVIq7pnmSLKv' /></div><div class="ajax-loader" style="display:none; float: left;"></div><button type="submit">Sign in</button><span class="forgot-password"><a href="/accounts/password_reset/">Forgot password?</a></span><div class="error"></div></form></div></div></li><li data-control="modal-login" class="sign-in mobile"><span>Sign in</span></li>
+            </ul>
+          
+        </div>
+      </div> 
+        
+    
+        
+        <div class="container" id="content">
+    
+    
+        
+         
+    
+    
+        <div id="alert-view"></div>
+        
+<!-- templates/profiles/profile_detail.html block main-content -->
+<div class="box" id="profile-data">
+  <div class="box-head">
+    <form id="profile-avatar" class="portrait">
+      <div class="avatar">
+      <a href="/users/08jackt/">
+        <img src="//cdn.scratch.mit.edu/get_image/user/39126_55x55.png?v=1381426304.68" width="55" height="55"/>
+        <div class="loading-img s48"></div>
+      </a>
+      
+    </div>
+    </form>
+    <div class="header-text">
+      <h2>08jackt</h2>
+      <p class="profile-details">
+      <span class="group">
+        Scratcher 
+        
+      </span> 
+      Joined 6 years, 1 month ago
+      <span class="location">Australia</span>
+      </p>
+    </div>
+    
+  </div>
+  <div class="box-content" id="profile-box">
+    <div class="action-bar">
+      <div id="alert-view" class="">
+      </div>
+    </div>
+    <div class="inner clearfix">
+      <div class="user-content">
+        <div id="user-details" class="about">
+          <div class="loading-img s48"></div>
+          <h3>About me</h3>
+          
+            <div id="bio-readonly" class="read-only">
+              <div class="viewport">
+                <p class="overview">boxrocketstudios.weebly.com</p>
+              </div>
+            </div>
+          
+
+          <h3>What I'm working on</h3>
+          
+          <div id="status-readonly" class="read-only">
+            <div class="viewport">
+              <p class="overview">Project Mine 3: Scratch Edition<br /><br />ASSORTED FLASH GAMES THAT NEVER COME OUT VERY GOOD</p>
+            </div>
+          </div>
+          
+        </div>
+
+        
+            <div class="player">
+                <div class="stage" style="width: 278px; height: 244px;">
+                    <a href="/projects/2255189/" id="featured-project">
+                        
+                        <!-- Start template project/includes/flash_player_object.html -->
+    <script>
+      // enables the SWF to log errors
+      function JSthrowError(e) {
+        if (window.onerror) window.onerror(e, 'swf', 0);
+        else console.error(e);
+      }
+    </script>
+
+    <script>
+      // ensure JSeditorReady exists when the SWF calls it.
+      // THIS MUST BE BEFORE THE SWF IN THE HTML FOR IE TO LOAD CACHED PROJECTS
+      // The rest of the SWF functions are defined in js/apps/projects/scratch_app.js
+      window.SWFready=$.Deferred(); // Deferred makes sure we don't call ASSetEditMode before SWF is ready.
+      function JSeditorReady() {
+        console.log('swfReady');
+        SWFready.resolve();
+        return true;
+      }
+    </script>
+
+
+      <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="100%" height="100%" id="scratch" style="visibility:visible">
+        <param name="movie" value="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/Scratch.swf" />
+        <param name="allowScriptAccess" value="always" />
+        <param name="allowFullScreen" value="true" />
+        <param name="wmode" value="opaque" /> <!--should be opaque in order for IE to render its z-index correctly -->
+        <param name="menu" value="false">
+        <!--[if !IE]>-->
+        <object type="application/x-shockwave-flash" data="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/Scratch.swf" width="100%" height="100%"  style="visibility:visible">
+          <param name="movie" value="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/Scratch.swf" />
+          <param name="allowScriptAccess" value="always">
+          <param name="allowFullScreen" value="true">
+          <param name="wmode" value="opaque">
+          <param name="menu" value="false">
+        <!--<![endif]-->
+          <div style="text-align:center;margin:10px;">
+            <img src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//images/private_cat.png" style="height:179px;"/>
+            <p style="color:#aaa;font-size:22px;margin-top:14px;line-height:28px;">Oh Noes! Scratch project cannot display.<br/>Flash player is disabled or missing.</p>
+            <a href="http://www.adobe.com/go/getflashplayer">
+              <img src="http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" target="_blank" />
+            </a>
+          </div>
+        <!--[if !IE]>-->
+        </object>
+        <!--<![endif]-->
+      </object>
+
+    <!-- extensions -->
+    <object id="hidapiPlugin" type="application/x-hidapibrowserplugin" width="0" height="0"></object>
+    <!-- /extensions -->
+<!-- End template project/includes/flash_player_object.html -->
+
+                    </a>
+                </div>
+                <span class="title">
+                    <b>FEATURED:</b>
+                    <a class="project-name black" href="/projects/2255189/">Bye Scratch</a>
+                </span>
+                
+
+
+                
+
+            </div>
+        
+      </div>
+        <div class="doing">
+            <h3>What I've been doing</h3>
+          <div id="activity-feed">
+          </div>
+        </div>
+    </div>
+  </div>
+  <div class="footer">
+  
+  </div>
+</div>
+<div class="profile-box-footer-module" id="profile-box-footer">
+</div>
+
+<div class="box slider-carousel-container prevent-select" >
+  <div class="box-head">
+      <h4>Shared Projects (57)</h4>
+    <a href="/users/08jackt/projects/" data-control="view-all">View all</a>
+  </div>
+  <div class="box-content slider-carousel horizontal" id="shared">
+    
+    <div class="viewport">
+      <ul class="scroll-content">
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2255189/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2255189_144x108.png?v=1368068776.02" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2255189/">Bye Scratch</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2238353/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2238353_144x108.png?v=1368068280.6" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2238353/">Fable Quest 3</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2214211/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2214211_144x108.png?v=1368067412.19" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2214211/">Cannon Pop Arcade</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2191708/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2191708_144x108.png?v=1368067319.26" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2191708/">BOXhead Tower Defence 5.3</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2176046/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2176046_144x108.png?v=1368067044.62" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2176046/">[Project]Mine: Chapter 2.5</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2135298/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2135298_144x108.png?v=1368066242.96" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2135298/">Scratch Brawl 3</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2064883/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2064883_144x108.png?v=1368064899.27" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2064883/">Crime Life RPG</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2017102/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2017102_144x108.png?v=1368064005.11" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2017102/">DataBattles 2 (Compressed)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1914625/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1914625_144x108.png?v=1368062056.24" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1914625/">BOXhead Tower Defence DX</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1870260/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1870260_144x108.png?v=1368061324.26" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1870260/">ProjectMine: Chapter 1 {v1.0.2}</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1771528/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1771528_144x108.png?v=1368059776.58" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1771528/">DataBattles (v1.2 Patch 5 *Compressed*)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1710219/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1710219_144x108.png?v=1368058828.56" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1710219/">Green it. DX Champion Edition</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1664101/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1664101_144x108.png?v=1381208139.79" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1664101/">SynOS 7: Purple Crystal</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1628404/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1628404_144x108.png?v=1368057530.5" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1628404/">Scratch Brawl X (Compressed)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1607939/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1607939_144x108.png?v=1368057204.26" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1607939/">SynWare Tutorial</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1591512/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1591512_144x108.png?v=1368056939.81" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1591512/">iSyn 3 {v3.0}</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1578748/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1578748_144x108.png?v=1368056735.7" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1578748/">Fable Quest 2</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1518139/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1518139_144x108.png?v=1375533651.81" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1518139/">Dark 4: You Monster</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1518091/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1518091_144x108.png?v=1368055734.27" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1518091/">~Vibe~</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1502037/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1502037_144x108.png?v=1368055459.8" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1502037/">BOXhead Tower Defence 3</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/08jackt/">08jackt</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+      </ul>
+    </div>
+    
+  </div>
+</div>
+
+<div class="box slider-carousel-container prevent-select" >
+  <div class="box-head">
+      <h4>Favorite Projects (1282)</h4>
+    <a href="/users/08jackt/favorites/" data-control="view-all">View all</a>
+  </div>
+  <div class="box-content slider-carousel horizontal" id="favorites">
+    
+    <div class="viewport">
+      <ul class="scroll-content">
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/11723840/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/11723840_144x108.png?v=1377792215.91" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/11723840/">Scramble! Demo</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/CrystalStar-/">CrystalStar-</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/12451877/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/12451877_144x108.png?v=1379446981.64" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/12451877/">Fight For Honor</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/LevelSmith/">LevelSmith</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/11193804/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/11193804_144x108.png?v=1372740459.35" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/11193804/">Argonith: WARS (Early Beta)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/Yickpoo/">Yickpoo</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2982001/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2982001_144x108.png?v=1374174344.01" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2982001/">Scratch Cards Test 7</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/CrystalStar-/">CrystalStar-</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2075137/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2075137_144x108.png?v=1368065083.02" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2075137/">skateboarder 2</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/Locomule/">Locomule</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/3063840/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/3063840_144x108.png?v=1368095167.48" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/3063840/">Scribblenauts: LIMITED</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/scratchU8/">scratchU8</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/10294510/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/10294510_144x108.png?v=1369449699.12" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/10294510/">MIND READER-Scratch Cat Reads Your Mind!</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/MrScribblenaut/">MrScribblenaut</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/3296477/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/3296477_144x108.png?v=1368101947.05" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/3296477/">ShinobiCraft Demo 6!</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/epninja/">epninja</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/3076020/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/3076020_144x108.png?v=1368095559.3" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/3076020/">Super Scratch Bros. (v0.6.5)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/thesuperguidegames/">thesuperguidegames</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2410271/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2410271_144x108.png?v=1368073461.25" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2410271/">minecraft  Pre-Alpha 0.3.0</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/TM_/">TM_</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/1217661/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/1217661_144x108.png?v=1368039501.01" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/1217661/">handy manny</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/mattlicious/">mattlicious</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2774844/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2774844_144x108.png?v=1368085600.52" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2774844/">Gangnam Style</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/sherrinator/">sherrinator</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/3023622/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/3023622_144x108.png?v=1369628367.59" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/3023622/">Ultimate Archery Man</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/digger101/">digger101</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/3015392/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/3015392_144x108.png?v=1368093686.94" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/3015392/">Scrolling Catapult Physics</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/r2dav2/">r2dav2</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2918239/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2918239_144x108.png?v=1375992020.1" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2918239/">3D ScratchCraft</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/minecraftpe123/">minecraftpe123</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2976669/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2976669_144x108.png?v=1368092455.83" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2976669/">SantaClaus, TowerDefence</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/FaceOs/">FaceOs</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2885666/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2885666_144x108.png?v=1368089389.24" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2885666/">Knight Run (Old incomplete game)</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/Stealth2800/">Stealth2800</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/739738/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/739738_144x108.png?v=1368009167.61" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/739738/">Tomboy Pro beta 5</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/tcb/">tcb</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2792810/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2792810_144x108.png?v=1368086252.47" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2792810/">ViViD ABYSS</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/ChaoticD/">ChaoticD</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+        
+
+
+<!-- templates/carousel/project-thumb.html -->
+<li class="project thumb item">
+  <a href="/projects/2837168/">
+    <img src="//cdn.scratch.mit.edu/get_image/project/2837168_144x108.png?v=1368087683.22" width="144" height="108" class="image" />
+  </a>
+  <span class="title">
+    <a href="/projects/2837168/">Campfire</a>
+  </span>
+  <span class="owner" >
+      
+        
+            by <a href="/users/wiimaster/">wiimaster</a>
+        
+      
+  </span>
+  
+</li>
+<!-- end templates/carousel/project-thumb.html -->
+
+      
+      </ul>
+    </div>
+    
+
+  </div>
+</div>
+
+
+
+
+
+<div class="box slider-carousel-container prevent-select" >
+  <div class="box-head">
+      <h4>Studios I Curate (4)</h4>
+    <a href="/users/08jackt/studios/" data-control="view-all">View all</a>
+  </div>
+  <div class="box-content slider-carousel horizontal" id="featured">
+    <div class="viewport">
+      <ul class="scroll-content">
+      
+        
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/160527/" class="image">
+    <span class="image">
+      <img src="//cdn.scratch.mit.edu/get_image/gallery/160527_170x100.png?v=1367964819.09" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/160527/">Scratch Brawl.
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+      
+        
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/160526/" class="image">
+    <span class="image">
+      <img src="//cdn.scratch.mit.edu/get_image/gallery/160526_170x100.png?v=1367964819.08" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/160526/">BOXhead TD.
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+      
+        
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/131720/" class="image">
+    <span class="image">
+      <img src="//cdn.scratch.mit.edu/get_image/gallery/131720_170x100.png?v=1367963997.43" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/131720/">Radar.
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+      
+        
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/131719/" class="image">
+    <span class="image">
+      <img src="//cdn.scratch.mit.edu/get_image/gallery/131719_170x100.png?v=1367963997.42" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/131719/">My Best.
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+      
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="box slider-carousel-container prevent-select" >
+  <div class="box-head">
+    <h4>Following (346)</h4>
+    <a href="/users/08jackt/following/" data-control="view-all">View all</a>
+  </div>
+  <div class="box-content slider-carousel horizontal" id="featured">
+    
+    <div class="viewport">
+      <ul class="scroll-content">
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/epninja/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/578502_60x60.png?v=1367984261.91" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/epninja/">epninja
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/sonicrock/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/352836_60x60.png?v=1367981333.58" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/sonicrock/">sonicrock
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/markus031098/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/233670_60x60.png?v=1367979815.81" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/markus031098/">markus031098
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Walrus117/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/485685_60x60.png?v=1367983110.91" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Walrus117/">Walrus117
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/randomnumber53/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/524948_60x60.png?v=1367983601.82" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/randomnumber53/">randomnumber53
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/TVflea/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/520374_60x60.png?v=1367983555.57" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/TVflea/">TVflea
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/JTxt/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/524717_60x60.png?v=1367983598.92" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/JTxt/">JTxt
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/DJTHED/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/446523_60x60.png?v=1367982574.89" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/DJTHED/">DJTHED
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Musicstar888/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/136700_60x60.png?v=1367978564.34" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Musicstar888/">Musicstar888
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/tom5X5/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/180610_60x60.png?v=1367979142.45" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/tom5X5/">tom5X5
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/GarSkutherGirl/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/280068_60x60.png?v=1367980385.01" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/GarSkutherGirl/">GarSkutherGirl
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/GLaDOS2/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/852267_60x60.png?v=1367988010.26" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/GLaDOS2/">GLaDOS2
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/bananaman114/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/455982_60x60.png?v=1367982715.74" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/bananaman114/">bananaman114
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/tomicool/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/198123_60x60.png?v=1367979345.18" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/tomicool/">tomicool
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Scratchazine/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/788081_60x60.png?v=1367987452.45" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Scratchazine/">Scratchazine
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Toasty/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/27250_60x60.png?v=1367977049.83" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Toasty/">Toasty
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/brettman98/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/632291_60x60.png?v=1367985025.89" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/brettman98/">brettman98
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/HumanLight/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/350990_60x60.png?v=1369361315.58" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/HumanLight/">HumanLight
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/eRKSToCK/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/772749_60x60.png?v=1367987216.02" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/eRKSToCK/">eRKSToCK
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/killa24721/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/429515_60x60.png?v=1367982326.3" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/killa24721/">killa24721
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+      </ul>
+    </div>
+    
+  </div>
+</div>
+
+
+
+
+<div class="box slider-carousel-container prevent-select" >
+  <div class="box-head">
+    <h4>Followers (2618)</h4>
+    <a href="/users/08jackt/followers/" data-control="view-all">View all</a>
+  </div>
+  <div class="box-content slider-carousel horizontal" id="featured">
+    <div class="viewport">
+      <ul class="scroll-content">
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/macadam/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/1850399_60x60.png?v=1374237352.61" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/macadam/">macadam
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/SCRATCHKID03/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/1718793_60x60.png?v=1367992958.87" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/SCRATCHKID03/">SCRATCHKID03
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/14chenwa/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/default_60x60.png?v=1360169640.0" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/14chenwa/">14chenwa
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/robo99bot/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/1413190_60x60.png?v=1379754746.96" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/robo99bot/">robo99bot
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/adigitalteacher/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2075260_60x60.png?v=1381366512.52" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/adigitalteacher/">adigitalteacher
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/epicdiamondgirl01/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2754331_60x60.png?v=1381619469.61" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/epicdiamondgirl01/">epicdiamondgirl01
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/jh1234l/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/1814556_60x60.png?v=1372871120.79" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/jh1234l/">jh1234l
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/kj25360/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2348049_60x60.png?v=1381608147.61" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/kj25360/">kj25360
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/lolwel21/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2159826_60x60.png?v=1367995031.22" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/lolwel21/">lolwel21
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/D16Balakrishnan_ND/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/default_60x60.png?v=1360169640.0" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/D16Balakrishnan_ND/">D16Balakrishnan_ND
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Gokuisa/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2585057_60x60.png?v=1378667355.22" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Gokuisa/">Gokuisa
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/AskNightpool/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2784430_60x60.png?v=1380368759.74" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/AskNightpool/">AskNightpool
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/BigGreenButton/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2020744_60x60.png?v=1370617181.66" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/BigGreenButton/">BigGreenButton
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/jawblade/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2598393_60x60.png?v=1380069977.21" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/jawblade/">jawblade
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/Sonic978/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2633984_60x60.png?v=1380767076.58" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/Sonic978/">Sonic978
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/wintheawesome/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/1168145_60x60.png?v=1368625629.79" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/wintheawesome/">wintheawesome
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/NotAMedicineCatYet/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2598436_60x60.png?v=1375361642.87" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/NotAMedicineCatYet/">NotAMedicineCatYet
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/qwerts9000/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/722345_60x60.png?v=1381031938.29" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/qwerts9000/">qwerts9000
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/apfanor/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/default_60x60.png?v=1360169640.0" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/apfanor/">apfanor
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+          <!-- templates/carousel/user-thumb.html -->
+
+
+
+
+    <li class="user thumb item">
+    <a href="/users/BinaryCode/">
+    	<img src="//cdn.scratch.mit.edu/get_image/user/2604550_60x60.png?v=1375036902.63" width="60" height="60">
+    </a>
+    <span class="title">
+        <a href="/users/BinaryCode/">BinaryCode
+        </a>
+    </span>
+    </li>
+
+<!-- end templates/carousel/user-thumb.html -->
+
+        
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<div class="box">
+  <div class="box-head">
+    <h4>Comments (106)</h4>
+  </div>
+  <div class="box-content">
+    
+    
+    
+
+
+
+<div id="comments">
+  
+  <div id="comment-form">
+    
+    
+        <form id="main-post-form" class="comments-on" >
+            <div class="control-group tooltip right">
+                
+                <textarea name="content" placeholder="Leave a comment" data-control="modal-login"></textarea>
+                
+                <span id="comment-alert" class="hovertext error" data-control="error" data-content="comment-error"><span class="arrow"></span><span class="text"></span></span>
+                <span class="small-text">You have <span id="chars-left">500</span> characters left.</span>
+            </div>
+            <div class="control-group">
+                <div class="button small" data-control="modal-login" data-parent-thread="" data-commentee-id=""><a href="#null">Post</a></div>
+            <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+                <span class="notification"></span>
+            </div>
+        </form>
+        <div class="template-feature-off comments-off" style="display: none;">Sorry, comment posting has been turned off for this userprofile.</div>
+    
+    <div class="clearfix"></div>
+  </div>
+  <div>
+    <ul class="comments" data-content="comments">
+      <li id="comments-loading" class="top-level-reply"><span>Comments loading...</span></li>
+    </ul>
+  </div>
+</div>
+
+    
+  </div>
+</div>
+<div id="scratcher-promotion-modal" class="modal hide fade" style="display: none;"></div>
+<!-- end block main-content -->
+
+
+        </div>
+    
+        
+        
+        
+    </div>
+    <div id="footer">
+      <div class="container">
+	      <ul class="clearfix" id="footer-menu" >
+          <li><a href ="/about">About</a></li>
+          <li><a href = "/educators">Educators</a></li>
+          <li><a href = "/parents">Parents</a></li>
+          <li><a href = "/community_guidelines">Community Guidelines</a></li>
+          <li><a href = "/DMCA">DMCA</a></li>
+          <li><a href = "/contact-us/">Contact Us</a></li> 
+          <li><a href = "http://codetolearn.org/">Donate</a></li> 
+          <li>
+          <form action="/i18n/setlang/" method="post">
+            <div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='1tN5oOqFnTjS7r7hbn75jVIq7pnmSLKv' /></div>
+          <select name="language" onchange='this.form.submit()'>
+            
+            <option value="en" >English</option>
+            
+            <option value="an" >Aragonés</option>
+            
+            <option value="id" >Bahasa Indonesia</option>
+            
+            <option value="ms" >Bahasa Melayu</option>
+            
+            <option value="ca" >Català</option>
+            
+            <option value="cs" >Česky</option>
+            
+            <option value="cy" >Cymraeg</option>
+            
+            <option value="da" >Dansk</option>
+            
+            <option value="de" >Deutsch</option>
+            
+            <option value="et" >Eesti</option>
+            
+            <option value="eo" >Esperanto</option>
+            
+            <option value="es" >Español</option>
+            
+            <option value="eu" >Euskera</option>
+            
+            <option value="fa-AF" >Dari</option>
+            
+            <option value="fr" >Français</option>
+            
+            <option value="fr-CA" >Français (Canada)</option>
+            
+            <option value="ga" >Gaeilge</option>
+            
+            <option value="hr" >Hrvatski</option>
+            
+            <option value="is" >Íslenska</option>
+            
+            <option value="it" >Italiano</option>
+            
+            <option value="rw" >Kinyarwanda</option>
+            
+            <option value="ku" >Kurdî</option>
+            
+            <option value="la" >Latina</option>
+            
+            <option value="lv" >Latviešu</option>
+            
+            <option value="lt" >Lietuvių</option>
+            
+            <option value="hu" >Magyar</option>
+            
+            <option value="nl" >Nederlands</option>
+            
+            <option value="nb" >Norsk Bokmål</option>
+            
+            <option value="pl" >Polski</option>
+            
+            <option value="pt" >Português</option>
+            
+            <option value="pt-br" >Português Brasileiro</option>
+            
+            <option value="ro" >Română</option>
+            
+            <option value="sk" >Slovenčina</option>
+            
+            <option value="sl" >Slovenščina</option>
+            
+            <option value="fi" >suomi</option>
+            
+            <option value="sv" >Svenska</option>
+            
+            <option value="nai" >Tepehuan</option>
+            
+            <option value="vi" >Tiếng Việt</option>
+            
+            <option value="tr" >Türkçe</option>
+            
+            <option value="ar" >العربية</option>
+            
+            <option value="bg" >Български</option>
+            
+            <option value="el" >Ελληνικά</option>
+            
+            <option value="fa" >فارسی</option>
+            
+            <option value="he" >עִבְרִית</option>
+            
+            <option value="hi" >हिन्दी</option>
+            
+            <option value="hy" >Հայերեն</option>
+            
+            <option value="ja" >日本語</option>
+            
+            <option value="ja-hr" >にほんご</option>
+            
+            <option value="km" >សំលៀកបំពាក</option>
+            
+            <option value="ko" >한국어</option>
+            
+            <option value="mk" >Македонски</option>
+            
+            <option value="mn" >Монгол хэл</option>
+            
+            <option value="mr" >मराठी</option>
+            
+            <option value="my" >မြန်မာဘာသာ</option>
+            
+            <option value="ru" >Русский</option>
+            
+            <option value="sr" >Српски</option>
+            
+            <option value="th" >ไทย</option>
+            
+            <option value="uk" >Українська</option>
+            
+            <option value="zh-cn" >简体中文</option>
+            
+            <option value="zh-TW" >正體中文</option>
+            
+          </select>
+        </form>
+        </li>
+        </ul>
+	<p >Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab</p>
+      </div>
+    </div>
+    
+    
+    
+<!-- templates/modal-login.html block -->
+	    <div class="modal hide fade in" id="login-dialog" style="width: 450px">
+        <form method="post" action="/login/">
+          <div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='1tN5oOqFnTjS7r7hbn75jVIq7pnmSLKv' /></div>
+          <fieldset>
+            <div class="modal-header">
+              <a href="#" data-dismiss="modal" class="close">x
+              </a>
+	      <h3>Sign in</h3>
+            </div>
+            <div class="modal-body">
+            
+              <p id="join-msg" class="alert alert-info hide">Scratch 2.0 is currently in beta and only allowing logins from existing accounts. If you have a Scratch account created before <b>January 26th 2013</b>, login below. Otherwise, feel free to explore the beta, or click "Create" to try out the new project editor.</p>
+              <div class="control-group">
+		      <label class="control-label" for="username">Username
+                </label>
+                <div class="controls">
+                  <input class="username" type="text" name="username" maxlength="30" />
+                </div>
+              </div>
+              <div class="control-group">
+		      <label class="control-label" for="password">Password
+                </label>
+                <div class="controls">
+                  <input type="password" name="password" class="password" />
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <span class="error">
+              </span>
+              <div class="buttons-right">
+                <button class="button primary" type="submit">Sign in</button> 
+                
+		<a data-control="registration">Or Join Scratch</a>
+                
+              </div>
+            </div>
+           
+          </fieldset>
+        </form>
+      </div>
+<!-- end templates/modal-login.html -->
+
+    
+        <div class="modal hide fade" data-backdrop="static" id="registration">
+        </div>
+    
+
+    
+    
+
+    
+    
+     
+    <script type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/jquery-ui.min.js"></script>
+
+    <script   type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/js/main.f3b1143b91b6.js" charset="utf-8"></script>
+
+  
+  <script type="text/javascript">
+    // load gaq script
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  </script>
+  <script>
+    $(document).ready(function(){
+      $('.slider-carousel').sliderCarousel();
+    });
+  </script>
+
+    <script   type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__/js/base.a37a89d6eb4b.js" charset="utf-8"></script>
+    
+<!-- templates/profiles/profile_detail.html block js -->
+
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/swfobject.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/project/scratch_app.js"></script>
+<script>Scratch.profileHasFeatured = true</script>
+
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/lib/jquery.ui.widget.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/lib/blueimp-jquery-file-upload/jquery.iframe-transport.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/lib/blueimp-jquery-file-upload/jquery.fileupload.js"></script>
+<script>
+  $(document).ready(function() {
+    scratch.notifications.loadActivity($('#activity-feed'), {'friends': false, 'max': 6, 'actor': '08jackt'});
+  });
+    sessionStorage.setItem("explore_by", "creator")
+    sessionStorage.removeItem("gallery_id")
+</script>
+<!-- end block js -->
+
+    
+    
+
+
+
+<script type="text/template" id="template-collection-count">
+  <%= count %>
+</script>
+
+<script type="text/template" id="template-modal-login">
+<div class="modal hide fade in" id="login-dialog" style="width: 450px">
+  <form method="post" action="/login/">
+    <fieldset>
+      <div class="modal-header">
+        <a href="#" data-dismiss="modal" class="close">x
+        </a>
+        <h3>Login</h3>
+      </div>
+      <div class="modal-body">
+        <div class="control-group">
+        <label class="control-label" for="username">Username
+          </label>
+          <div class="controls">
+            <input id="username" type="text" name="username" maxlength="30" />
+          </div>
+        </div>
+        <div class="control-group">
+        <label class="control-label" for="password">Password
+          </label>
+          <div class="controls">
+            <input type="password" name="password" id="password" />
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span class="error">
+        </span>
+        <span class="button primary" id="sign-in" data-control="site-login">
+        <span>{% trans "Sign in" $}
+          </span>
+        </span>
+      </div>
+    </fieldset>
+  </form>
+</div>
+</script>
+
+<script type="text/template" id="template-comment-reply">
+  <form>
+    <div class="control-group tooltip right">
+      <textarea name="content"></textarea>
+      
+      <span class="hovertext error" data-control="error" data-content="comment-error"><span class="arrow"></span><span class="text"></span></span>
+      <span class="small-text">You have <span id="chars-left-<%= comment_id %>">500</span> characters left.</span>
+    </div>
+    <div class="control-group">
+        <div class="button small" data-parent-thread="<%= thread_id %>" data-commentee-id="<%= commentee_id %>" data-control="modal-login"><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+      <span class="notification"></span>
+    </div>
+  </form>
+</script>
+
+
+
+<script type="text/template" id="template-user-avatar">
+    <div class="portrait">
+      <a href="/users/08jackt/">
+        <img src="http://scratch.mit.edu/static/icons/buddy/39126_med.png" />
+      </a>
+    </div>
+</script>
+<script type="text/template" id="template-bio-status-content">
+  
+    <p>boxrocketstudios.weebly.com</p>
+  
+</script>
+
+<script type="text/template" id="template-project-collection">
+  <% _.each(collection, function(project) { %>
+    <li>
+      <div class="project thumb" data-id="<%= project.id %>">
+        <img src="<%= project.thumbnail_url %>">
+        <span class="title">
+          <a href="/projects/<%= project.id %>"><%= project.title %></a>
+        </span>
+      </div>
+    </li>
+  <% }); %>
+</script>
+
+<script type="text/template" id="template-modal-container">
+  <div class="modal-header">
+    <span class="close" data-dismiss="modal" aria-hidden="true">×</span>
+    <h3 id="myModalLabel">My Shared Projects</h3>
+  </div>
+  <div data-content="modal-body" class="modal-body">
+    
+    <ul data-content="collection" class="media-grid projects">
+    </ul>
+    <div class="button small grey" data-control="load-more"><span>Load more</span></div>
+    
+  </div>
+  <div class="modal-footer">
+    <button class="btn" data-dismiss="modal" aria-hidden="true">Cancel</button>
+    <button class="btn blue btn-primary" data-control="save">OK</button>
+  </div>
+</div>
+</script>
+
+<script type="text/template" id="template-featured-title">
+<b>FEATURED:</b>
+<a class="project-name black" href="/projects/<%= id %>"><%= title %></a>
+</script>
+
+<script type="text/template" id="template-report">
+  <div class="section first report">
+      <div class="form">
+        <h4>Report user</h4>
+        <div>
+            If this account has been used to make mean or inappropriate comments or projects, click report on the comment or project to let us know. Otherwise, please explain what's going on using this form. To learn what is or isn't ok for Scratch, check out our <a href="/community_guidelines" target="_blank">community guidelines.</a>
+        </div>
+        <form class="form-horizontal">
+            <textarea placeholder="Type reason here"></textarea>
+            
+            <button type="button" data-control="submit">Send</button>
+        </form>
+      </div>
+      <div class="message">
+          Thank you for sending us feedback on this user.
+          Your feedback will be reviewed by an administrator.
+      </div>
+  </div>
+  <div data-control="close" class="close">x</div>
+  <div class="clearfix"></div>
+</script>
+
+
+
+
+
+    
+     
+    
+       
+    <script type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/registration/main.js"></script> 
+    
+
+    
+  <script>
+    
+var Scratch = Scratch || {};
+Scratch.INIT_DATA = Scratch.INIT_DATA || {};
+
+
+
+Scratch.INIT_DATA.ADMIN = false;
+Scratch.INIT_DATA.LOGGED_IN_USER = {
+  
+  options: {
+     
+    
+  
+
+  
+
+
+  },
+};
+
+
+
+Scratch.INIT_DATA.PROFILE = {
+  model: {
+    id: '08jackt',
+    userId: 39126,
+    username: '08jackt',
+    thumbnail_url: '//cdn.scratch.mit.edu/static/site/users/avatars/3/9126.png',
+  },
+  related_counts: {
+  },
+   
+  featuredProject: {
+    title: 'Bye Scratch',
+    id: 2255189, 
+    creator: '08jackt',
+    isPublished: true,
+  },
+ 
+
+}  
+
+
+Scratch.INIT_DATA.IS_IP_BANNED = false;
+
+Scratch.ALERT_MSGS = {
+  'error': 'Oops! Something went wrong',
+  'inappropriate-generic': 'Hmm...the bad word detector thinks there is a problem with your text. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'inappropriate-comment': 'Hmm...the bad word detector thinks there is a problem with your comment. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'empty-comment': "You can't post an empty comment!",
+  'delete_comment': '<div title="Delete Comment?"><p>Are you sure you want to delete this comment? If the comment is mean or disrespectful, please click report instead, to let the Scratch Team know about it.</p></div>',
+  'report_comment': '<div title="Report Comment?"></p>Are you sure you want to report this comment?</p></div>',
+  'followed': 'You are now following ',
+  'unfollowed': 'You are no longer following ',
+  'comment-spam': "Hmm, seems like you've posted the same comment a bunch of times. Please don't spam.",
+  'comment-flood': "Woah, seems like you're commenting really quickly. Please wait 30 seconds between posts.",
+  'comment-muted': "Hmm, the filterbot is pretty sure your recent comments weren't ok for Scratch, so your account has been muted for the rest of the day. :/",
+  'comment-unconstructive': "Hmm, the filterbot thinks your comment may be mean or disrespectful. Remember, most projects on Scratch are made by people who are just learning how to program. Read the <a href='/community_guidelines'>community guidelines</a>, and be nice.",
+  'comment-disallowed': "Hmm, it looks like comments have been turned off for this page. :/",
+  'project-complaint-length': "That's too short. Please describe in detail what's inappropriate or disrespectful about the project.",
+  
+
+  'bio-changed': 'Changes saved',
+  'status-changed': 'Changes saved', 
+  'thumbnail-changed': 'Thumbnail changed',
+  'featured-updated': 'Featured project updated',
+
+}
+
+
+  </script>
+  
+    <script type="text/javascript" src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/global.js"></script>
+    <script>
+      Scratch.NotificationPollTime = 90000;
+    </script>
+    
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/userprofile/main.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/userprofile/models.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/userprofile/views.js"></script>
+<script src="//cdn.scratch.mit.edu/scratchr2/static/__1381524284__//js/apps/userprofile/models/user-detail.js"></script>
+
+    
+    
+    <script>
+      $('#topnav .messages').notificationsAlert();
+    </script>
+    
+  </body>
+</html>

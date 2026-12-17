@@ -1,0 +1,197 @@
+9 sprites. Saved from project 1668800.
+
+==== Stage (1 scripts) ====
+when @greenFlag clicked
+set [Points v] to [0]
+
+==== Gun (3 scripts) ====
+when @greenFlag clicked
+set [ammo v] to [50]
+switch costume to [possibality v]
+forever
+    if <<(ammo) \> [0]> and <mouse down?>> then
+        switch costume to [possibality1 v]
+        start sound [scout_fire-1 v]
+        wait (0.1) seconds
+        change [ammo v] by (-1)
+        switch costume to [possibality v]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <<(ammo) = [0]> or <key [space v] pressed?>> then
+        switch costume to [possibality v]
+        start sound [de_clipin v]
+        wait (0.5) seconds
+        start sound [de_clipin v]
+        switch costume to [possibality v]
+        set [ammo v] to [50]
+    end
+end
+
+when @greenFlag clicked
+forever
+    go to [front v] layer
+end
+
+==== Aimer (3 scripts) ====
+when @greenFlag clicked
+forever
+    set x to (mouse x)
+end
+
+when @greenFlag clicked
+forever
+    set y to (mouse y)
+end
+
+when @greenFlag clicked
+go to [front v] layer
+
+==== Soilder1 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder2 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder3 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder4 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder5 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder6 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show
+
+==== Soilder7 (3 scripts) ====
+when @greenFlag clicked
+forever
+    if <<touching [Aimer v]?> and <mouse down?>> then
+        change [Points v] by (100)
+        switch costume to [costume2 v]
+        wait (0.1) seconds
+        switch costume to [costume3 v]
+        wait (0.1) seconds
+        switch costume to [costume4 v]
+        wait (2.1) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when @greenFlag clicked
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+show

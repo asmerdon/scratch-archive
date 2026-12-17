@@ -1,0 +1,362 @@
+10 sprites. Saved from project 1621853.
+
+==== Stage (4 scripts) ====
+when @greenFlag clicked
+switch backdrop to [TITLE v]
+
+when I receive [START v]
+switch backdrop to [LEVEL1 v]
+
+when @greenFlag clicked
+forever
+    play sound [tutorial v] until done
+end
+
+(pick random (1) to (10))
+
+==== Sprite1 (4 scripts) ====
+when @greenFlag clicked
+go to x: (-17) y: (95)
+show
+
+when @greenFlag clicked
+forever
+    wait (0.4) seconds
+    next costume
+end
+
+when I receive [START v]
+hide
+
+when @greenFlag clicked
+set [Score v] to [0]
+
+==== Sprite2 (3 scripts) ====
+when @greenFlag clicked
+go to x: (-26) y: (-143)
+switch costume to [costume1 v]
+show
+
+when @greenFlag clicked
+forever
+    wait (0.4) seconds
+    next costume
+end
+
+when I receive [START v]
+hide
+
+==== Sprite3 (7 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [START v]
+set [KVelocityX v] to [0]
+set [KVelocityY v] to [0]
+set [KMax Speed v] to [20]
+forever
+    if <not <(Shield) = [1]>> then
+        if <<key [right arrow v] pressed?> and <([abs v] of (KVelocityX)::operators) \< (KMax Speed)>> then
+            change [KVelocityX v] by (1)
+            set [KDirection v] to [1]
+            point in direction (90)
+        end
+        if <<key [left arrow v] pressed?> and <([abs v] of (KVelocityX)::operators) \< (KMax Speed)>> then
+            change [KVelocityX v] by (-1)
+            set [KDirection v] to [0]
+            point in direction (-90)
+        end
+    end
+    if <touching color [#000008]?> then
+        set [KVelocityY v] to [1]
+        if <not <(Shield) = [1]>> then
+            if <key [up arrow v] pressed?> then
+                set [KVelocityY v] to [14]
+            end
+        end
+    end
+    set [KVelocityX v] to ((KVelocityX) * (0.8))
+    change [KVelocityY v] by (-1)
+    change x by (KVelocityX)
+    change y by (KVelocityY)
+    if on edge, bounce
+end
+
+when I receive [START v]
+go to x: (-207) y: (-134)
+show
+forever
+    switch costume to [stand v]
+    if <not <(Shield) = [1]>> then
+        if <<key [left arrow v] pressed?> or <key [right arrow v] pressed?>> then
+            switch costume to [run v]
+            wait (0.1) seconds
+            switch costume to [run1 v]
+            wait (0.1) seconds
+            switch costume to [run2 v]
+            wait (0.1) seconds
+            switch costume to [run3 v]
+            wait (0.1) seconds
+        end
+        if <key [up arrow v] pressed?> then
+            start sound [JumpSound v]
+            switch costume to [jump v]
+            wait until <touching color [#000008]?>
+        end
+        if <key [x v] pressed?> then
+            switch costume to [attackc v]
+            wait (0.1) seconds
+        end
+        if <key [z v] pressed?> then
+            start sound [hitb v]
+            switch costume to [attacka v]
+            wait (0.2) seconds
+            wait until <touching color [#000008]?>
+        end
+    end
+end
+
+when I receive [START v]
+forever
+    if <key [up arrow v] pressed?> then
+        if <not <touching color [#000008]?>> then
+            switch costume to [jump v]
+        end
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite13 v]?> then
+        change [Coins v] by (1)
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite8 v]?> then
+        broadcast [GAME OVER v]
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite15 v]?> then
+        broadcast [GAME OVER v]
+    end
+end
+
+==== Sprite4 (4 scripts) ====
+when @greenFlag clicked
+hide
+forever
+    if <not <(Shield) = [1]>> then
+        if <key [x v] pressed?> then
+            start sound [hitc4 v]
+            wait (0.1) seconds
+            if <(KDirection) = [1]> then
+                point in direction (90)
+                go to x: (([x position v] of [Sprite3 v]::sensing) + (13)) y: (([y position v] of [Sprite3 v]::sensing) - (1))
+                show
+                repeat (25)
+                    move (10) steps
+                end
+                hide
+                start sound [Dr Mario Capsule v]
+            end
+            if <(KDirection) = [0]> then
+                point in direction (-90)
+                go to x: (([x position v] of [Sprite3 v]::sensing) - (13)) y: (([y position v] of [Sprite3 v]::sensing) - (1))
+                show
+                repeat (25)
+                    move (10) steps
+                end
+                hide
+                start sound [Dr Mario Capsule v]
+            end
+        end
+    end
+end
+
+when @greenFlag clicked
+forever
+    wait (0.09) seconds
+    next costume
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite8 v]?> then
+        change [Score v] by (1)
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite15 v]?> then
+        change [Score v] by (1)
+    end
+end
+
+==== Sprite5 (5 scripts) ====
+when @greenFlag clicked
+go to x: (-10) y: (-44)
+show
+
+when @greenFlag clicked
+forever
+    if <not <touching [mouse-pointer v]?>> then
+        set [ghost v] effect to (50)::looks
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [mouse-pointer v]?> then
+        clear graphic effects
+    end
+end
+
+when this sprite clicked
+broadcast [START v]
+
+when I receive [START v]
+hide
+
+==== Sprite6 (2 scripts) ====
+when @greenFlag clicked
+go to x: (-9) y: (27)
+show
+
+when I receive [START v]
+hide
+
+==== Sprite8 (8 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [START v]
+show
+
+when @greenFlag clicked
+forever
+    point towards [Sprite3 v]
+    move (1) steps
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        hide
+    end
+end
+
+when @greenFlag clicked
+go to x: (155) y: (123)
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        hide
+        wait (2) seconds
+        show
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        go to x: (pick random (-150) to (150)) y: (pick random (-150) to (150))
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        change [Score v] by (1)
+    end
+end
+
+==== Sprite13 (6 scripts) ====
+when @greenFlag clicked
+forever
+    wait (0.3) seconds
+    next costume
+end
+
+when @greenFlag clicked
+hide
+
+when I receive [START v]
+show
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite3 v]?> then
+        hide
+    end
+end
+
+when @greenFlag clicked
+set [Coins v] to [0]
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite3 v]?> then
+        change [Coins v] by (1)
+    end
+end
+
+==== Sprite14 (2 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [GAME OVER v]
+show
+stop [all v]
+
+==== Sprite15 (8 scripts) ====
+when @greenFlag clicked
+hide
+
+when I receive [START v]
+show
+
+when @greenFlag clicked
+forever
+    point towards [Sprite3 v]
+    move (1) steps
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        hide
+    end
+end
+
+when @greenFlag clicked
+go to x: (145) y: (-132)
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        hide
+        wait (2) seconds
+        show
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        go to x: (pick random (-150) to (150)) y: (pick random (-150) to (150))
+    end
+end
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite4 v]?> then
+        change [Score v] by (1)
+    end
+end

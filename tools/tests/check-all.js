@@ -1,0 +1,16 @@
+const p=require('puppeteer-core'),fs=require('fs');(async()=>{
+const ids=fs.readdirSync('H:/Internet Archive/Scratch Archive/raw/projects').filter(i=>fs.existsSync(`H:/Internet Archive/Scratch Archive/raw/projects/${i}/project.bin`));
+const only=process.argv.slice(3);const out=process.argv[2];fs.mkdirSync(out,{recursive:true});const res=[];let ext=0;
+const b=await p.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--mute-audio','--autoplay-policy=no-user-gesture-required','--use-angle=swiftshader','--enable-unsafe-swiftshader','--host-resolver-rules=MAP * ~NOTFOUND , EXCLUDE localhost']});
+async function one(id){const g=await b.newPage();await g.setViewport({width:860,height:700});const r={id,http:[],err:[]};
+g.on('request',q=>{if(!/^(http:\/\/localhost:8311|data:|blob:)/.test(q.url())){ext++;r.err.push('EXTERNAL '+q.url().slice(0,100))}});
+g.on('response',q=>{if(q.status()>=400)r.http.push(q.url().split('/').pop())});g.on('pageerror',e=>r.err.push(String(e).slice(0,160)));g.on('console',m=>{if(m.type()=='error'&&!/Failed to load resource/.test(m.text()))r.err.push(m.text().slice(0,160))});
+try{const t=Date.now();await g.goto(`http://localhost:8311/projects/${id}.html`);await g.bringToFront();await g.waitForFunction(()=>document.body.dataset.player,{timeout:90000});r.load=Date.now()-t;r.state=await g.evaluate(()=>document.body.dataset.player);
+await g.evaluate(()=>{const e=player.vm.runtime.audioEngine,a=e.audioContext.createAnalyser();e.inputNode.connect(a);window.peak=0;const d=new Float32Array(a.fftSize);setInterval(()=>{a.getFloatTimeDomainData(d);for(const x of d)peak=Math.max(peak,Math.abs(x))},40);window.said=[];player.vm.runtime.on('SAY',(t,y,m)=>0)});
+await g.click('#cover');await new Promise(r=>setTimeout(r,3500));const el=await g.$('#screen');await el.screenshot({path:`${out}/${id}_a.png`});
+await g.mouse.click(310,330);for(const k of ['Space','ArrowRight','ArrowUp','Enter']){await g.keyboard.down(k);await new Promise(r=>setTimeout(r,350));await g.keyboard.up(k)}
+await new Promise(r=>setTimeout(r,1200));await el.screenshot({path:`${out}/${id}_b.png`});
+Object.assign(r,await g.evaluate(()=>{const T=player.vm.runtime.targets.filter(t=>t.isOriginal);const c=T.flatMap(t=>t.getCostumes()),s=T.flatMap(t=>t.getSounds());const ops=new Set(T.flatMap(t=>Object.values(t.blocks._blocks).map(b=>b.opcode)));return{title:document.title.slice(10),costumes:c.length,badC:c.filter(x=>x.broken||x.skinId==null).length,sounds:s.length,badS:s.filter(x=>x.broken||!x.soundId).length,peak:+peak.toFixed(3),threads:player.vm.runtime.threads.length,playsSound:[...ops].some(o=>/^sound_play|music_/.test(o))}}))}
+catch(e){r.err.push('TEST '+String(e).slice(0,200))}await g.close();r.err=[...new Set(r.err)].slice(0,5);res.push(r);
+const bad=r.state!='ready'||r.badC||r.badS||r.err.length||r.http.length;console.log((bad?'!! ':'ok ')+id,r.title,`load ${r.load}ms costumes ${r.costumes}(${r.badC} bad) sounds ${r.sounds}(${r.badS} bad) uses sound ${r.playsSound} peak ${r.peak} threads ${r.threads}`,bad?JSON.stringify([r.http,r.err]):'')}
+for(const id of ids)if(!only.length||only.includes(id))await one(id);console.log('external requests',ext);fs.writeFileSync(out+'/results.json',JSON.stringify(res,null,1));await b.close()})()

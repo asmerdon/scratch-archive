@@ -1,0 +1,1364 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+     
+    <meta name="google-site-verification" content="m_3TAXDreGTFyoYnEmU9mcKB4Xtw5mw6yRkuJtXRKxM" />
+    <title>McDonald&#39;s Tycoon on Scratch</title>
+    
+
+
+
+
+<meta property="og:type" content="website" />
+<meta property="og:description" content="Make games, stories and interactive art with Scratch. (scratch.mit.edu)"/>
+<meta property="og:image" content="http://cdn.scratch.mit.edu/get_image/project/1641547_200x200.png?v=1368052233.77"/>
+<meta property="og:title" content="Scratch - McDonald&#39;s Tycoon"/>
+<meta property="og:url" content="http://scratch.mit.edu/projects/1641547/" />
+
+
+
+    
+        <link href="http://scratch.mit.edu/scratchr2/static/__1372370663__/css/main.c5517e6bb22f.css" rel="stylesheet" type="text/css" />
+   
+   <link rel="stylesheet" href="http://scratch.mit.edu/scratchr2/static/__1372370663__//css/handheld.css" media="handheld, only screen and (max-device-width:480px)"/>
+
+    
+    
+        <link href="http://scratch.mit.edu/scratchr2/static/__1372370663__/css/project_base.e35d1fada65a.css" rel="stylesheet" type="text/css" />
+    
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/themes/base/jquery-ui.css" rel="stylesheet">
+
+    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script> 
+    <script type="text/javascript" src="http://cdn.getsentry.com/lib/raven-js/raven-0.6.min.js"></script> <!-- depends on jquery -->
+    <script>
+      window.console||(window.console={log:$.noop,error:$.noop,debug:$.noop}); // ensure console fails gracefully when missing
+      // define _gaq here to log errors with GA. ga.js script gets loaded furthe down
+      var _gaq = window._gaq || [];
+      _gaq.push(['_setAccount', 'UA-30688952-1']);
+      _gaq.push(['_trackPageview']);
+      
+      if(!location.port){ // if not on a developer port
+        (function(){
+          Raven.config('https://e359fd9a45c94dc39a46744c1a76ec2b@app.getsentry.com/3893'); // configure GetSentry
+          var oldWindowOnError = window.onerror; // need this for window.onerror to work correctly in IE8.
+          window.onerror = function(msg,file,lineNum){// catch & report any errors in window.onerror supporting browsers.
+            _gaq.push(['_trackEvent', 'Error_JavaScript', msg + '  file:' + file + '  line:' + lineNum ]); // track errors with GA since
+      
+            //if we're on jiggler throw the error to the user
+            if(location.host.indexOf('jiggler') > -1) {
+              if(oldWindowOnError) oldWindowOnError(msg,file,lineNum);
+              return false;
+            }
+            console.log('WINDOW.ONERROR ','msg: ',msg,'file: ',file,'lineNum: ',lineNum); // otherwise log it
+            return true; // and capture it so code continues
+          };
+        })();
+        }
+    </script>
+
+    <script>
+    var _prum = [['id', '51af8ebfabe53d9e08000000'],
+                 ['mark', 'firstbyte', (new Date()).getTime()]];
+    (function() {
+        var s = document.getElementsByTagName('script')[0]
+          , p = document.createElement('script');
+        p.async = 'async';
+        p.src = '//rum-static.pingdom.net/prum.min.js';
+        s.parentNode.insertBefore(p, s);
+    })();
+    </script>
+
+  </head>
+  
+  <body class="
+white
+" >
+    <!--[if lt IE 8]>
+      <p class="upgrade-browser">Scratch 2.0 only supports IE8 and above. To use the site, <a href="http://browsehappy.com/">upgrade your browser today</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a>.</p>
+    <![endif]-->
+    <div id="pagewrapper">
+       
+      
+      <div id="topnav" >
+        <div class="container">
+          <a href="/" class="logo"><span class="scratch"></span></a>
+          <ul class="site-nav">
+            <li><a id="project-create" href="/projects/editor/?tip_bar=getStarted">Create</a></li><li><a href="/explore/?date=this_month">Explore</a></li><li><a href="/discuss/">Discuss</a></li><li class="last"><a href="/help/">Help</a></li>
+          </ul>
+            <form class="search" action="/search/projects/" method="get" class="search">
+            <input type="submit" class="glass" value="">
+	    
+	    <input type="text" placeholder="Search" name="q">
+               
+              <input type="hidden" name="date" value="anytime">
+          <input type="hidden" name="sort_by" value="datetime_shared">
+          </form>
+            
+      <ul class="account-nav" >
+            <li class="join-scratch" data-control="registration"><span class=""><span>Join Scratch</span></span></li><li id="login-dropdown" class="sign-in dropdown"><span data-toggle="dropdown" class="dropdown-toggle"><span>Sign in</span></span><div class="popover bottom dropdown-menu"><div class="arrow"></div><div class="popover-content"><form method="post" id="login" action="#"><label for="username">Username</label><input type="text" id="login_dropdown_username" name="username" maxlength="30" class="wide username" /><label for="password" class="password">Password</label><input type="password" name="password" class="wide password" /><div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='QPTxRn95HwIP6yjJpqoBlphDtu9vH9M6' /></div><div class="ajax-loader" style="display:none; float: left;"></div><button type="submit">Sign in</button><span class="forgot-password"><a href="/accounts/password_reset/">Forgot password?</a></span><div class="error"></div></form></div></div></li><li data-control="modal-login" class="sign-in mobile"><span>Sign in</span></li>
+          </ul>
+          
+        </div>
+      </div> 
+        
+    
+        
+        <div class="container" id="content">
+	
+	
+        
+         
+	
+	
+        <div id="alert-view"></div>
+        
+
+
+
+
+
+<div class="showcase" id="project" data-project-id="1641547">
+  <div class="box">
+    <div class="box-head">
+      
+      <div class="header-text">
+        
+<h2 id="title">McDonald&#39;s Tycoon</h2>
+
+        <div id="author">
+           by
+          <a href="/users/dasbloekendeschaf/"><span id="owner">dasbloekendeschaf</span></a>
+        </div>
+      </div>
+      
+  
+
+      <div class="buttons">
+        <div id="editor-stats">
+        <div class="stat"><span class="count" id="script-count">&nbsp;</span> scripts</div>
+        <div class="stat"><span class="count" id="sprite-count">&nbsp;</span> sprites</div>
+        </div>
+        <a href="#editor">
+          <div class="button" id="see-inside">
+              <span class="see-inside icon white">See inside</span>
+          </div>
+        </a>
+    </div>
+      
+    </div>
+    <div class="box-content">
+      <div class="stage">
+        <div id="player" class="player">
+        
+        <!-- Start template projects/public.html project-swf -->
+          <!-- Start template project/includes/flash_player_object.html -->
+    <script>
+      // enables the SWF to log errors
+      function JSthrowError(e) {
+        if (window.onerror) window.onerror(e, 'swf', 0);
+        else console.error(e);
+      }
+    </script>
+
+    <script>
+      // ensure JSeditorReady exists when the SWF calls it.
+      // THIS MUST BE BEFORE THE SWF IN THE HTML FOR IE TO LOAD CACHED PROJECTS
+      // The rest of the SWF functions are defined in js/apps/projects/scratch_app.js
+      window.SWFready=$.Deferred(); // Deferred makes sure we don't call ASSetEditMode before SWF is ready.
+      function JSeditorReady() {
+        console.log('swfReady');
+        SWFready.resolve();
+        return true;
+      }
+    </script>
+
+      <object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" width="100%" height="100%" id="scratch" style="visibility:visible">
+        <param name="movie" value="/scratchr2/static/__1372370663__/Scratch.swf" />
+        <param name="allowScriptAccess" value="always" />
+        <param name="allowFullScreen" value="true" />
+        <param name="wmode" value="opaque" /> <!--should be opaque in order for IE to render its z-index correctly -->
+        <param name="menu" value="false">
+        <!--[if !IE]>-->
+        <object type="application/x-shockwave-flash" data="/scratchr2/static/__1372370663__/Scratch.swf" width="100%" height="100%"  style="visibility:visible">
+          <param name="movie" value="/scratchr2/static/__1372370663__/Scratch.swf" />
+          <param name="allowScriptAccess" value="always">
+          <param name="allowFullScreen" value="true">
+          <param name="wmode" value="opaque">
+          <param name="menu" value="false">
+        <!--<![endif]-->
+          <div style="text-align:center;margin:10px;">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/164/1547.png" style="height:179px;"/>
+            <p style="color:#aaa;font-size:22px;margin-top:14px;line-height:28px;">Oh Noes! Scratch project cannot display.<br/>Flash player is disabled or missing.</p>
+            <a href="http://www.adobe.com/go/getflashplayer">
+              <img src="http://www.adobe.com/images/shared/download_buttons/get_flash_player.gif" alt="Get Adobe Flash player" target="_blank" />
+            </a>
+          </div>      
+        <!--[if !IE]>-->
+        </object>
+        <!--<![endif]-->
+      </object>
+<!-- End template project/includes/flash_player_object.html -->
+
+        <!-- End template projects/public.html project-swf -->
+        
+        </div>
+      </div>
+      <div id="info" class="info">
+        
+        <div class="dynamic">
+          
+
+
+          
+<div class="text-block">
+    <b>Notes and Credits </b>
+  <div id="description" class="read-only instructions">
+    <div class="scrollbar"><div class="track"><div class="thumb"><div class="end"></div></div></div></div>
+    <div class="viewport">
+      <div class="overview">
+        <p><p>Version 1.4.2</p></p>
+      </div>
+    </div>
+  </div>
+ </div>
+
+        </div>
+        <div id="fixed" class="fixed">
+          
+          
+          
+          
+
+<div id="project-tags" class="has-tags">
+  <div class="tag-box">
+    
+      <span class="tag"><a href="">food</a></span>
+    
+      <span class="tag"><a href="">game</a></span>
+    
+      <span class="tag"><a href="">spiel</a></span>
+    
+  </div>
+</div>
+
+
+          <div class="dates">
+          
+          <span class="date-shared">
+            <a href="/help/faq/#remix" class="copyright"></a>
+            
+Shared: 7 Mar 2011
+
+          </span>
+      <span class="date-updated">Modified: 7 Mar 2011</span>
+          
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="actions clearfix">
+        
+        <div id="stats" class="active">
+          <div class="action tooltip top first" data-control="modal-login" data-stat="favoriters" data-add="true">
+            <span class="hovertext"><span class="arrow"></span>Favorite this project</span>
+            <span class="favorite icon" data-content="fav-count">
+              85
+            </span>
+          </div>
+
+          <div class="action tooltip top" id="love-this" data-control="modal-login" data-stat="lovers" data-add="true">
+            <span class="hovertext"><span class="arrow"></span>Love this project</span>
+            <span class="love icon" data-content="love-count">
+              103</span>
+          </div>
+
+          
+
+<div class="action tooltip top" id="share-to">
+  <span class="hovertext"><span class="arrow"></span> Share project on other websites</span>
+  <span class="dropdown-toggle text black" data-control="open-share-to">Share to<span class="caret"></span></span>
+</div>
+
+
+
+
+          <div class="stats">
+            <div id="total-views" class="first action tooltip top grey">
+              <span class="hovertext"><span class="arrow"></span>Total views</span>
+              <span class="icon views">3213</span>
+            </div>
+            <div class="action last tooltip top grey">
+              <span class="hovertext"><span class="arrow"></span>View the remix tree</span>
+              <a href="/projects/1641547/remixtree/" class="remix-tree" onclick="on_click_remixtree(1641547, window.location.pathname, '/projects/1641547/remixtree/', 1641547);">
+                <span class="icon remix-tree">&nbsp;12</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="player-box-footer-module" id="player-box-footer">
+</div>
+
+<div id="add-to-menu"  class="player-box-footer-module hide page">
+  <div class="section first">
+  <h4>Add this project to studios you curate</h4>
+    Just check the studio you wish to add to from the list below
+  <div class="studio-list">
+    <ul>
+      <div class="next-page" data-url="/site-api/galleries/curated_by/1/"></div>
+    </ul>
+  </div>
+</div>
+  <div class="close">x</div>
+</div>
+
+<div id="share-to-menu"  class="player-box-footer-module hide page">
+  <div class="section embed first">
+    <h4>Embed</h4> 
+    <form class="form-horizontal">
+    <textarea id="embed-textarea" width="98%">
+      <iframe allowtransparency="true" width="485" height="402" src="http://scratch.mit.edu/projects/embed/1641547/" frameborder="0" allowfullscreen></iframe>
+    </textarea>
+    <span class="small-text">Copy and paste the embed code above.</span>
+    </form>
+  </div>
+  <div class="section social">
+    <h4>Share to</h4>
+    <a class="social-icon facebook" href="http://www.facebook.com/sharer.php?u=http://scratch.mit.edu/projects/1641547/" target+"blank"></a>
+    <a class="social-icon twitter" href="http://twitter.com/intent/tweet?original_referer=http://scratch.mit.edu/projects/1641547/&text=http://scratch.mit.edu/projects/1641547/ made w/ Scratch" target+"blank"></a>
+    
+  </div>
+<div class="section download hide" id="old-scratch-project">
+  <h4>Download 1.4 Project</h4>
+  <a class="grey button" href=""><span class="text">Download code</span></a>
+</div>
+<div class="close">x</div>
+</div>
+
+
+
+
+
+<div class="cols related">
+  <div class="col-11">
+    <div class="box">
+      <div class="box-head">
+        <h4><span class="icon-sm comment black"></span>Comments (232)</h4>
+      </div>
+      <div class="box-content">
+        
+            
+
+
+<div id="comments">
+  <div id="comment-form">
+    
+    
+        <form id="main-post-form">
+        <div class="control-group tooltip right">
+            
+            <textarea name="content" placeholder="Leave a comment" data-control="modal-login"></textarea>
+            
+            <span id="comment-alert" class="hovertext error" data-control="error" data-content="comment-error"><span class="arrow"></span><span class="text"></span></span>
+            <span class="small-text">You have <span id="chars-left">500</span> characters left.</span>
+        </div>
+        <div class="control-group">
+            <div class="button small" data-control="modal-login" data-parent-thread="" data-commentee-id=""><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+            <span class="notification"></span>
+        </div>
+        </form>
+    
+  </div>
+  <div>
+    <ul class="comments" data-content="comments">
+      <li id="comments-loading" class="top-level-reply"><span>Comments loading...</span></li>
+    </ul>
+  </div>
+</div>
+
+        
+      </div>
+    </div>
+  </div>
+
+  <div class="col-5">
+    
+    <div class="box">
+      <div class="box-head">
+        <h4><span class="icon-sm remix black"></span>Remixes (11)</h4>
+    <a href="remixes" class="right" onclick="on_click_remixes(window.location.pathname, '/projects/1641547/remixtree/', 1641547);">View all</a>
+      </div>
+      <div class="box-content grey">
+        <ul class="media-col">
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/11176879/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/11176879/', 1641547, 11176879);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/1117/6879.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/11176879/" onclick="on_click_remixbar(window.location.pathname, '/projects/11176879/', 1641547, 11176879);">McDonald&#39;s Tycoon remix</a></span>
+          <span class="owner">by Vanessa99</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/11166792/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/11166792/', 1641547, 11166792);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/1116/6792.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/11166792/" onclick="on_click_remixbar(window.location.pathname, '/projects/11166792/', 1641547, 11166792);">McDonald Tycoon</a></span>
+          <span class="owner">by montypython986</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/10576594/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/10576594/', 1641547, 10576594);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/1057/6594.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/10576594/" onclick="on_click_remixbar(window.location.pathname, '/projects/10576594/', 1641547, 10576594);">McDonald&#39;s Tycoon remix</a></span>
+          <span class="owner">by karel_s_on</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/3191968/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/3191968/', 1641547, 3191968);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/319/1968.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/3191968/" onclick="on_click_remixbar(window.location.pathname, '/projects/3191968/', 1641547, 3191968);">McDonald&#39;s Tycoon</a></span>
+          <span class="owner">by freedom1</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/10293199/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/10293199/', 1641547, 10293199);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/1029/3199.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/10293199/" onclick="on_click_remixbar(window.location.pathname, '/projects/10293199/', 1641547, 10293199);">McDonald&#39;s Tycoon Revived! V1.2.1</a></span>
+          <span class="owner">by Jamer1</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2928153/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/2928153/', 1641547, 2928153);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/292/8153.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2928153/" onclick="on_click_remixbar(window.location.pathname, '/projects/2928153/', 1641547, 2928153);">Snack Shop Tycoon</a></span>
+          <span class="owner">by FreeFlashGames</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2348550/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/2348550/', 1641547, 2348550);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/234/8550.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2348550/" onclick="on_click_remixbar(window.location.pathname, '/projects/2348550/', 1641547, 2348550);">McDonald&#39;s Tycoon (demo)</a></span>
+          <span class="owner">by freedom1</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/2013970/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/2013970/', 1641547, 2013970);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/201/3970.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/2013970/" onclick="on_click_remixbar(window.location.pathname, '/projects/2013970/', 1641547, 2013970);">McDonald&#39;s Tycoon[1]</a></span>
+          <span class="owner">by Cheatsguru</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1928038/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/1928038/', 1641547, 1928038);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/192/8038.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1928038/" onclick="on_click_remixbar(window.location.pathname, '/projects/1928038/', 1641547, 1928038);">McDonald&#39;s Tycoon, edited version</a></span>
+          <span class="owner">by biblelover</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+          <li>
+          <div class="project thumb">
+          <a href="/projects/1925944/" class="image" onclick="on_click_remixbar(window.location.pathname, '/projects/1925944/', 1641547, 1925944);">
+            <img src="http://cdn.scratch.mit.edu/static/site/projects/thumbnails/192/5944.png" class="image">
+          </a>
+          <span class="title"><a href="/projects/1925944/" onclick="on_click_remixbar(window.location.pathname, '/projects/1925944/', 1641547, 1925944);">McDonald&#39;s Tycoon Hacked</a></span>
+          <span class="owner">by flurrbunny101</span>
+          
+          <span class="stats"></span>
+          
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+    
+
+
+    
+    <div class="box galleries" id="galleries">
+      <div class="box-head">
+        <h4><span class="icon-sm studio black"></span>Studios  (294)</h4>
+    <a href="studios" class="right">View all</a>
+      </div>
+      <div class="box-content grey">
+        <ul class="media-col">
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/222256/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/222256_170x100.png?v=1372005276.99" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/222256/">Projects to be Curated!
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/220455/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/220455_170x100.png?v=1372562563.48" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/220455/">Projects as Good as Unicorns Studio
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/214564/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/project/1641547_170x100.png?v=1368052233.77" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/214564/">Untitled Studio
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/206598/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/project/10117497_170x100.png?v=1371043582.08" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/206598/">Playable games
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/204794/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/204794_170x100.png?v=1368304816.45" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/204794/">1,000,000 PROJECTS
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/203783/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/project/10843942_170x100.png?v=1371161716.05" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/203783/">Awsomely Awesome Stuff I LUV CHEESE
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/166166/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/166166_170x100.png?v=1367965013.84" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/166166/">Lots of projects!!!
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/161573/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/161573_170x100.png?v=1367964903.7" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/161573/"> Kierseyna Gamecade!!!
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/145516/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/145516_170x100.png?v=1367964405.5" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/145516/">mega stuff101
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+          
+
+<!-- templates/carousel/gallery-thumb.html -->
+<li class="gallery thumb item">
+  <a href="/studios/143594/" class="image">
+    <span class="image">
+      <img src="http://cdn.scratch.mit.edu/get_image/gallery/143594_170x100.png?v=1367964391.81" width="170" height="100" />
+    </span>
+    <span class="stats">
+      <span class="icon-sm studio white"></span>
+    </span>
+  </a>
+  <span class="title">
+    <a href="/studios/143594/">Add all of your projects! (This gallery is open for everyone!)
+    </a>
+  </span>
+</li>
+<!-- end templates/carousel/gallery-thumb.html -->
+
+          
+        </ul>
+      </div>
+    </div>
+    
+  </div>
+
+</div>
+
+
+
+<div class="modal hide" id="media-library">
+  <div class="modal-header" id="top-row">
+    	<span type="button" class="close" data-dismiss="modal">×</span>
+    	<div id="library-name" class="titlecase"></div>
+    
+  </div>
+  <div class="modal-body">
+    <div id="main">
+		<div id="left-column" class="inner">
+			<div id="filters">
+				<div id="category">
+					<h4>Category</h4>
+					<ul></ul>
+				</div>
+				<div id="theme">
+					<h4>Theme</h4>
+					<ul></ul>
+				</div>
+				<div id="type">
+					<h4>Type</h4>
+					<ul></ul>
+				</div>
+				<div id="features">
+					<h4>Features</h4>
+					<ul></ul>
+				</div>
+			</div>
+			<div id="sound"></div>
+		</div>
+		<div id="results-container" class="inner">
+			<ul id="results"></ul>
+			<div id="info-box">
+				<div id="selected-object">
+					<h4 id="object-name" class="titlecase">&nbsp</h4>
+					<div id="object-info">
+						<div id="sprite-counts">
+							<div id="scripts" class="count">&nbsp</div>
+							<div id="costumes" class="count">&nbsp</div>
+							<div id="sounds" class="count">&nbsp</div>
+						</div>
+						<div id="sprite-description">Description of the sprite</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div id="bottom-row">
+			<div id="cancel" class="inner"><span class="button small grey"><span>Cancel</span></span></div>
+			<div id="ok" class="inner"><span class="button small"><span>OK</span></span></div>
+		</div>
+	</div>
+  </div>
+</div>
+
+
+
+<div id="tip-bar"></div>
+
+        </div>
+    
+        
+        
+
+<div id="explore-bar">
+	<div id="explore-header" class="closed">
+		<div id="explore-header-closed">
+			<div class="header-text"><div id="open">&nbsp;&nbsp;</div><!-- <span id="new" class="foo">New!</span> -->More projects by dasbloekendeschaf</div>
+		</div>
+		<div id="explore-header-open" class="hidden">	
+			<div class="header-text">
+				<span id="creator-text" class="explore-by-text hidden" ></span>
+				<span id="remixes-text" class="explore-by-text hidden"></span>
+				<!-- <span id="location-text" class="explore-by-text hidden"></span> -->
+				<span id="galleries-text" class="explore-by-text hidden">Related Projects</span>
+			</div>
+			<div id="explore-buttons">
+				<span id="creator" class="explore_button button small grey"><span>Creator</span></span></a>
+			<span  id="remixes" class="explore_button button small grey"><span>Remixes</span></span></a>
+				<!--<span id="loves" class="explore_button button small grey"><span>Mutual Loves</span></span></a>-->
+				<!--<span id="location" class="explore_button button small grey"><span>Location</span></span></a> -->
+				<div id="galleries" class="explore_button dropdown button grey small">
+			    	<span class="dropdown-toggle black" data-toggle="dropdown">
+					<span class="selected">Studio</span> 
+			    		<span class="caret"></span>
+			    	</span>
+			      	<div class="dropdown-menu">
+			        	<ul id="gallery-list"></ul>
+			      	</div>
+			    </div>
+			</div>
+			<div id="close">&nbsp&nbsp</div>
+		</div>
+	</div>
+	<div id="related-projects" class="carousel">
+		<div id="inner" class="carousel-inner">
+			<ul class="list-container hidden " id="creator-list"><div class="ajax-loader"></div></ul>
+			<ul class="list-container hidden " id="remixes-list"><div class="ajax-loader"></div></ul>
+			<ul class="list-container hidden " id="galleries-list"></ul>
+			<!--<ul class="list-container hidden " id="loves-list"><div class="ajax-loader"></div></ul>-->
+			<!--<ul class="list-container hidden " id="location-list"><div class="ajax-loader"></div></ul>-->
+		</div>
+		<a class="carousel-control left arrow-left off" href="#related-projects" data-slide="prev">&lsaquo;</a>
+	  	<a class="carousel-control right arrow-right on" href="#related-projects" data-slide="next">&rsaquo;</a>
+	</div>
+</div>
+
+        
+    </div>
+    <div id="footer">
+      <div class="container">
+        <ul class="clearfix" id="footer-menu">
+          <li><a href ="/about">About</a></li>
+          <li><a href = "/educators">Educators</a></li>
+          <li><a href = "/parents">Parents</a></li>
+          <li><a href = "/community_guidelines">Community Guidelines</a></li>
+          <li><a href = "/DMCA">DMCA</a></li>
+          <li><a href = "/contact-us/">Contact Us</a></li>
+          <li>
+          <form action="/i18n/setlang/" method="post">
+            <div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='QPTxRn95HwIP6yjJpqoBlphDtu9vH9M6' /></div>
+          <select name="language" onchange='this.form.submit()'>
+            
+            <option value="en" >English</option>
+            
+            <option value="an" >Aragonés</option>
+            
+            <option value="id" >Bahasa Indonesia</option>
+            
+            <option value="ms" >Bahasa Melayu</option>
+            
+            <option value="ca" >Català</option>
+            
+            <option value="cs" >Česky</option>
+            
+            <option value="cy" >Cymraeg</option>
+            
+            <option value="da" >Dansk</option>
+            
+            <option value="de" >Deutsch</option>
+            
+            <option value="et" >Eesti</option>
+            
+            <option value="eo" >Esperanto</option>
+            
+            <option value="es" >Español</option>
+            
+            <option value="eu" >Euskera</option>
+            
+            <option value="fa-AF" >Dari</option>
+            
+            <option value="fr" >Français</option>
+            
+            <option value="fr-CA" >Français (Canada)</option>
+            
+            <option value="ga" >Gaeilge</option>
+            
+            <option value="hr" >Hrvatski</option>
+            
+            <option value="is" >Íslenska</option>
+            
+            <option value="it" >Italiano</option>
+            
+            <option value="rw" >Kinyarwanda</option>
+            
+            <option value="ku" >Kurdî</option>
+            
+            <option value="la" >Latina</option>
+            
+            <option value="lv" >Latviešu</option>
+            
+            <option value="lt" >Lietuvių</option>
+            
+            <option value="hu" >Magyar</option>
+            
+            <option value="nl" >Nederlands</option>
+            
+            <option value="nb" >Norsk Bokmål</option>
+            
+            <option value="pl" >Polski</option>
+            
+            <option value="pt" >Português</option>
+            
+            <option value="pt-br" >Português Brasileiro</option>
+            
+            <option value="ro" >Română</option>
+            
+            <option value="sk" >Slovenčina</option>
+            
+            <option value="sl" >Slovenščina</option>
+            
+            <option value="fi" >suomi</option>
+            
+            <option value="sv" >Svenska</option>
+            
+            <option value="nai" >Tepehuan</option>
+            
+            <option value="vi" >Tiếng Việt</option>
+            
+            <option value="tr" >Türkçe</option>
+            
+            <option value="ar" >العربية</option>
+            
+            <option value="bg" >Български</option>
+            
+            <option value="el" >Ελληνικά</option>
+            
+            <option value="fa" >فارسی</option>
+            
+            <option value="he" >עִבְרִית</option>
+            
+            <option value="hi" >हिन्दी</option>
+            
+            <option value="hy" >Հայերեն</option>
+            
+            <option value="ja" >日本語</option>
+            
+            <option value="ja-hr" >にほんご</option>
+            
+            <option value="km" >សំលៀកបំពាក</option>
+            
+            <option value="ko" >한국어</option>
+            
+            <option value="mk" >Македонски</option>
+            
+            <option value="mn" >Монгол хэл</option>
+            
+            <option value="mr" >मराठी</option>
+            
+            <option value="my" >မြန်မာဘာသာ</option>
+            
+            <option value="ru" >Русский</option>
+            
+            <option value="sr" >Српски</option>
+            
+            <option value="th" >ไทย</option>
+            
+            <option value="uk" >Українська</option>
+            
+            <option value="zh-cn" >简体中文</option>
+            
+            <option value="zh-TW" >正體中文</option>
+            
+          </select>
+        </form>
+        </li>
+        </ul>
+        <p>Scratch is a project of the Lifelong Kindergarten Group at the MIT Media Lab</p>
+      </div>
+    </div>
+    
+    
+    
+<!-- templates/modal-login.html block -->
+	    <div class="modal hide fade in" id="login-dialog" style="width: 450px">
+        <form method="post" action="/login/">
+          <div style='display:none'><input type='hidden' name='csrfmiddlewaretoken' value='QPTxRn95HwIP6yjJpqoBlphDtu9vH9M6' /></div>
+          <fieldset>
+            <div class="modal-header">
+              <a href="#" data-dismiss="modal" class="close">x
+              </a>
+	      <h3>Sign in</h3>
+            </div>
+            <div class="modal-body">
+            
+              <p id="join-msg" class="alert alert-info hide">Scratch 2.0 is currently in beta and only allowing logins from existing accounts. If you have a Scratch account created before <b>January 26th 2013</b>, login below. Otherwise, feel free to explore the beta, or click "Create" to try out the new project editor.</p>
+              <div class="control-group">
+		      <label class="control-label" for="username">Username
+                </label>
+                <div class="controls">
+                  <input class="username" type="text" name="username" maxlength="30" />
+                </div>
+              </div>
+              <div class="control-group">
+		      <label class="control-label" for="password">Password
+                </label>
+                <div class="controls">
+                  <input type="password" name="password" class="password" />
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <span class="error">
+              </span>
+              <div class="buttons-right">
+                <button class="button primary" type="submit">Sign in</button> 
+                
+		<a data-control="registration">Or Join Scratch</a>
+                
+              </div>
+            </div>
+           
+          </fieldset>
+        </form>
+      </div>
+<!-- end templates/modal-login.html -->
+
+    
+    <div class="modal hide fade" data-backdrop="static" id="registration">
+    </div>
+    
+    
+    
+     
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.16/jquery-ui.min.js"></script>
+
+
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__/js/main.1f899968454c.js" charset="utf-8"></script>
+
+  
+  <script type="text/javascript">
+    // load gaq script
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  </script>
+  <script>
+    $(document).ready(function(){
+      $('.slider-carousel').sliderCarousel();
+    });
+  </script>
+
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__/js/base.ddb98c1dfb08.js" charset="utf-8"></script>
+    
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/swfobject.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/carousel.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/explore-bar.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/lib/humane.min.js"></script>
+
+<script>
+  backbone_data = {
+    project:  {
+      
+      pk: null,
+      fields: {},
+      
+    },
+  };
+
+  data = {
+   
+    user: {
+      username: '',
+      id: null
+    },
+    
+    
+    project: {
+      id: 1641547,
+      parentId: null,
+      creator: 'dasbloekendeschaf',
+      title: 'McDonald\u0027s Tycoon',
+      isPrivate: false,
+    }
+    
+  };
+</script>
+
+
+<script>
+  var projectUrl = '/projects/1641547/';
+</script>
+
+<script>var static_url = "http://scratch.mit.edu/scratchr2/static/__1372370663__/", static_path = "/scratchr2/static/__1372370663__/";</script>
+<script type="text/javascript" src="/projects/cloud-data.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/save_actions.js"></script>
+<script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/mediagallery_new.js"></script>
+<script>
+    // Notification system for the SWF
+    var notification = null;
+
+    function JSsetProjectBanner(message, hasLink) {
+
+        if (hasLink) {
+            options = {timeout : 0, clickToClose: true}
+        }
+        else {
+            options = {timeout : 4000, waitForMove: true}
+        }
+
+        if (notification) {
+            notification.remove(function() {
+                notification = humane.log(message, options);
+            });
+        }
+        else {
+            notification = humane.log(message, options);
+        }
+
+    }
+</script>
+
+    
+    
+<script type="text/template" id="template-alert-project-changed">
+    <p>Project was updated  successfully.</p>
+</script>
+
+<script type="text/template" id="template-tip-bar">
+  <div id="tip-bar-inner" class="<%= isOpen ? 'tipsopen' : 'tipsclosed' %>">
+    <div class="tip-header">
+      <span class="tip-icon toggle-control">?</span>
+      <h5>
+        <span class="close-circle-dark">x</span>
+	<span class="tip-ctrl tip-home active">Tips</span>
+      </h5>
+    </div>
+    <div class="tip-content">
+    <div class="tip-arrow-container">
+      <span class="tip-arrow opentip toggle-control">&#9664;</span>
+    </div>
+      <div id="tip-content-container"></div>
+    </div>
+  </div>
+</script>
+
+
+
+
+
+<script type="text/template" id="template-collection-count">
+  <%= count %>
+</script>
+
+<script type="text/template" id="template-modal-login">
+<div class="modal hide fade in" id="login-dialog" style="width: 450px">
+  <form method="post" action="/login/">
+    <fieldset>
+      <div class="modal-header">
+        <a href="#" data-dismiss="modal" class="close">x
+        </a>
+        <h3>Login</h3>
+      </div>
+      <div class="modal-body">
+        <div class="control-group">
+        <label class="control-label" for="username">Username
+          </label>
+          <div class="controls">
+            <input id="username" type="text" name="username" maxlength="30" />
+          </div>
+        </div>
+        <div class="control-group">
+        <label class="control-label" for="password">Password
+          </label>
+          <div class="controls">
+            <input type="password" name="password" id="password" />
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <span class="error">
+        </span>
+        <span class="button primary" id="sign-in" data-control="site-login">
+        <span>{% trans "Sign in" $}
+          </span>
+        </span>
+      </div>
+    </fieldset>
+  </form>
+</div>
+</script>
+
+<script type="text/template" id="template-comment-reply">
+  <form>
+    <div class="control-group tooltip right">
+      <textarea name="content"></textarea>
+      
+      <span class="hovertext error" data-control="error" data-content="comment-error"><span class="arrow"></span><span class="text"></span></span>
+      <span class="small-text">You have <span id="chars-left-<%= comment_id %>">500</span> characters left.</span>
+    </div>
+    <div class="control-group">
+        <div class="button small" data-parent-thread="<%= thread_id %>" data-commentee-id="<%= commentee_id %>" data-control="modal-login"><a href="#null">Post</a></div>
+        <div class="button small grey" data-control="cancel"><a href="#null">Cancel</a></div>
+      <span class="notification"></span>
+    </div>
+  </form>
+</script>
+
+
+<script type="text/template" id="template-project-title">
+  <div id="title" class="editable read inline">
+    <form>
+      <h2><input value="McDonald&#39;s Tycoon" name="credits"></h2>
+    </form>
+  </div>
+</script>
+<script type="text/template" id="template-report">
+  
+  <div class="section first report">
+      <div class="form">
+        <h4>Report as inappropriate</h4>
+        <div>
+                Please explain why you feel this project is disrespectful or inappropriate, or otherwise breaks the <a href="/community_guidelines" target="_blank">Scratch Community Guidelines.</a>
+                
+                <br>If your report is about disrespectful or inappropriate use of Cloud Data, you can view the <a href="/cloudmonitor/1641547">list of all Cloud Data operations</a> for this project.
+                
+        </div>
+        <form class="form-horizontal">
+            <textarea placeholder="Type reason here"></textarea>
+            <button type="button" data-control="submit">Send</button>
+        </form>
+      </div>
+      <div class="message">
+        We have received your report. The Scratch Team will review the project based on the Scratch community guidelines.
+      </div>
+  </div>
+<div data-control="close" class="close">x</div>
+
+</script>
+
+
+
+
+    
+     
+    
+       
+    <script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/apps/registration/main.js"></script> 
+    
+
+    
+  <script>
+    
+var Scratch = Scratch || {};
+Scratch.INIT_DATA = Scratch.INIT_DATA || {};
+
+
+
+Scratch.INIT_DATA.ADMIN = false;
+Scratch.INIT_DATA.LOGGED_IN_USER = {
+  
+  options: {
+     
+    
+permissions: [
+    
+],
+
+
+  },
+};
+
+
+
+
+Scratch.INIT_DATA.PROJECT = {
+
+  
+  model: {
+    id: 1641547,
+    title: 'McDonald\u0027s Tycoon',
+    notes: 'Version 1.4.2',
+    credits: 'None',
+    creator: 'dasbloekendeschaf',
+    isPublished: true
+  },
+  
+  is_new: false,
+
+  
+  embedUrl: 'http://scratch.mit.edu/projects/embed/1641547/',
+  
+  
+}
+
+
+
+Scratch.ALERT_MSGS = {
+  'error': 'Oops! Something went wrong',
+  'inappropriate-generic': 'Hmm...the bad word detector thinks there is a problem with your text. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'inappropriate-comment': 'Hmm...the bad word detector thinks there is a problem with your comment. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+  'empty-comment': "You can't post an empty comment!",
+  'delete_comment': '<div title="Delete Comment?"><p>Are you sure you want to delete this comment? If the comment is mean or disrespectful, please click report instead, to let the Scratch Team know about it.</p></div>',
+  'report_comment': '<div title="Report Comment?"></p>Are you sure you want to report this comment?</p></div>',
+  'followed': 'You are now following ',
+  'unfollowed': 'You are no longer following ',
+  'comment-spam': "Hmm, seems like you've posted the same comment a bunch of times. Please don't spam.",
+  'comment-flood': "Woah, seems like you're commenting really quickly. Please wait 30 seconds between posts.",
+  'comment-muted': "Hmm, the filterbot is pretty sure your recent comments weren't ok for Scratch, so your account has been muted for the rest of the day. :/",
+  'comment-unconstructive': "Hmm, the filterbot thinks your comment may be mean or disrespectful. Remember, most projects on Scratch are made by people who are just learning how to program. Read the <a href='/community_guidelines'>community guidelines</a>, and be nice.",
+  'project-complaint-length': "That's too short. Please describe in detail what's inappropriate or disrespectful about the project.",
+  
+
+  'notes-changed': 'Changes saved',
+  'added-to-studio': 'Added to studio',
+  'tags-changed': 'Changes saved',
+  'tags-limited': 'Limit of 3 tags.',
+  'tags-edit-error': 'Server error when editing tag.  Please reload the page to see updates.',
+  'inappropriate-tag': 'Hmm...the bad word detector thinks there is a problem with your tag. Please change it and remember to <a target="_blank" href="/community_guidelines/">be respectful</a>.',
+
+
+
+}
+
+
+  </script>
+  
+    <script type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__//js/apps/global.js"></script>
+    <script>
+      Scratch.NotificationPollTime = 90000;
+    </script>
+    
+    <script   type="text/javascript" src="http://scratch.mit.edu/scratchr2/static/__1372370663__/js/project_base.29c15a38c810.js" charset="utf-8"></script>
+
+    
+  </body>
+</html>

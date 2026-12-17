@@ -1,0 +1,100 @@
+3 sprites. Saved from project 1615439.
+
+==== Stage (1 scripts) ====
+when [space v] key pressed::event
+
+==== Gayo (10 scripts) ====
+when [a v] key pressed::event
+change [whirl v] effect by (-25)::looks
+
+when @greenFlag clicked
+forever
+    if <touching [Sprite1 v]?> then
+        switch costume to [costume2 v]
+        move () steps
+        wait (2) seconds
+        switch costume to [costume1 v]
+    end
+end
+
+when [h v] key pressed::event
+change [mosaic v] effect by (25)::looks
+
+when [j v] key pressed::event
+change [mosaic v] effect by (-25)::looks
+
+when [s v] key pressed::event
+change [whirl v] effect by (25)::looks
+
+when [k v] key pressed::event
+change [mosaic v] effect by (1)::looks
+
+when [d v] key pressed::event
+change [fisheye v] effect by (25)::looks
+
+when [f v] key pressed::event
+change [fisheye v] effect by (-25)::looks
+
+when [g v] key pressed::event
+change [color v] effect by (25)::looks
+
+when @greenFlag clicked
+forever
+    move (1) steps
+    point towards [Shotgun v]
+end
+
+==== Shotgun (8 scripts) ====
+when [space v] key pressed::event
+switch costume to [costume2 v]
+wait (0.11) seconds
+switch costume to [costume1 v]
+
+when @greenFlag clicked
+
+when [right arrow v] key pressed::event
+point in direction (90)
+move (20) steps
+
+when [up arrow v] key pressed::event
+point in direction ()
+move (20) steps
+
+when @greenFlag clicked
+set [Lives v] to [500]
+
+when [left arrow v] key pressed::event
+point in direction (-90)
+move (20) steps
+
+when [down arrow v] key pressed::event
+point in direction (180)
+move (20) steps
+
+when @greenFlag clicked
+forever
+    if <touching [Gayo v]?> then
+        change [Lives v] by (-1)
+    end
+end
+
+==== Sprite1 (3 scripts) ====
+when [space v] key pressed::event
+hide
+go to [Shotgun v]
+show
+point in direction ([direction v] of [Shotgun v]::sensing)
+repeat until <<touching [edge v]?> or <touching [Gayo v]?>>
+    move (10) steps
+end
+hide
+
+when @greenFlag clicked
+forever
+    if <touching [Gayo v]?> then
+        change [Score v] by (1)
+    end
+end
+
+when @greenFlag clicked
+set [Score v] to [0]
